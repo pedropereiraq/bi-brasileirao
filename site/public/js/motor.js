@@ -12,6 +12,9 @@
  *
  * Critérios de desempate, nesta ordem — os mesmos do Python:
  *   pontos, triunfos, saldo de gols, gols pró, ordem alfabética sem acento.
+ *
+ * E, antes da ordem alfabética, os desempates declarados: ver
+ * DESEMPATE_DECLARADO abaixo e cfg.DESEMPATE_DECLARADO no Python.
  */
 
 /** Índices do array de um jogo. Espelha CAMPOS_JOGO em bi/publicacao.py. */
@@ -128,6 +131,11 @@ export function classificar(longo, clubes, descontos = []) {
   }
   tabela.sort(comparaClassificacao);
   tabela.forEach((c, i) => { c.pos = i + 1; });
+  // A ordem do array é a ordem da tabela em quem consome sem reordenar: a
+  // troca do par declarado tem de aparecer nas duas.
+  if (aplicarDesempateDeclarado(tabela, anoDoRecorte(longo))) {
+    tabela.sort((a, b) => a.pos - b.pos);
+  }
   return tabela;
 }
 
@@ -144,6 +152,69 @@ function comparaClassificacao(a, b) {
       || (b.sg - a.sg)
       || (b.gp - a.gp)
       || (a._alfabetica < b._alfabetica ? -1 : a._alfabetica > b._alfabetica ? 1 : 0);
+}
+
+/**
+ * Desempates declarados — espelho de `cfg.DESEMPATE_DECLARADO` no Python.
+ *
+ * Depois de gols pró a CBF decide por confronto direto, cartões e sorteio, e
+ * nada disso está na base: o motor cairia na ordem alfabética, que é
+ * determinística e, quando a competição usou um desses critérios, errada. Cada
+ * regra aqui é um resultado oficial declarado como fato.
+ *
+ * Vale num ponto só: a tabela cheia da edição nomeada, com os dois clubes tendo
+ * disputado todos os jogos dela (`etapa` é ao mesmo tempo a rodada e o número de
+ * jogos exigido, o que exclui recorte por mando, por intervalo de rodadas e por
+ * últimos N), e com empate absoluto nos critérios calculáveis. Em todo o resto
+ * segue valendo a ordem alfabética, porque fora da tabela final não existe
+ * critério oficial a que apelar.
+ *
+ * Os dois motores têm de ordenar igual, e é `site/testes/motor.test.js` contra o
+ * gabarito do Python que prova isso.
+ */
+const DESEMPATE_DECLARADO = [
+  // Mirassol e Grêmio terminaram a Série A de 2026 iguais em pontos, triunfos,
+  // saldo, gols pró e confronto direto. Decidiu o cartão amarelo: 96 a 97.
+  { ano: 2026, etapa: 38, frente: "MIRASSOL (SP)", atras: "GRÊMIO (RS)" },
+];
+
+/**
+ * O ano da edição a que o recorte pertence, lido da data dos jogos.
+ *
+ * O motor do navegador recebe os jogos de uma edição, não o nome dela — e é a
+ * data que diz qual é. Recorte vazio não tem ano, e aí não há o que declarar.
+ */
+function anoDoRecorte(longo) {
+  let ano = null;
+  for (const linha of longo) {
+    const candidato = Number(String(linha.data).slice(0, 4));
+    if (Number.isFinite(candidato) && (ano === null || candidato > ano)) {
+      ano = candidato;
+    }
+  }
+  return ano;
+}
+
+/** Troca de lugar o par declarado, se o cálculo o deixou em empate absoluto. */
+function aplicarDesempateDeclarado(tabela, ano) {
+  let mexeu = false;
+  if (ano === null) return mexeu;
+
+  for (const regra of DESEMPATE_DECLARADO) {
+    if (regra.ano !== ano) continue;
+    const frente = tabela.find((c) => c.equipe === regra.frente);
+    const atras = tabela.find((c) => c.equipe === regra.atras);
+    if (!frente || !atras || frente.pos < atras.pos) continue;
+    if (frente.j !== regra.etapa || atras.j !== regra.etapa) continue;
+    if (frente.pts !== atras.pts || frente.t !== atras.t
+        || frente.sg !== atras.sg || frente.gp !== atras.gp) continue;
+
+    const posicao = frente.pos;
+    frente.pos = atras.pos;
+    atras.pos = posicao;
+    mexeu = true;
+  }
+  return mexeu;
 }
 
 /**

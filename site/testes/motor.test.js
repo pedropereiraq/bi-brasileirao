@@ -195,3 +195,68 @@ test("o resumo por mando é do clube pedido, e casa + fora fecha", () => {
   assert.equal(mandos.casa.j + mandos.fora.j, total.j, "jogos");
   assert.equal(mandos.todos.pts, total.pts, "mando todos");
 });
+
+// ----------------------------------------------------- desempate declarado
+/**
+ * Mirassol e Grêmio terminaram a Série A de 2026 empatados em tudo o que a base
+ * calcula, e a competição decidiu por cartão amarelo. A regra que registra isso
+ * vive em `motor.js`; o que se cobra aqui é que ela aja no caso dela e fique
+ * quieta em todo o resto — é esse "resto" que faria número errado aparecer em
+ * edição antiga ou em recorte, sem ninguém notar.
+ */
+const MIRASSOL = "MIRASSOL (SP)";
+const GREMIO = "GRÊMIO (RS)";
+const RODADAS = 38;
+
+function partida(rodada, dia, clube, rival, gols, emCasa) {
+  return emCasa
+    ? [rodada, dia, clube, rival, gols, 0, "realizado"]
+    : [rodada, dia, rival, clube, 0, gols, "realizado"];
+}
+
+/**
+ * Uma edição inteira em que os dois ganham todos os jogos pelo mesmo placar:
+ * empate absoluto nos 38, metade em casa e metade fora — assim o recorte por
+ * mando reduz o número de jogos, como reduz numa edição de verdade.
+ */
+function edicaoEmpatada(ano, { golsDoGremio = 1 } = {}) {
+  const jogos = [];
+  for (let rodada = 1; rodada <= RODADAS; rodada += 1) {
+    const dia = `${ano}-${String(1 + (rodada % 12)).padStart(2, "0")}-01`;
+    const emCasa = rodada % 2 === 1;
+    jogos.push(partida(rodada, dia, MIRASSOL, "ALFA (XX)", 1, emCasa));
+    jogos.push(partida(rodada, dia, GREMIO, "BRAVO (XX)", golsDoGremio, emCasa));
+  }
+  return jogos;
+}
+
+const ordemDe = (jogos, filtros = {}) =>
+  tabela(jogos, clubesDaEdicao(jogos), filtros).map((c) => c.equipe);
+
+test("desempate declarado: em 2026 o Mirassol passa o Grêmio", () => {
+  assert.deepEqual(ordemDe(edicaoEmpatada(2026)).slice(0, 2), [MIRASSOL, GREMIO]);
+});
+
+test("desempate declarado: em 2025 o mesmo empate cai na ordem alfabética", () => {
+  assert.deepEqual(ordemDe(edicaoEmpatada(2025)).slice(0, 2), [GREMIO, MIRASSOL]);
+});
+
+test("desempate declarado: saldo diferente separa, e a regra não age", () => {
+  const jogos = edicaoEmpatada(2026, { golsDoGremio: 3 });
+  assert.deepEqual(ordemDe(jogos).slice(0, 2), [GREMIO, MIRASSOL]);
+});
+
+test("desempate declarado: recorte desliga a regra", () => {
+  const jogos = edicaoEmpatada(2026);
+  for (const filtros of [{ mando: "casa" }, { mando: "fora" },
+                         { rodadaAte: RODADAS - 1 }, { ultimos: 6 }]) {
+    assert.deepEqual(ordemDe(jogos, filtros).slice(0, 2), [GREMIO, MIRASSOL],
+                     JSON.stringify(filtros));
+  }
+});
+
+test("desempate declarado: `pos` e a ordem do array não se desencontram", () => {
+  const jogos = edicaoEmpatada(2026);
+  const linhas = tabela(jogos, clubesDaEdicao(jogos), {});
+  linhas.forEach((clube, i) => assert.equal(clube.pos, i + 1, clube.equipe));
+});

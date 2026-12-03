@@ -125,6 +125,106 @@ def test_a_classificacao_e_estavel_sob_reordenacao_da_entrada():
     assert direta == invertida
 
 
+# ------------------------------------------------- desempate declarado
+def _regra(**troca) -> dict:
+    """Uma regra declarada sobre a edição sintética de `_jogos`.
+
+    `etapa=1` porque essa edição tem uma rodada só: é a rodada declarada e, ao
+    mesmo tempo, o número de jogos que cada clube precisa ter disputado.
+    """
+    return {"ano": 2000, "serie": "A", "etapa": 1,
+            "frente": "CHARLIE (XX)", "atras": "ALFA (XX)",
+            "motivo": "teste", "fonte": "teste", **troca}
+
+
+# Dois jogos idênticos: ALFA e CHARLIE ficam em empate absoluto, e sem regra
+# declarada quem decide é a ordem alfabética — ALFA na frente.
+EMPATE_ABSOLUTO = [("ALFA (XX)", 1, 0, "BRAVO (XX)"),
+                   ("CHARLIE (XX)", 1, 0, "DELTA (XX)")]
+
+
+def test_desempate_declarado_passa_o_par_na_frente(monkeypatch):
+    monkeypatch.setattr(cfg, "DESEMPATE_DECLARADO", (_regra(),))
+    assert _ordem(_jogos(EMPATE_ABSOLUTO))[:2] == ["CHARLIE (XX)", "ALFA (XX)"]
+
+
+def test_sem_regra_declarada_o_mesmo_empate_cai_na_ordem_alfabetica():
+    """O contraste que dá sentido ao teste de cima."""
+    assert _ordem(_jogos(EMPATE_ABSOLUTO))[:2] == ["ALFA (XX)", "CHARLIE (XX)"]
+
+
+def test_desempate_declarado_nao_age_fora_do_empate_absoluto(monkeypatch):
+    """CHARLIE vence por 5x0: o saldo separa, e não há nada a declarar."""
+    monkeypatch.setattr(cfg, "DESEMPATE_DECLARADO",
+                        (_regra(frente="ALFA (XX)", atras="CHARLIE (XX)"),))
+    ordem = _ordem(_jogos([("ALFA (XX)", 1, 0, "BRAVO (XX)"),
+                           ("CHARLIE (XX)", 5, 0, "DELTA (XX)")]))
+    assert ordem[:2] == ["CHARLIE (XX)", "ALFA (XX)"]
+
+
+def test_desempate_declarado_so_vale_na_edicao_nomeada(monkeypatch):
+    monkeypatch.setattr(cfg, "DESEMPATE_DECLARADO", (_regra(ano=1999),))
+    assert _ordem(_jogos(EMPATE_ABSOLUTO))[:2] == ["ALFA (XX)", "CHARLIE (XX)"]
+
+
+def _ida_e_volta() -> pd.DataFrame:
+    """Edição de duas rodadas: ALFA e CHARLIE ganham um em casa e um fora.
+
+    Precisa ser assim para o recorte por mando valer algo: com os dois jogos em
+    casa, o recorte de casa seria a tabela cheia.
+    """
+    ida = _jogos([("ALFA (XX)", 1, 0, "BRAVO (XX)"),
+                  ("CHARLIE (XX)", 1, 0, "DELTA (XX)")])
+    volta = _jogos([("BRAVO (XX)", 0, 1, "ALFA (XX)"),
+                    ("DELTA (XX)", 0, 1, "CHARLIE (XX)")])
+    volta["rodada"] = 2
+    volta["id_jogo"] = ["T2000.3", "T2000.4"]
+    volta["data"] = pd.Timestamp("2000-01-08")
+    return pd.concat([ida, volta], ignore_index=True)
+
+
+def _ordem_final(jogos: pd.DataFrame, local: str = "todos") -> list[str]:
+    campanha = motor.campanha(jogos, "rodada", "ST", local)
+    ultima = campanha[campanha["etapa"] == campanha["etapa"].max()]
+    return ultima.sort_values("pos")["equipe"].tolist()
+
+
+def test_desempate_declarado_nao_vale_em_recorte(monkeypatch):
+    """Recorte reduz jogo disputado, e com isso desliga a regra.
+
+    É o que mantém a ordem alfabética valendo onde não existe tabela oficial a
+    que apelar — a tabela só de mando, só de um intervalo de rodadas, só dos
+    últimos jogos. A regra declarada vale na tabela cheia, e só nela.
+    """
+    monkeypatch.setattr(cfg, "DESEMPATE_DECLARADO", (_regra(etapa=2),))
+    jogos = _ida_e_volta()
+    assert _ordem_final(jogos)[:2] == ["CHARLIE (XX)", "ALFA (XX)"]
+    for local in ["casa", "fora"]:
+        assert _ordem_final(jogos, local)[:2] == ["ALFA (XX)", "CHARLIE (XX)"], local
+
+
+def test_desempate_declarado_nao_quebra_a_permutacao(monkeypatch):
+    """A troca é do par: as posições seguem sendo 1..N, sem buraco nem repetição."""
+    monkeypatch.setattr(cfg, "DESEMPATE_DECLARADO", (_regra(),))
+    campanha = motor.campanha(_jogos(EMPATE_ABSOLUTO), "rodada", "ST", "todos")
+    assert sorted(campanha["pos"]) == [1, 2, 3, 4]
+    assert sorted(campanha["pos_fim"]) == [1, 2, 3, 4]
+
+
+def test_todo_desempate_declarado_nomeia_clube_que_jogou_a_edicao(jogos_todos):
+    """Nome com acento errado deixaria a regra inerte, e em silêncio."""
+    assert cfg.DESEMPATE_DECLARADO, "não há regra declarada para conferir"
+    for regra in cfg.DESEMPATE_DECLARADO:
+        edicao = jogos_todos[(jogos_todos["ano"] == regra["ano"])
+                             & (jogos_todos["serie"] == regra["serie"])]
+        if edicao.empty:
+            pytest.skip(f"Série {regra['serie']} de {regra['ano']} ainda não "
+                        "está no banco")
+        nomes = set(edicao["mandante"]) | set(edicao["visitante"])
+        for lado in ("frente", "atras"):
+            assert regra[lado] in nomes, (regra[lado], regra["ano"], regra["serie"])
+
+
 # ----------------------------------------------------------- tapetão (CT)
 def test_o_tapetao_so_muda_a_classificacao_no_criterio_ct():
     jogos = _jogos([("ALFA (XX)", 1, 0, "BRAVO (XX)"),

@@ -50,6 +50,30 @@ LOCAIS = ("todos", "casa", "fora")
 # do clube — determinístico e documentado no site (docs/decisoes.md).
 DESEMPATE = ("pts", "v", "sg_ac", "gp_ac", "equipe")
 
+# Desempates que a base não tem como calcular. Depois de gols pró, a CBF decide
+# por confronto direto, cartões e sorteio — e nada disso está nos dados. O motor
+# cai então na ordem alfabética, que é determinística e, quando a competição
+# usou um desses critérios, errada.
+#
+# Cada regra aqui é um resultado oficial declarado como fato, e não um cálculo.
+# Ela vale num ponto só: a tabela cheia da edição nomeada, na etapa nomeada, com
+# os dois clubes tendo disputado todos os jogos dela (`etapa` é ao mesmo tempo a
+# rodada e o número de jogos exigido, o que exclui recorte por mando, por
+# intervalo de rodadas e por últimos N). Precisa também de empate absoluto nos
+# critérios calculáveis, e troca de lugar apenas o par — nenhuma outra linha se
+# move. Em todo o resto segue valendo a ordem alfabética, porque fora da tabela
+# final não existe critério oficial a que apelar.
+#
+# Espelhada em site/public/js/motor.js: os dois motores têm de ordenar igual.
+DESEMPATE_DECLARADO = (
+    {
+        "ano": 2026, "serie": "A", "etapa": RODADAS,
+        "frente": "MIRASSOL (SP)", "atras": "GRÊMIO (RS)",
+        "motivo": "cartões amarelos, 96 do Mirassol contra 97 do Grêmio",
+        "fonte": "classificação final da Série A de 2026",
+    },
+)
+
 # Estados de um jogo.
 STATUS_REALIZADO = "realizado"
 STATUS_AGENDADO = "agendado"

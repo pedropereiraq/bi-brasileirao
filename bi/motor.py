@@ -151,12 +151,59 @@ def _completar_grade(passo: pd.DataFrame) -> pd.DataFrame:
     return completa.reset_index(drop=True)
 
 
+# Os critérios que o motor sabe calcular. Dois clubes iguais em todos eles estão
+# em empate absoluto: é só aí que um desempate declarado pode agir.
+CALCULAVEIS = ("pts", "ac_v", "ac_sg", "ac_gp")
+
+
+def _aplicar_desempate_declarado(tabela: pd.DataFrame) -> pd.DataFrame:
+    """Põe no lugar certo o par que a competição desempatou fora da base.
+
+    Troca as posições dos dois clubes, e só deles: as outras dezoito linhas não
+    se movem e as posições seguem sendo uma permutação de 1 a 20. A troca exige
+    empate absoluto e a tabela cheia da edição — `ac_j` igual à etapa declarada
+    é o que diz que nenhum recorte está em jogo, porque mando, intervalo de
+    rodadas e últimos N todos reduzem o número de jogos. Fora desse ponto a
+    regra é inerte, e um placar corrigido a desliga sozinha.
+
+    Ver `cfg.DESEMPATE_DECLARADO`, que é onde o caso e a fonte dele estão ditos.
+    """
+    mexeu = False
+    for regra in cfg.DESEMPATE_DECLARADO:
+        par = tabela[(tabela["ano"] == regra["ano"])
+                     & (tabela["serie"] == regra["serie"])
+                     & (tabela["etapa"] == regra["etapa"])
+                     & (tabela["ac_j"] == regra["etapa"])
+                     & (tabela["equipe"].isin((regra["frente"], regra["atras"])))]
+        frente = par[par["equipe"] == regra["frente"]]
+        atras = par[par["equipe"] == regra["atras"]]
+        if len(frente) == 1 and len(atras) == 1:
+            a, b = frente.iloc[0], atras.iloc[0]
+            if any(a[coluna] != b[coluna] for coluna in CALCULAVEIS):
+                continue
+            if a["pos"] < b["pos"]:
+                continue
+            tabela.loc[a.name, "pos"] = b["pos"]
+            tabela.loc[b.name, "pos"] = a["pos"]
+            mexeu = True
+
+    if mexeu:
+        # A ordem das linhas é a ordem da tabela em quem consome sem reordenar.
+        tabela = tabela.sort_values(CHAVE_EDICAO + ["etapa", "pos"],
+                                    kind="mergesort")
+    return tabela
+
+
 # --------------------------------------------------------------- classificação
 def classificar(acumulado: pd.DataFrame, criterio: str = "ST") -> pd.DataFrame:
     """
     Posição em cada (ano, serie, etapa). Critérios de desempate, nesta ordem:
     pontos, vitórias, saldo de gols, gols pró e, por último, ordem alfabética
     do nome do clube — determinística e documentada em docs/decisoes.md.
+
+    Entre os gols pró e a ordem alfabética entram os desempates declarados, nos
+    poucos casos em que a competição decidiu por um critério que a base não tem
+    (`_aplicar_desempate_declarado`).
     """
     if criterio not in cfg.CRITERIOS:
         raise ValueError(f"critério inválido: {criterio}")
@@ -174,6 +221,7 @@ def classificar(acumulado: pd.DataFrame, criterio: str = "ST") -> pd.DataFrame:
         kind="mergesort",
     )
     tabela["pos"] = tabela.groupby(CHAVE_EDICAO + ["etapa"], sort=False).cumcount() + 1
+    tabela = _aplicar_desempate_declarado(tabela)
 
     # Posição final da edição, constante por clube — usada para colorir séries.
     ultima = tabela.groupby(CHAVE_EDICAO)["etapa"].transform("max")

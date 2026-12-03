@@ -182,6 +182,37 @@ empatados em pontos, vitórias, saldo e gols pró). Com a normalização de acen
 a ordem alfabética coincide com o critério de desempate da planilha em **todas**
 as 30.400 linhas de 2006–2025.
 
+### 2.1 Desempate declarado: quando a competição decidiu fora da base
+
+A ordem alfabética é determinística, e em empate absoluto ela é tudo o que
+sobra. Mas quando a competição **usou** confronto direto ou cartões, ela não é
+só arbitrária: ela é errada. Foi o que aconteceu na Série A de 2026 — Mirassol e
+Grêmio terminaram com 44 pontos, 11 triunfos, saldo −8 e 42 gols pró, e com o
+confronto direto igualado também. Decidiu o cartão amarelo: 96 do Mirassol
+contra 97 do Grêmio, 15º e 16º. Pela ordem alfabética o BI publicaria o
+contrário.
+
+Buscar cartão exigiria fonte nova para vinte anos de campeonato, para resolver
+um caso. A saída é mais barata e mais honesta: o resultado oficial entra como
+**fato declarado**, em `cfg.DESEMPATE_DECLARADO`, com o motivo e a fonte ao lado.
+Cada regra nomeia a edição, a etapa e o par, e vale sob três condições:
+
+1. **a tabela cheia da edição** — `etapa` é ao mesmo tempo a rodada e o número
+   de jogos exigido de cada um dos dois, o que exclui de uma vez os recortes por
+   mando, por intervalo de rodadas e por últimos N;
+2. **empate absoluto** nos critérios que o motor calcula;
+3. **o par fora de ordem** — se o cálculo já pôs o clube certo na frente, não há
+   nada a fazer.
+
+Fora disso a regra é inerte: um placar corrigido a desliga sozinha, e em recorte
+segue valendo a ordem alfabética, porque ali não existe tabela oficial a que
+apelar. A troca é só do par — as outras dezoito linhas não se movem, e as
+posições seguem sendo uma permutação de 1 a 20.
+
+A regra vive **duas vezes**, em `bi/config.py` e em `site/public/js/motor.js`,
+porque são dois motores e os dois classificam. É `site/testes/motor.test.js`,
+contra o gabarito gerado pelo Python, que prova que não divergiram.
+
 ---
 
 ## 3. Jogo não realizado
