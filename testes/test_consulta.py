@@ -13,6 +13,38 @@ from bi import config as cfg
 from bi import consulta
 
 
+# ------------------------------------------------------ edição em andamento
+# Fixar `(2026, "A")` como "a edição corrente" fez estes testes caducarem no dia
+# em que a Série A terminou — e, com eles, a publicação do site, porque o
+# recálculo passa pelo pytest antes de versionar. Agora quem diz qual edição
+# está aberta é o dado; e o comportamento de fronteira, que não pode ficar sem
+# cobertura de dezembro a abril, é testado com uma fronteira forjada.
+@pytest.fixture(scope="module")
+def em_andamento() -> tuple[int, str]:
+    """A edição que ainda tem jogo pela frente. Na entressafra, não há nenhuma."""
+    edicoes = consulta.edicoes()
+    abertas = edicoes[~edicoes["fechada"]]
+    if abertas.empty:
+        pytest.skip("entressafra: nenhuma edição em andamento no banco")
+    linha = abertas.sort_values(["ano", "serie"]).iloc[-1]
+    return int(linha["ano"]), str(linha["serie"])
+
+
+FINGIDA = (2025, "A")  # fechada de verdade, aberta na fronteira forjada
+
+
+@pytest.fixture
+def fronteira_forjada(monkeypatch) -> tuple[int, str]:
+    """Tira uma edição fechada da fronteira, para exercitar o lado "em andamento".
+
+    Testa o mesmo caminho de código que a edição real em andamento percorre,
+    sem depender de haver uma hoje no calendário.
+    """
+    fechadas = consulta.edicoes_fechadas() - {FINGIDA}
+    monkeypatch.setattr(consulta, "edicoes_fechadas", lambda: fechadas)
+    return FINGIDA
+
+
 # --------------------------------------------------------------- variação
 def test_padrao_reproduz_a_tabela_oficial():
     """O padrão tem de ser rodada + CT + todos. Mudar isso muda todo número."""
@@ -50,20 +82,31 @@ def test_classificacao_tem_vinte_clubes_e_posicoes_unicas():
 
 
 def test_classificacao_na_ultima_etapa_bate_com_pos_fim():
-    """Em edição fechada, a posição na rodada 38 é a posição final."""
+    """Em edição fechada, a posição na rodada 38 é a posição final.
+
+    O recorte sai da fronteira, e não de um ano escrito à mão: com `2026` fixo
+    no `range`, cada edição que terminava saía da cobertura em silêncio.
+    """
     fato = consulta._recorte(consulta._ler("fato_clube_etapa"),
                              consulta._variacao())
-    for ano in range(cfg.ANO_INICIO_BI, 2026):
-        for serie in cfg.SERIES:
-            final = fato[(fato["ano"] == ano) & (fato["serie"] == serie)
-                         & (fato["etapa"] == cfg.RODADAS)]
-            assert (final["pos"] == final["pos_fim"]).all(), (ano, serie)
+    fechadas = sorted(consulta.edicoes_fechadas())
+    assert len(fechadas) >= len(cfg.SERIES) * (2025 - cfg.ANO_INICIO_BI + 1)
+    for ano, serie in fechadas:
+        final = fato[(fato["ano"] == ano) & (fato["serie"] == serie)
+                     & (fato["etapa"] == cfg.RODADAS)]
+        assert (final["pos"] == final["pos_fim"]).all(), (ano, serie)
 
 
 def test_etapa_inexistente_diz_qual_e_a_ultima():
+    """A etapa que não existe vem da própria edição: a última mais um.
+
+    Era a rodada 38 de 2026, que deixou de ser inexistente no dia em que a
+    Série A terminou.
+    """
+    ultima = consulta.etapa_max(2025, "A")
     with pytest.raises(consulta.ConsultaInvalida) as erro:
-        consulta.classificacao(2026, "A", 38)
-    assert str(consulta.etapa_max(2026, "A")) in str(erro.value)
+        consulta.classificacao(2025, "A", ultima + 1)
+    assert str(ultima) in str(erro.value)
 
 
 def test_ano_fora_do_recorte_explica_o_recorte():
@@ -139,21 +182,25 @@ def test_evolucao_devolve_etapas_nas_linhas_e_clubes_nas_colunas():
 
 
 # ------------------------------------------------------- edições fechadas
-def test_edicoes_em_andamento_nao_entram_no_historico():
+def test_edicoes_em_andamento_nao_entram_no_historico(em_andamento):
+    """A fronteira em si: quem tem jogo pela frente fica fora do histórico."""
     fechadas = consulta.edicoes_fechadas()
     assert (2025, "A") in fechadas
-    assert (2026, "A") not in fechadas
+    assert em_andamento not in fechadas
 
 
 def test_pontuacao_tipica_so_olha_edicao_fechada():
     linha = consulta.pontuacao_tipica("A", 26, 43)
-    assert linha["ano_ultimo"] <= 2025
+    assert (int(linha["ano_ultimo"]), "A") in consulta.edicoes_fechadas()
     assert linha["n_ocorrencias"] >= 1
 
 
-def test_campanhas_semelhantes_nao_inclui_a_edicao_corrente():
-    semelhantes = consulta.campanhas_semelhantes("bahia", 2026)
-    assert (semelhantes["ano"] < 2026).all()
+def test_campanhas_semelhantes_so_traz_campanha_fechada(fronteira_forjada):
+    """Campanha sem desfecho não serve de comparação: não tem posição final."""
+    ano_aberto, _ = fronteira_forjada
+    semelhantes = consulta.campanhas_semelhantes("bahia", 2025, tolerancia=3)
+    assert len(semelhantes) >= 1
+    assert ano_aberto not in {int(a) for a in semelhantes["ano"]}
     assert semelhantes["pos_fim"].notna().all()
 
 
@@ -166,16 +213,20 @@ def test_projecao_descreve_a_situacao_atual_e_o_historico():
     assert "tapetão" in p["contexto"]
 
 
-def test_ranking_etapa_pode_incluir_ou_excluir_a_corrente():
-    com = consulta.ranking_etapa("A", 26, n=50)
-    sem = consulta.ranking_etapa("A", 26, n=50, incluir_em_andamento=False)
-    assert 2026 in set(com["ano"])
-    assert 2026 not in set(sem["ano"])
+def test_ranking_etapa_pode_incluir_ou_excluir_a_corrente(fronteira_forjada):
+    ano_aberto, serie = fronteira_forjada
+    # `n` folgado de propósito: o que está sob teste é a inclusão da edição
+    # aberta, não o corte do ranking.
+    com = consulta.ranking_etapa(serie, 26, n=10_000)
+    sem = consulta.ranking_etapa(serie, 26, n=10_000, incluir_em_andamento=False)
+    assert ano_aberto in {int(a) for a in com["ano"]}
+    assert ano_aberto not in {int(a) for a in sem["ano"]}
 
 
 # -------------------------------------------------------------- ressalvas
-def test_edicao_em_andamento_avisa_que_nao_tem_posicao_final():
-    avisos = " | ".join(consulta.observacoes(2026, "A"))
+def test_edicao_em_andamento_avisa_que_nao_tem_posicao_final(fronteira_forjada):
+    ano_aberto, serie = fronteira_forjada
+    avisos = " | ".join(consulta.observacoes(ano_aberto, serie))
     assert "em andamento" in avisos
 
 
