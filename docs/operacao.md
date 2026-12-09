@@ -183,11 +183,10 @@ repositório. Regravar as duas com o mesmo valor.
 IP residencial: `python -m bi atualizar`.
 
 **A suíte local mexeu no gabarito.** `pytest testes/` regrava
-`site/testes/gabarito.json` a partir do que a máquina tem, e na entressafra a
-edição em curso simplesmente não está lá — o arquivo volta sem a A2026. Não é
-falha de teste: é o gabarito perdendo uma edição. Conferir com
-`git diff --stat site/testes/gabarito.json` depois de rodar a suíte e desfazer
-com `git checkout -- site/testes/gabarito.json`.
+`site/testes/gabarito.json` a partir do que a máquina tem. Três edições são
+fixas; a quarta é a que estiver em curso, e na entressafra não há nenhuma — o
+arquivo volta com três e isso está certo. Quando a diferença for essa, é só
+commitar; quando for outra, conferir antes, porque aí mudou dado.
 
 **Medir o que ainda responde**, de onde quer que seja:
 `python -m ferramentas.diagnostico_fontes`
