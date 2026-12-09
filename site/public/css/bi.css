@@ -851,3 +851,17 @@ table.mini-classificacao {
 
 .recorte input[type="number"] { width: 78px; }
 .recorte input[type="date"] { width: 150px; }
+
+/* =====================================================================
+ * Ranking da CBF: a fileira de anos, que é longa.
+ * =================================================================== */
+/* Quinze anos de RNC não cabem numa linha de pílulas, e um campo que estoura
+   empurra os outros filtros para fora da tela. Aqui a fileira quebra, com o
+   ano em caixa mais apertada: o que se procura é um número de quatro dígitos,
+   não um rótulo. */
+.chaves-anos { flex-wrap: wrap; max-width: 560px; }
+.chaves-anos .chave { padding: 6px 11px; min-height: 30px; font-size: 12.5px; }
+/* O ano que ainda não foi publicado: contorno tracejado, para o botão dizer
+   que aquele ranking é cálculo nosso antes de a CBF publicar. */
+.chaves-anos .chave[data-previa="sim"] { border-style: dashed; }
+.campo-ranking select { min-width: 210px; }

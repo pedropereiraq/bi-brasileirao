@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Evolução no ranking da CBF · Cards ECBahia Números</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bree+Serif&family=Assistant:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/bi.css">
+<script>
+// Antes da primeira pintura: sem isto a página nasce clara e pisca para o
+// preto quando o módulo da marca carrega.
+try { document.documentElement.dataset.marca =
+        localStorage.getItem("bi-marca") || "ecbahia"; } catch (e) {}
+</script>
+</head>
+<body>
+
+<main class="pagina larga">
+
+  <header class="topo">
+    <div>
+      <h1>Evolução no ranking da CBF</h1>
+      <p class="subtitulo">Ano a ano, em pontos ou em posição.</p>
+    </div>
+    <div class="marca">
+      <img src="/img/marca.png" alt="ecbahia números">
+      <div class="chaves chaves-marca" id="chave-marca" role="group"
+           aria-label="Marca dos cards">
+        <button type="button" class="chave" data-marca="ecbahia"
+                aria-pressed="true">ecbn</button>
+        <button type="button" class="chave" data-marca="podcast45"
+                aria-pressed="false">45</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="regua" aria-hidden="true"><i></i><i></i><i></i></div>
+
+  <nav class="navegacao" id="navegacao" aria-label="Telas do BI"></nav>
+
+  <section class="cartao filtros">
+    <div class="filtros-linha">
+      <div class="campo campo-ranking">
+        <label for="regiao">Região</label>
+        <select id="regiao"></select>
+      </div>
+      <div class="campo campo-ranking">
+        <label for="uf">Estado</label>
+        <select id="uf"></select>
+      </div>
+      <div class="campo campo-ranking">
+        <label for="equipe">Equipe
+          <span class="dica-campo" id="resumo-equipe"></span>
+        </label>
+        <select id="equipe"></select>
+      </div>
+      <div class="campo">
+        <label id="rotulo-medida">Medida</label>
+        <div class="chaves" id="medida" role="group"
+             aria-labelledby="rotulo-medida"></div>
+      </div>
+      <button type="button" class="botao-salvar" id="salvar" disabled>Salvar imagem</button>
+    </div>
+
+    <p class="nota-ordem"><b>Pontos e posição não são a mesma curva.</b> Os
+      pontos dizem o tamanho das cinco campanhas que contam para aquele ano; a
+      posição diz onde isso põe o clube entre os outros, e pode cair com os
+      pontos subindo — basta que os vizinhos subam mais. No eixo da posição o
+      1º fica no alto, porque ali baixar de número é subir. <b>Ano em que o
+      clube não estava no ranking fica em branco</b>, e não em zero: a linha se
+      parte onde o ano pula, em vez de inventar uma queda que não houve. O
+      círculo oco marca o ano que a CBF ainda não publicou.</p>
+  </section>
+
+  <section class="palco-card">
+    <p id="aviso-card" class="aviso-card" hidden></p>
+    <canvas id="card" width="2400" height="1350"
+            aria-label="card da evolução no ranking da CBF"></canvas>
+  </section>
+
+  <footer class="rodape">
+    <p>O que está na tela é exatamente a imagem que o botão salva: 2400 × 1350,
+       no padrão dos cards do ECBahia Números.</p>
+    <p data-assinatura><b>ecbahia</b>numeros</p>
+  </footer>
+
+</main>
+
+<script type="module" src="/js/navegacao.js"></script>
+<script type="module" src="/js/marca.js"></script>
+<script type="module" src="/js/ranking_evolucao_pagina.js"></script>
+</body>
+</html>

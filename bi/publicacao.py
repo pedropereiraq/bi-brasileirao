@@ -29,6 +29,7 @@ import pandas as pd
 
 from . import canonico
 from . import config as cfg
+from . import rnc
 
 DESTINO = cfg.RAIZ / "site" / "public" / "dados"
 
@@ -605,6 +606,111 @@ def _campanhas_sem_tapetao(jogos: pd.DataFrame) -> dict:
     return {"campos": ["equipe", "pos_fim", "pontos"], "series": series}
 
 
+
+# ----------------------------------------------------------- ranking da CBF ---
+# O RNC tem ~250 clubes e quinze anos; nome de campo repetido em cada linha
+# seria metade do arquivo. Vai posicional, como os jogos, e o índice do clube
+# aponta para a lista `clubes`.
+CAMPOS_RNC = ["clube", "posicao", "pontos"]
+
+
+def _federacoes(linhas) -> list[list]:
+    """O RNF a partir do RNC: a federação soma os pontos dos clubes dela.
+
+    Não é suposição: somando o RNC por UF saem **exatamente** os totais que a
+    CBF publicou no RNF — 13 de 13 federações em 2022 e 12 de 12 em 2017, sem
+    um ponto de diferença. O RNF é o RNC agrupado, e nada mais.
+    """
+    soma: dict[str, int] = {}
+    for _indice, uf, pontos in linhas:
+        soma[uf] = soma.get(uf, 0) + pontos
+    return [[uf, posicao, pontos] for posicao, uf, pontos
+            in _com_posicao(sorted(soma.items(), key=lambda kv: (-kv[1], kv[0])))]
+
+
+def _com_posicao(pares):
+    """(posição, chave, pontos) com empate dividindo a colocação, como a CBF."""
+    saida, posicao, anterior = [], 0, None
+    for n, (k, pontos) in enumerate(pares, start=1):
+        if pontos != anterior:
+            posicao, anterior = n, pontos
+        saida.append((posicao, k, pontos))
+    return saida
+
+
+def ranking_cbf(dados_clubes: dict | None = None) -> dict:
+    """O Ranking Nacional de Clubes, ano a ano, para as telas de ranking.
+
+    Por ano, **o PDF oficial manda**: onde a CBF publicou e o PDF está em
+    `dados/ranking`, é ele que vai para o site; nos outros anos vai o
+    recálculo pela convenção. É a mesma hierarquia da conferência, e é o que
+    põe no ar o número certo em 2017 — onde a série da Wikipédia tem quatro
+    erros de digitação que o PDF desmente.
+
+    O último ano é o que os dados fecham, e não o último publicado: com as
+    edições de 2026 encerradas, o ranking de 2027 já está determinado pela
+    convenção. A CBF só o publica em dezembro.
+    """
+    todas, nomes, de_para, _ambiguos, _sem_uf = rnc.montar()
+    exibir = rnc.nome_para_exibir(nomes, de_para)
+
+    # O escudo só existe para quem jogou Série A ou B no recorte do BI: são os
+    # clubes que o `clubes.json` traz. Os outros duzentos saem sem escudo, e o
+    # card desenha a inicial no lugar.
+    escudos = {}
+    for equipe, ficha in (dados_clubes or {}).items():
+        if ficha.get("escudo"):
+            escudos[rnc.chave(equipe, ficha.get("estado") or "")] = ficha["escudo"]
+
+    anos = rnc.anos(todas)
+    por_ano, fontes = {}, {}
+    chaves_usadas = set()
+    for ano in anos:
+        total = rnc.ranking(todas, ano)
+        oficial = rnc.oficial_do_ano(ano, set(total))
+        if oficial:
+            fontes[str(ano)] = "pdf"
+            # A ordem é a do PDF, e não a dos pontos: entre dois clubes
+            # empatados a CBF escolheu uma ordem, e reordenar por nome os
+            # trocaria de lugar sem trocar o número ao lado deles.
+            linhas = [(v[3], k, v[2]) for k, v in sorted(
+                oficial.items(), key=lambda kv: (kv[1][3], -kv[1][2], kv[0]))]
+        else:
+            fontes[str(ano)] = "recalculo"
+            linhas = rnc.classificar(total)
+        por_ano[ano] = linhas
+        chaves_usadas.update(k for _, k, _ in linhas)
+
+    # A lista de clubes é a união dos quinze anos, em ordem de nome: o índice
+    # dela é o que as linhas de cada ano apontam.
+    ordenadas = sorted(chaves_usadas,
+                       key=lambda k: (exibir.get(k, k[0]).lower(), k[1]))
+    indice = {k: i for i, k in enumerate(ordenadas)}
+    clubes = [{"nome": exibir.get(k, k[0]), "uf": k[1],
+               "escudo": escudos.get(k)} for k in ordenadas]
+
+    equipes, federacoes = {}, {}
+    for ano, linhas in por_ano.items():
+        arrumadas = [[indice[k], posicao, pontos]
+                     for posicao, k, pontos in linhas]
+        equipes[str(ano)] = arrumadas
+        federacoes[str(ano)] = _federacoes(
+            [(i, clubes[i]["uf"], pontos) for i, _pos, pontos in arrumadas])
+
+    ufs = sorted({c["uf"] for c in clubes})
+    return {
+        "campos": CAMPOS_RNC,
+        "anos": anos,
+        "fontes": fontes,
+        "regioes": rnc.REGIOES,
+        "ufs": {uf: {"nome": rnc.NOME_DA_UF.get(uf, uf),
+                     "regiao": rnc.REGIAO_DA_UF.get(uf, "")} for uf in ufs},
+        "clubes": clubes,
+        "equipes": equipes,
+        "federacoes": federacoes,
+    }
+
+
 def construir(jogos: pd.DataFrame | None = None,
               clubes: pd.DataFrame | None = None) -> dict:
     jogos = canonico.carregar_jogos() if jogos is None else jogos
@@ -643,6 +749,17 @@ def construir(jogos: pd.DataFrame | None = None,
     # ela difere: quem desliga a punição baixa um arquivo pequeno, e quem não
     # desliga não baixa nada.
     _gravar(DESTINO / "campanhas_st.json", _campanhas_sem_tapetao(jogos))
+    # O ranking da CBF não sai dos jogos: vem dos CSVs de `dados/ranking`, que
+    # a coleta de `ferramentas/ranking/` versiona. Sem eles o resto do site
+    # continua de pé, e só as telas de ranking ficam sem dado.
+    if rnc.existe("rnc_2026.csv"):
+        rnc_publicado = ranking_cbf(dados_clubes)
+        _gravar(DESTINO / "ranking.json", rnc_publicado)
+        print(f"  ranking da CBF: {len(rnc_publicado['clubes'])} clubes em "
+              f"{len(rnc_publicado['anos'])} anos "
+              f"({rnc_publicado['anos'][0]} a {rnc_publicado['anos'][-1]})")
+    else:
+        print("  ranking da CBF: dados/ranking vazio, ranking.json não gerado")
 
     tamanho = sum(p.stat().st_size for p in DESTINO.rglob("*.json"))
     print(f"  {len(edicoes)} edições, {len(dados_clubes)} clubes"
