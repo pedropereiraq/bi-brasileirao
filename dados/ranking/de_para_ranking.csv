@@ -1,0 +1,825 @@
+fonte,identidade,nome_fonte,uf,nome_cbf,chave_cbf,no_ranking_de_2026
+bi,ABC (RN),ABC (RN),RN,ABC,abc,sim
+bi,AMAZONAS (AM),AMAZONAS (AM),AM,Amazonas,amazonas,sim
+bi,AMÉRICA (MG),AMÉRICA (MG),MG,América,america,sim
+bi,AMÉRICA (RN),AMÉRICA (RN),RN,América,america,sim
+bi,ASA (AL),ASA (AL),AL,ASA,asa,sim
+bi,ATHLETIC (MG),ATHLETIC (MG),MG,Athletic,athletic,sim
+bi,ATHLETICO (PR),ATHLETICO (PR),PR,Athletico,atletico,sim
+bi,ATLÉTICO (GO),ATLÉTICO (GO),GO,Atlético,atletico,sim
+bi,ATLÉTICO (MG),ATLÉTICO (MG),MG,Atlético,atletico,sim
+bi,AVAÍ (SC),AVAÍ (SC),SC,Avaí,avai,sim
+bi,BAHIA (BA),BAHIA (BA),BA,Bahia,bahia,sim
+bi,BOA ESPORTE (MG),BOA ESPORTE (MG),MG,Boa Esporte,boa,sim
+bi,BOTAFOGO (RJ),BOTAFOGO (RJ),RJ,Botafogo,botafogo,sim
+bi,BOTAFOGO (SP),BOTAFOGO (SP),SP,Botafogo,botafogo,sim
+bi,BRASIL DE PELOTAS (RS),BRASIL DE PELOTAS (RS),RS,Brasil,brasil,sim
+bi,BRASILIENSE (DF),BRASILIENSE (DF),DF,Brasiliense,brasiliense,sim
+bi,BRUSQUE (SC),BRUSQUE (SC),SC,Brusque,brusque,sim
+bi,CAMPINENSE (PB),CAMPINENSE (PB),PB,Campinense,campinense,sim
+bi,CEARÁ (CE),CEARÁ (CE),CE,Ceará,ceara,sim
+bi,CHAPECOENSE (SC),CHAPECOENSE (SC),SC,Chapecoense,chapecoense,sim
+bi,CONFIANÇA (SE),CONFIANÇA (SE),SE,Confiança,confianca,sim
+bi,CORINTHIANS (SP),CORINTHIANS (SP),SP,Corinthians,corinthians,sim
+bi,CORITIBA (PR),CORITIBA (PR),PR,Coritiba,coritiba,sim
+bi,CRB (AL),CRB (AL),AL,CRB,crb,sim
+bi,CRICIÚMA (SC),CRICIÚMA (SC),SC,Criciúma,criciuma,sim
+bi,CRUZEIRO (MG),CRUZEIRO (MG),MG,Cruzeiro,cruzeiro,sim
+bi,CSA (AL),CSA (AL),AL,CSA,csa,sim
+bi,CUIABÁ (MT),CUIABÁ (MT),MT,Cuiabá,cuiaba,sim
+bi,DUQUE DE CAXIAS (RJ),DUQUE DE CAXIAS (RJ),RJ,,duque caxias,nao
+bi,FERROVIÁRIA (SP),FERROVIÁRIA (SP),SP,Ferroviária,ferroviaria,sim
+bi,FIGUEIRENSE (SC),FIGUEIRENSE (SC),SC,Figueirense,figueirense,sim
+bi,FLAMENGO (RJ),FLAMENGO (RJ),RJ,Flamengo,flamengo,sim
+bi,FLUMINENSE (RJ),FLUMINENSE (RJ),RJ,Fluminense,fluminense,sim
+bi,FORTALEZA (CE),FORTALEZA (CE),CE,Fortaleza,fortaleza,sim
+bi,GAMA (DF),GAMA (DF),DF,Gama,gama,sim
+bi,GOIÁS (GO),GOIÁS (GO),GO,Goiás,goias,sim
+bi,GRÊMIO (RS),GRÊMIO (RS),RS,Grêmio,gremio,sim
+bi,GRÊMIO BARUERI (SP),GRÊMIO BARUERI (SP),SP,,gremio barueri,nao
+bi,GUARANI (SP),GUARANI (SP),SP,Guarani,guarani,sim
+bi,GUARATINGUETÁ (SP),GUARATINGUETÁ (SP),SP,,guaratingueta,nao
+bi,ICASA (CE),ICASA (CE),CE,Icasa,icasa,sim
+bi,INTERNACIONAL (RS),INTERNACIONAL (RS),RS,Internacional,internacional,sim
+bi,IPATINGA (MG),IPATINGA (MG),MG,ipatinga,ipatinga,sim
+bi,ITUANO (SP),ITUANO (SP),SP,Ituano,ituano,sim
+bi,JOINVILLE (SC),JOINVILLE (SC),SC,Joinville,joinville,sim
+bi,JUVENTUDE (RS),JUVENTUDE (RS),RS,Juventude,juventude,sim
+bi,LONDRINA (PR),LONDRINA (PR),PR,Londrina,londrina,sim
+bi,LUVERDENSE (MT),LUVERDENSE (MT),MT,Luverdense,luverdense,sim
+bi,MACAÉ (RJ),MACAÉ (RJ),RJ,,macae,nao
+bi,MARÍLIA (SP),MARÍLIA (SP),SP,Marília,marilia,sim
+bi,MIRASSOL (SP),MIRASSOL (SP),SP,Mirassol,mirassol,sim
+bi,MOGI MIRIM (SP),MOGI MIRIM (SP),SP,,mogi mirim,nao
+bi,NOVORIZONTINO (SP),NOVORIZONTINO (SP),SP,Novorizontino,novorizontino,sim
+bi,NÁUTICO (PE),NÁUTICO (PE),PE,Náutico,nautico,sim
+bi,OESTE (SP),OESTE (SP),SP,Oeste,oeste,sim
+bi,OPERÁRIO (PR),OPERÁRIO (PR),PR,Operário,operario,sim
+bi,PALMEIRAS (SP),PALMEIRAS (SP),SP,Palmeiras,palmeiras,sim
+bi,PARANÁ (PR),PARANÁ (PR),PR,Paraná,parana,sim
+bi,PAULISTA (SP),PAULISTA (SP),SP,,paulista,nao
+bi,PAYSANDU (PA),PAYSANDU (PA),PA,Paysandu,paysandu,sim
+bi,PONTE PRETA (SP),PONTE PRETA (SP),SP,Ponte Preta,ponte preta,sim
+bi,PORTUGUESA (SP),PORTUGUESA (SP),SP,Portuguesa,portuguesa,sim
+bi,RED BULL BRAGANTINO (SP),RED BULL BRAGANTINO (SP),SP,Red Bull Bragantino,red bull bragantino,sim
+bi,REMO (PA),REMO (PA),PA,Remo,remo,sim
+bi,SALGUEIRO (PE),SALGUEIRO (PE),PE,Salgueiro,salgueiro,sim
+bi,SAMPAIO CORRÊA (MA),SAMPAIO CORRÊA (MA),MA,Sampaio Corrêa,sampaio correa,sim
+bi,SANTA CRUZ (PE),SANTA CRUZ (PE),PE,Santa Cruz,santa cruz,sim
+bi,SANTO ANDRÉ (SP),SANTO ANDRÉ (SP),SP,Santo André,santo andre,sim
+bi,SANTOS (SP),SANTOS (SP),SP,Santos,santos,sim
+bi,SPORT (PE),SPORT (PE),PE,Sport,sport,sim
+bi,SÃO BENTO (SP),SÃO BENTO (SP),SP,São Bento,sao bento,sim
+bi,SÃO BERNARDO (SP),SÃO BERNARDO (SP),SP,São Bernardo FC,sao bernardo,sim
+bi,SÃO CAETANO (SP),SÃO CAETANO (SP),SP,,sao caetano,nao
+bi,SÃO PAULO (SP),SÃO PAULO (SP),SP,São Paulo,sao paulo,sim
+bi,SÃO RAIMUNDO (AM),SÃO RAIMUNDO (AM),AM,São Raimundo,sao raimundo,sim
+bi,TOMBENSE (MG),TOMBENSE (MG),MG,Tombense,tombense,sim
+bi,TUPI (MG),TUPI (MG),MG,,tupi,nao
+bi,VASCO DA GAMA (RJ),VASCO DA GAMA (RJ),RJ,Vasco da Gama,vasco gama,sim
+bi,VILA NOVA (GO),VILA NOVA (GO),GO,Vila Nova,vila nova,sim
+bi,VITÓRIA (BA),VITÓRIA (BA),BA,Vitória,vitoria,sim
+bi,VOLTA REDONDA (RJ),VOLTA REDONDA (RJ),RJ,Volta Redonda,volta redonda,sim
+exibido,Itaporã,Itaporã,MS,,itapora,nao
+ogol,4-de-julho,4 de Julho,PI,Quatro de Julho,quatro julho,sim
+ogol,aa-colatina,AA Colatina,ES,,colatina,nao
+ogol,abc,ABC,RN,ABC,abc,sim
+ogol,aguia,Águia,PA,Águia de Marabá,aguia maraba,sim
+ogol,aguia-negra,Águia Negra,MS,Águia Negra,aguia negra,sim
+ogol,amapa,Amapá,AP,,amapa,nao
+ogol,america-mineiro,América Mineiro,MG,América,america,sim
+ogol,america-rn,América-RN,RN,América,america,sim
+ogol,aracruz,Aracruz,ES,,aracruz,nao
+ogol,arapongas,Arapongas,PR,,arapongas,nao
+ogol,asa,ASA,AL,ASA,asa,sim
+ogol,at-acreano,At. Acreano,AC,,at acreano,nao
+ogol,athletico-paranaense,Atlético Paranaense,PR,Athletico,atletico,sim
+ogol,atletico-ac,Atlético-AC,AC,Atlético,atletico,sim
+ogol,atletico-goianiense,Atlético Goianiense,GO,Atlético,atletico,sim
+ogol,atletico-mineiro,Atlético Mineiro,MG,Atlético,atletico,sim
+ogol,atletico-roraima,Atlético Roraima,RR,,atletico roraima,nao
+ogol,auto-esporte,Auto Esporte,PB,,auto,nao
+ogol,avai,Avaí,SC,Avaí,avai,sim
+ogol,bahia,Bahia,BA,Bahia,bahia,sim
+ogol,bahia-de-feira,Bahia de Feira,BA,Bahia de Feira,bahia feira,sim
+ogol,bangu,Bangu,RJ,Bangu,bangu,sim
+ogol,barbalha,Barbalha,CE,,barbalha,nao
+ogol,blumenau,Blumenau,SC,,blumenau,nao
+ogol,boa-esporte,Boa Esporte,MG,Boa Esporte,boa,sim
+ogol,boavista-rj,Boavista-RJ,RJ,Boavista,boavista,sim
+ogol,botafogo,Botafogo,RJ,Botafogo,botafogo,sim
+ogol,botafogo-pb,Botafogo-PB,PB,Botafogo,botafogo,sim
+ogol,botafogo-sp,Botafogo-SP,SP,Botafogo,botafogo,sim
+ogol,brasilia,Brasília,DF,Real Brasília,real brasilia,sim
+ogol,brasiliense,Brasiliense,DF,Brasiliense,brasiliense,sim
+ogol,brusque,Brusque,SC,Brusque,brusque,sim
+ogol,caicara,Caiçara,PI,,caicara,nao
+ogol,caldense,Caldense,MG,Caldense,caldense,sim
+ogol,camacari,Camaçari,BA,,camacari,nao
+ogol,cameta,Cametá,PA,Cametá,cameta,sim
+ogol,campinense,Campinense,PB,Campinense,campinense,sim
+ogol,capelense,Capelense,AL,,capelense,nao
+ogol,caxias,Caxias,RS,Caxias,caxias,sim
+ogol,ceara,Ceará,CE,Ceará,ceara,sim
+ogol,ceilandia,Ceilândia,DF,Ceilândia,ceilandia,sim
+ogol,cene,CENE,MS,,cene,nao
+ogol,chapecoense,Chapecoense,SC,Chapecoense,chapecoense,sim
+ogol,cianorte,Cianorte,PR,Cianorte,cianorte,sim
+ogol,comercial-ms,Comercial-MS,MS,,comercial,nao
+ogol,confianca,Confiança,SE,Confiança,confianca,sim
+ogol,corinthians,Corinthians,SP,Corinthians,corinthians,sim
+ogol,coritiba,Coritiba,PR,Coritiba,coritiba,sim
+ogol,cr-guara,CR Guará,DF,,cr guara,nao
+ogol,crac,CRAC,GO,CRAC,crac,sim
+ogol,crb,CRB,AL,CRB,crb,sim
+ogol,criciuma,Criciúma,SC,Criciúma,criciuma,sim
+ogol,cruzeiro,Cruzeiro,MG,Cruzeiro,cruzeiro,sim
+ogol,csa,CSA,AL,CSA,csa,sim
+ogol,cuiaba,Cuiabá,MT,Cuiabá,cuiaba,sim
+ogol,democrata-gv,Democrata-GV,MG,Democrata GV,democrata gv,sim
+ogol,desportiva-ferroviaria,Desportiva Ferroviária,ES,,desportiva ferroviaria,nao
+ogol,duque-de-caxias,Duque de Caxias,RJ,,duque caxias,nao
+ogol,fast-clube,Fast Clube,AM,Fast Clube,fast,sim
+ogol,ferroviario,Ferroviário,CE,Ferroviário,ferroviario,sim
+ogol,figueirense,Figueirense,SC,Figueirense,figueirense,sim
+ogol,flamengo,Flamengo,RJ,Flamengo,flamengo,sim
+ogol,flamengo-pi,Flamengo-PI,PI,,flamengo,nao
+ogol,fluminense,Fluminense,RJ,Fluminense,fluminense,sim
+ogol,fluminense-de-feira,Fluminense de Feira,BA,,fluminense feira,nao
+ogol,fortaleza,Fortaleza,CE,Fortaleza,fortaleza,sim
+ogol,gama,Gama,DF,Gama,gama,sim
+ogol,ge-brasil,GE Brasil,RS,Brasil,brasil,sim
+ogol,goianesia,Goianésia,GO,Goianésia,goianesia,sim
+ogol,goiania,Goiânia,GO,Goiânia,goiania,sim
+ogol,goias,Goiás,GO,Goiás,goias,sim
+ogol,goiatuba-ec,Goiatuba EC,GO,Goiatuba,goiatuba,sim
+ogol,gremio,Grêmio,RS,Grêmio,gremio,sim
+ogol,gremio-barueri,Grêmio Barueri,SP,,gremio barueri,nao
+ogol,guarani,Guarani,SP,Guarani,guarani,sim
+ogol,guarani-de-juazeiro,Guarani de Juazeiro,CE,,guarani juazeiro,nao
+ogol,gurupi,Gurupi,TO,,gurupi,nao
+ogol,horizonte,Horizonte,CE,Horizonte,horizonte,sim
+ogol,ibiracu,Ibiraçu,ES,,ibiracu,nao
+ogol,independencia-ac,Independência-AC,AC,Independência,independencia,sim
+ogol,internacional,Internacional,RS,Internacional,internacional,sim
+ogol,interporto,Interporto,TO,Interporto,interporto,sim
+ogol,ipatinga,Ipatinga,MG,ipatinga,ipatinga,sim
+ogol,itabaiana,Itabaiana,SE,Itabaiana,itabaiana,sim
+ogol,ji-parana,Ji-Paraná,RO,Ji-Paraná,ji parana,sim
+ogol,jmalucelli,JMalucelli,PR,,j malucelli,nao
+ogol,joinville,Joinville,SC,Joinville,joinville,sim
+ogol,juazeiro,Juazeiro,BA,,juazeiro,nao
+ogol,juventude,Juventude,RS,Juventude,juventude,sim
+ogol,juventude-mt,Juventude-MT,MT,,juventude,nao
+ogol,juventus-ac,Juventus-AC,AC,,juventus,nao
+ogol,kabure,Kaburé,TO,,kabure,nao
+ogol,lagartense,Lagartense,SE,,lagartense,nao
+ogol,lagarto-se,Lagarto-SE,SE,Lagarto,lagarto,sim
+ogol,lajeadense,Lajeadense,RS,,lajeadense,nao
+ogol,linhares-ec,Linhares EC,ES,,linhares,nao
+ogol,londrina,Londrina,PR,Londrina,londrina,sim
+ogol,luverdense,Luverdense,MT,Luverdense,luverdense,sim
+ogol,luziania,Luziânia,GO,,luziania,nao
+ogol,maranhao,Maranhão,MA,Maranhão,maranhao,sim
+ogol,mixto,Mixto,MT,Mixto,mixto,sim
+ogol,moto-club,Moto Club,MA,Moto Club,moto club,sim
+ogol,muniz-freire,Muniz Freire,ES,,muniz freire,nao
+ogol,nacional-am,Nacional-AM,AM,Nacional,nacional,sim
+ogol,nautico,Náutico,PE,Náutico,nautico,sim
+ogol,nautico-rr,Náutico-RR,RR,Náutico,nautico,sim
+ogol,naviraiense,Naviraiense,MS,,naviraiense,nao
+ogol,noroeste,Noroeste,SP,,noroeste,nao
+ogol,novo-hamburgo,Novo Hamburgo,RS,Novo Hamburgo,novo hamburgo,sim
+ogol,operario-ms,Operário-MS,MS,Operário,operario,sim
+ogol,oratorio,Oratório,AP,Oratório,oratorio,sim
+ogol,palmeiras,Palmeiras,SP,Palmeiras,palmeiras,sim
+ogol,paragominas,Paragominas,PA,Paragominas,paragominas,sim
+ogol,parana,Paraná,PR,Paraná,parana,sim
+ogol,parnahyba,Parnahyba,PI,Parnahyba,parnahyba,sim
+ogol,paysandu,Paysandu,PA,Paysandu,paysandu,sim
+ogol,picos,Picos,PI,Picos,picos,sim
+ogol,pinheiros-pr,Pinheiros-PR,PR,,pinheiros,nao
+ogol,placido-de-castro,Plácido de Castro,AC,,placido castro,nao
+ogol,ponte-preta,Ponte Preta,SP,Ponte Preta,ponte preta,sim
+ogol,porto-pe,Porto-PE,PE,,porto,nao
+ogol,portuguesa,Portuguesa,SP,Portuguesa,portuguesa,sim
+ogol,potiguar,Potiguar,RN,Potiguar,potiguar,sim
+ogol,princesa,Princesa,AM,Princesa do Solimões,princesa solimoes,sim
+ogol,real-noroeste,Real Noroeste,ES,Real Noroeste,real noroeste,sim
+ogol,red-bull-bragantino,Bragantino,SP,Red Bull Bragantino,red bull bragantino,sim
+ogol,remo,Remo,PA,Remo,remo,sim
+ogol,resende,Resende,RJ,Resende,resende,sim
+ogol,rio-branco-ac,Rio Branco-AC,AC,Rio Branco,rio branco,sim
+ogol,rio-branco-es,Rio Branco-ES,ES,Rio Branco,rio branco,sim
+ogol,rio-negro-am,Rio Negro-AM,AM,,rio negro,nao
+ogol,river-pi,River-PI,PI,River,river,sim
+ogol,rondonopolis,Rondonópolis,MT,,rondonopolis,nao
+ogol,salgueiro,Salgueiro,PE,Salgueiro,salgueiro,sim
+ogol,sampaio-correa,Sampaio Corrêa,MA,Sampaio Corrêa,sampaio correa,sim
+ogol,santa-cruz,Santa Cruz,PE,Santa Cruz,santa cruz,sim
+ogol,santa-cruz-rn,Santa Cruz-RN,RN,Santa Cruz,santa cruz,sim
+ogol,santa-rita,Santa Rita,AL,,santa rita,nao
+ogol,santo-andre,Santo André,SP,Santo André,santo andre,sim
+ogol,santos,Santos,SP,Santos,santos,sim
+ogol,santos-ap,Santos-AP,AP,,santos,nao
+ogol,sao-bernardo,São Bernardo,SP,São Bernardo FC,sao bernardo,sim
+ogol,sao-caetano,São Caetano,SP,,sao caetano,nao
+ogol,sao-jose,São José,RS,São José,sao jose,sim
+ogol,sao-jose-ap,São José-AP,AP,,sao jose,nao
+ogol,sao-luiz,São Luiz,RS,São Luiz,sao luiz,sim
+ogol,sao-paulo,São Paulo,SP,São Paulo,sao paulo,sim
+ogol,sao-raimundo-am,São Raimundo-AM,AM,São Raimundo,sao raimundo,sim
+ogol,sao-raimundo-rr,São Raimundo-RR,RR,São Raimundo,sao raimundo,sim
+ogol,se-ariquemes,SE Ariquemes,RO,,se ariquemes,nao
+ogol,sergipe,Sergipe,SE,Sergipe,sergipe,sim
+ogol,sinop,Sinop,MT,,sinop,nao
+ogol,sobradinho,Sobradinho,DF,,sobradinho,nao
+ogol,sorriso-ec,Sorriso EC,MT,,sorriso,nao
+ogol,sousa,Sousa,PB,Sousa,sousa,sim
+ogol,sport,Sport,PE,Sport,sport,sim
+ogol,sul-america,Sul América,AM,,sul america,nao
+ogol,taguatinga,Taguatinga,DF,,taguatinga,nao
+ogol,tiradentes-df,Tiradentes-DF,DF,,tiradentes,nao
+ogol,tombense,Tombense,MG,Tombense,tombense,sim
+ogol,trem,Trem,AP,Trem,trem,sim
+ogol,treze,Treze,PB,Treze,treze,sim
+ogol,tuna-luso,Tuna Luso,PA,Tuna Luso,tuna luso,sim
+ogol,tupi,Tupi,MG,,tupi,nao
+ogol,ubiratan-ms,Ubiratan-MS,MS,,ubiratan,nao
+ogol,uniao-bandeirante,União Bandeirante,PR,,uniao bandeirante,nao
+ogol,uniao-rondonopolis,União Rondonópolis,MT,União,uniao,sim
+ogol,vasco,Vasco,RJ,Vasco da Gama,vasco gama,sim
+ogol,veranopolis,Veranópolis,RS,,veranopolis,nao
+ogol,vila-nova,Vila Nova,GO,Vila Nova,vila nova,sim
+ogol,vilhena,Vilhena,RO,,vilhena,nao
+ogol,villa-nova-mg,Villa Nova-MG,MG,Villa Nova,villa nova,sim
+ogol,vitoria,Vitória,BA,Vitória,vitoria,sim
+ogol,vitoria-da-conquista,Vitória da Conquista,BA,,vitoria conquista,nao
+ogol,volta-redonda,Volta Redonda,RJ,Volta Redonda,volta redonda,sim
+ogol,xv-de-piracicaba,XV de Piracicaba,SP,XV de Piracicaba,xv piracicaba,sim
+ogol,ypiranga-ap,Ypiranga-AP,AP,Ypiranga,ypiranga,sim
+wiki,4 de Julho Esporte Clube,4 de Julho,PI,Quatro de Julho,quatro julho,sim
+wiki,ABC Futebol Clube,ABC,RN,ABC,abc,sim
+wiki,ADAP/Galo Maringá Futebol Clube,ADAP/Galo Maringá,PR,Maringá,maringa,sim
+wiki,Academia de Futebol Pérolas Negras,Pérolas Negras,RJ,Pérolas Negras,perolas negras,sim
+wiki,Afogados da Ingazeira Futebol Clube,Afogados,PE,Afogados,afogados,sim
+wiki,Agremiação Sportiva Arapiraquense,ASA,AL,ASA,asa,sim
+wiki,Alagoinhas Atlético Clube,Atlético de Alagoinhas,BA,Atlético,atletico,sim
+wiki,Alecrim Futebol Clube,Alecrim,RN,,alecrim,nao
+wiki,Alegrense Futebol Clube,Alegrense,ES,,alegrense,nao
+wiki,Amadense Esporte Clube,Amadense,SE,,amadense,nao
+wiki,Amapá Clube,Amapá,AP,,amapa,nao
+wiki,Amazonas Futebol Clube,Amazonas,AM,Amazonas,amazonas,sim
+wiki,America Football Club (Rio de Janeiro),América-RJ,RJ,,america,nao
+wiki,Americano Futebol Clube,Americano,RJ,,americano,nao
+wiki,América Football Club,América-RJ,RJ,,america,nao
+wiki,América Futebol Clube (AM),América-AM,AM,,america,nao
+wiki,América Futebol Clube (Amazonas),América-AM,AM,,america,nao
+wiki,América Futebol Clube (Belo Horizonte),América Mineiro,MG,América,america,sim
+wiki,América Futebol Clube (Pernambuco),América-PE,PE,,america,nao
+wiki,América Futebol Clube (Rio Grande do Norte),América de Natal,RN,América,america,sim
+wiki,América Futebol Clube (SP),América-SP,SP,,america,nao
+wiki,América Futebol Clube (Sergipe),América de Propriá,SE,,america propria,nao
+wiki,América Futebol Clube (São José do Rio Preto),América-SP,SP,,america,nao
+wiki,Andirá Esporte Clube,Andirá,AC,,andira,nao
+wiki,Anápolis Futebol Clube,Anápolis,GO,Anápolis,anapolis,sim
+wiki,Aquidauanense Futebol Clube,Aquidauanense,MS,Aquidauanense,aquidauanense,sim
+wiki,Araguaia Atlético Clube,Araguaia AC,MT,,araguaia,nao
+wiki,Araguaína Futebol e Regatas,Araguaína,TO,,araguaina,nao
+wiki,Arapongas Esporte Clube,Arapongas,PR,,arapongas,nao
+wiki,Araxá Esporte Clube,Araxá,MG,,araxa,nao
+wiki,Associação Acadêmica e Desportiva Vitória das Tabocas,A.D. Vitória,PE,,a d vitoria,nao
+wiki,Associação Atlética Alvorada,Alvorada,TO,,alvorada,nao
+wiki,Associação Atlética Anapolina,Anapolina,GO,,anapolina,nao
+wiki,Associação Atlética Aparecidense,Aparecidense,GO,Aparecidense,aparecidense,sim
+wiki,Associação Atlética Araguaia,AA Araguaia,MT,,araguaia,nao
+wiki,Associação Atlética Batel,Batel,PR,,batel,nao
+wiki,Associação Atlética Cabofriense,AA Cabofriense,RJ,,cabofriense,nao
+wiki,Associação Atlética Caldense,Caldense,MG,Caldense,caldense,sim
+wiki,Associação Atlética Colatina,Colatina,ES,,colatina,nao
+wiki,Associação Atlética Cori-Sabbá,Cori-Sabbá,PI,,cori sabba,nao
+wiki,Associação Atlética Corisabbá,Corisabbá,PI,,corisabba,nao
+wiki,Associação Atlética Coruripe,Coruripe,AL,,coruripe,nao
+wiki,Associação Atlética Francana,Francana,SP,,francana,nao
+wiki,Associação Atlética Iguaçu,Iguaçu,PR,,iguacu,nao
+wiki,Associação Atlética Internacional (Limeira),Inter de Limeira,SP,Inter de Limeira,inter limeira,sim
+wiki,Associação Atlética Luziânia,Luziânia,GO,,luziania,nao
+wiki,Associação Atlética Maguary,Maguary,PE,,maguary,nao
+wiki,Associação Atlética Ponte Preta,Ponte Preta,SP,Ponte Preta,ponte preta,sim
+wiki,Associação Atlética Portuguesa,Portuguesa Santista,SP,Portuguesa Santista,portuguesa santista,sim
+wiki,Associação Atlética Portuguesa (Rio de Janeiro),Portuguesa,RJ,Portuguesa,portuguesa,sim
+wiki,Associação Atlética Rioverdense,Rioverdense,GO,,rioverdense,nao
+wiki,Associação Atlética de Altos,Altos,PI,Altos,altos,sim
+wiki,Associação Beneficente e Esportiva Catalana e Ouvidorense,ABECAT,GO,,abecat,nao
+wiki,Associação Botafogo Futebol Clube,Botafogo-DF,DF,,botafogo,nao
+wiki,Associação Caçadorense de Desportos,Caçadorense,SC,,cacadorense,nao
+wiki,Associação Chapecoense de Futebol,Chapecoense,SC,Chapecoense,chapecoense,sim
+wiki,Associação Cultural Esporte Clube Baraúnas,Baraúnas,RN,,baraunas,nao
+wiki,Associação Cultural e Desportiva Potiguar,Potiguar de Mossoró,RN,Potiguar,potiguar,sim
+wiki,Associação Cultural e Desportiva Potyguar Seridoense,Potyguar Seridoense,RN,,potyguar seridoense,nao
+wiki,Associação Desportiva Bahia de Feira,Bahia de Feira,BA,Bahia de Feira,bahia feira,sim
+wiki,Associação Desportiva Cabofriense,Cabofriense,RJ,,cabofriense,nao
+wiki,Associação Desportiva Confiança,Confiança,SE,Confiança,confianca,sim
+wiki,Associação Desportiva Ferroviária Vale do Rio Doce,Desportiva Ferroviária,ES,,desportiva ferroviaria,nao
+wiki,Associação Desportiva Freipaulistano,Freipaulistano,SE,,frei paulistano,nao
+wiki,Associação Desportiva Iguatu,Iguatu,CE,Iguatu,iguatu,sim
+wiki,Associação Desportiva Itaboraí,Itaboraí,RJ,,itaborai,nao
+wiki,Associação Desportiva Jaruense,Jaruense,RO,,jaruense,nao
+wiki,Associação Desportiva Jequié,Jequié,BA,Jequié,jequie,sim
+wiki,Associação Desportiva Recreativa Cultural Icasa,Icasa,CE,Icasa,icasa,sim
+wiki,Associação Desportiva Senador Guiomard,ADESG,AC,,adesg,nao
+wiki,Associação Desportiva São Caetano,São Caetano,SP,,sao caetano,nao
+wiki,Associação Desportiva Vasco da Gama,Vasco-AC,AC,,vasco,nao
+wiki,Associação Esportiva Araçatuba,Araçatuba,SP,,aracatuba,nao
+wiki,Associação Esportiva Caxiense,Caxiense,MA,,caxiense,nao
+wiki,Associação Esportiva Real,Real,RR,,real,nao
+wiki,Associação Esportiva Recreativa Engenheiro Beltrão,Engenheiro Beltrão,PR,,engenheiro beltrao,nao
+wiki,Associação Esportiva Tiradentes,Tiradentes-CE,CE,,tiradentes,nao
+wiki,Associação Esportiva Velo Clube Rioclarense,Velo Clube,SP,,velo,nao
+wiki,Associação Ferroviária de Esportes,Ferroviária,SP,Ferroviária,ferroviaria,sim
+wiki,Associação Jaguaré Esporte Clube,Jaguaré,ES,,jaguare,nao
+wiki,Associação Olímpica de Itabaiana,Itabaiana,SE,Itabaiana,itabaiana,sim
+wiki,Associação Portuguesa de Desportos,Portuguesa,SP,Portuguesa,portuguesa,sim
+wiki,Associação Sportiva Sociedade Unida,ASSU,RN,,assu,nao
+wiki,Athletic Club (Minas Gerais),Athletic,MG,Athletic,athletic,sim
+wiki,Atlético Acreano,Atlético Acreano,AC,Atlético,atletico,sim
+wiki,Atlético Cajazeirense de Desportos,Atlético Cajazeirense,PB,,atletico,nao
+wiki,Atlético Clube Corintians,Corintians de Caicó,RN,,corintians caico,nao
+wiki,Atlético Clube Goianiense,Atlético Goianiense,GO,Atlético,atletico,sim
+wiki,Atlético Clube Izabelense,Izabelense,PA,,izabelense,nao
+wiki,Atlético Clube Juventus,Juventus-AC,AC,,juventus,nao
+wiki,Atlético Clube Lagartense,Lagartense,SE,,lagartense,nao
+wiki,Atlético Clube Paranavaí,Paranavaí,PR,,paranavai,nao
+wiki,Atlético Monte Azul,Monte Azul,SP,Monte Azul,monte azul,sim
+wiki,Atlético Progresso Clube,Progresso,RR,,progresso,nao
+wiki,Atlético Rio Negro Clube (Amazonas),Rio Negro-AM,AM,,rio negro,nao
+wiki,Atlético Rio Negro Clube (Manaus),Rio Negro-AM,AM,,rio negro,nao
+wiki,Atlético Rio Negro Clube (Roraima),Rio Negro-RR,RR,,rio negro,nao
+wiki,Atlético Roraima Clube,Atlético Roraima,RR,,atletico roraima,nao
+wiki,Audax Rio de Janeiro Esporte Clube,Audax Rio,RJ,Audax Rio,audax rio,sim
+wiki,Auto Esporte Clube (PB),Auto Esporte,PB,,auto,nao
+wiki,Auto Esporte Clube (Paraíba),Auto Esporte-PB,PB,,auto,nao
+wiki,Avaí Futebol Clube,Avaí,SC,Avaí,avai,sim
+wiki,Azuriz Futebol Clube,Azuriz,PR,Azuriz,azuriz,sim
+wiki,Bacabal Esporte Clube,Bacabal,MA,,bacabal,nao
+wiki,Bangu Atlético Clube,Bangu,RJ,Bangu,bangu,sim
+wiki,Barbalha Futebol Clube,Barbalha,CE,,barbalha,nao
+wiki,Barcelona Futebol Clube,Barcelona de Ilhéus,BA,Barcelona,barcelona,sim
+wiki,Barcelona Futebol Clube (Rondônia),Barcelona-RO,RO,Barcelona,barcelona,sim
+wiki,Barra Futebol Clube (Rio de Janeiro),Barra de Teresópolis,RJ,,barra teresopolis,nao
+wiki,Barra Futebol Clube (Santa Catarina),Barra-SC,SC,Barra,barra,sim
+wiki,Barra Mansa Futebol Clube,Barra Mansa,RJ,,barra mansa,nao
+wiki,Barra do Garças Futebol Clube,Barra do Garças,MT,,barra garcas,nao
+wiki,Barras Futebol Club,Barras,PI,,barras,nao
+wiki,Baré Esporte Clube,Baré,RR,,bare,nao
+wiki,Bayer Esporte Clube,Bayer,RJ,,bayer,nao
+wiki,Belo Jardim Futebol Clube,Belo Jardim,PE,,belo jardim,nao
+wiki,Betim Futebol,Betim Futebol,MG,,betim,nao
+wiki,Blumenau Esporte Clube,Blumenau,SC,,blumenau,nao
+wiki,Blumenau Esporte Clube (1919),Blumenau,SC,,blumenau,nao
+wiki,Boa Esporte Clube,Ituiutaba,MG,Boa Esporte,boa,sim
+wiki,Boavista Sport Club,Boavista-RJ,RJ,Boavista,boavista,sim
+wiki,Bosque Formosa Esporte Clube,Formosa,GO,,formosa,nao
+wiki,Botafogo Futebol Clube (João Pessoa),Botafogo-PB,PB,Botafogo,botafogo,sim
+wiki,Botafogo Futebol Clube (Ribeirão Preto),Botafogo-SP,SP,Botafogo,botafogo,sim
+wiki,Botafogo de Futebol e Regatas,Botafogo,RJ,Botafogo,botafogo,sim
+wiki,Bragantino Clube do Pará,Bragantino-PA,PA,,bragantino,nao
+wiki,Brasiliense Futebol Clube,Brasiliense,DF,Brasiliense,brasiliense,sim
+wiki,Brasília Futebol Clube,Brasília,DF,Real Brasília,real brasilia,sim
+wiki,Brusque Futebol Clube,Brusque,SC,Brusque,brusque,sim
+wiki,CFZ de Brasília Sociedade Esportiva,CFZ,GO,,cfz,nao
+wiki,Cacerense Esporte Clube,Cacerense,MT,,cacerense,nao
+wiki,Cachoeiro Futebol Clube,Cachoeiro,ES,,cachoeiro,nao
+wiki,Caldas Esporte Clube,Caldas,GO,,caldas,nao
+wiki,Camaçari Futebol Clube,Camaçari,BA,,camacari,nao
+wiki,Camboriú Futebol Clube,Camboriú,SC,Camboriú,camboriu,sim
+wiki,Cametá Sport Club,Cametá,PA,Cametá,cameta,sim
+wiki,Campinense Clube,Campinense,PB,Campinense,campinense,sim
+wiki,Campo Grande Atlético Clube,Campo Grande,RJ,,campo grande,nao
+wiki,Canoas Sport Club,Ulbra,RS,,ulbra,nao
+wiki,Capital Clube de Futebol,Capital-DF,DF,Capital,capital,sim
+wiki,Capital Futebol Clube,Capital-TO,TO,Capital,capital,sim
+wiki,Capivariano Futebol Clube,Capivariano,SP,,capivariano,nao
+wiki,Cascavel Esporte Clube,Cascavel,PR,FC Cascavel,cascavel,sim
+wiki,Castanhal Esporte Clube,Castanhal,PA,Castanhal,castanhal,sim
+wiki,Catuense Futebol S/A,Catuense,BA,,catuense,nao
+wiki,Caucaia Esporte Clube,Caucaia,CE,Caucaia,caucaia,sim
+wiki,Caxias Futebol Clube,Caxias FC,SC,,caxias,nao
+wiki,Ceará Sporting Club,Ceará,CE,Ceará,ceara,sim
+wiki,Ceilândia Esporte Clube,Ceilândia,DF,Ceilândia,ceilandia,sim
+wiki,Central Sport Club,Central,PE,Central,central,sim
+wiki,Centro Educativo Recreativo Associação Atlética São Mateus,São Mateus,ES,,sao mateus,nao
+wiki,Centro Sportivo Alagoano,CSA,AL,CSA,csa,sim
+wiki,Centro Sportivo Capelense,Capelense,AL,,capelense,nao
+wiki,Centro Sportivo Maruinense,Maruinense,SE,,maruinense,nao
+wiki,Centro de Formação de Atletas do Tirol,Tirol,CE,,tirol,nao
+wiki,Centro de Futebol Amazônia,CFA,RO,,cfa,nao
+wiki,Centro de Futebol Zico do Rio Sociedade Esportiva,CFZ,RJ,,cfz,nao
+wiki,Centro de Treinamento Edmílson Colatina Futebol Clube,CTE Colatina,ES,,cte colatina,nao
+wiki,Cerâmica Atlético Clube,Cerâmica,RS,,ceramica,nao
+wiki,Chapadinha Futebol Clube,Chapadinha,MA,,chapadinha,nao
+wiki,Cianorte Futebol Clube,Cianorte,PR,Cianorte,cianorte,sim
+wiki,Club Athletico Paranaense,Atlético Paranaense,PR,Athletico,atletico,sim
+wiki,Club Sportivo Sergipe,Sergipe,SE,Sergipe,sergipe,sim
+wiki,Club de Regatas Vasco da Gama,Vasco da Gama,RJ,Vasco da Gama,vasco gama,sim
+wiki,Clube 15 de Novembro,15 de Novembro,RS,,15 novembro,nao
+wiki,Clube Atlético Bandeirante,Bandeirante-DF,DF,,bandeirante,nao
+wiki,Clube Atlético Bragantino,Bragantino,SP,Red Bull Bragantino,red bull bragantino,sim
+wiki,Clube Atlético Douradense,Douradense,MS,,douradense,nao
+wiki,Clube Atlético Hermann Aichinger,Atlético de Ibirama,SC,,atletico ibirama,nao
+wiki,Clube Atlético Itapemirim,Atlético Itapemirim,ES,,atletico itapemirim,nao
+wiki,Clube Atlético Juventus,Juventus,SP,,juventus,nao
+wiki,Clube Atlético Linense,Linense,SP,,linense,nao
+wiki,Clube Atlético Metropolitano,Metropolitano,SC,,metropolitano,nao
+wiki,Clube Atlético Mineiro,Atlético Mineiro,MG,Atlético,atletico,sim
+wiki,Clube Atlético Patrocinense,Patrocinense,MG,Patrocinense,patrocinense,sim
+wiki,Clube Atlético Penapolense,Penapolense,SP,,penapolense,nao
+wiki,Clube Atlético Pernambucano,Atlético Pernambucano,PE,,atletico pernambucano,nao
+wiki,Clube Atlético Potiguar,Potiguar,RN,Potiguar,potiguar,sim
+wiki,Clube Atlético Sorocaba,Atlético Sorocaba,SP,,atletico sorocaba,nao
+wiki,Clube Atlético Tubarão,Tubarão,SC,,tubarao,nao
+wiki,Clube Atlético Votuporanguense,Votuporanguense,SP,Votuporanguense,votuporanguense,sim
+wiki,Clube Atlético do Porto,Porto,PE,,porto,nao
+wiki,Clube Desportivo Sete de Setembro,Sete de Dourados,MS,Dourados,dourados,sim
+wiki,Clube Esportivo Aimoré,Aimoré,RS,Aimoré,aimore,sim
+wiki,Clube Esportivo Bento Gonçalves,Esportivo,RS,Esportivo,,sim
+wiki,Clube Esportivo Dom Bosco,Dom Bosco,MT,,dom bosco,nao
+wiki,Clube Esportivo Guará,Esportivo Guará,DF,,guara,nao
+wiki,Clube Esportivo Lajeadense,Lajeadense,RS,,lajeadense,nao
+wiki,Clube Esportivo Naviraiense,Naviraiense,MS,,naviraiense,nao
+wiki,Clube Esportivo Nova Esperança,CENE,MS,,cene,nao
+wiki,Clube Esportivo Operário Várzea-Grandense,Operário-MT,MT,Operário,operario,sim
+wiki,Clube Esportivo Rio Branco,Rio Branco,RJ,,rio branco,nao
+wiki,Clube Esportivo de Futebol,Esportivo de Passos,MG,,passos,nao
+wiki,Clube Laguna SAF,Laguna,RN,,laguna,nao
+wiki,Clube Municipal Ananindeua,Ananindeua,PA,,ananindeua,nao
+wiki,Clube Náutico Capibaribe,Náutico,PE,Náutico,nautico,sim
+wiki,Clube Náutico Marcílio Dias,Marcílio Dias,SC,Marcílio Dias,marcilio dias,sim
+wiki,Clube Recreativo e Atlético Catalano,CRAC,GO,CRAC,crac,sim
+wiki,Clube Sociedade Esportiva,CSE,AL,CSE,cse,sim
+wiki,Clube de Futebol da Amazônia,CFA,RO,,cfa,nao
+wiki,Clube de Regatas Brasil,CRB,AL,CRB,crb,sim
+wiki,Clube de Regatas Guará,Guará,DF,,guara,nao
+wiki,Clube de Regatas do Flamengo,Flamengo,RJ,Flamengo,flamengo,sim
+wiki,Clube do Remo,Remo,PA,Remo,remo,sim
+wiki,Colinas Esporte Clube,Colinas,TO,,colinas,nao
+wiki,Colo Colo de Futebol e Regatas,Colo Colo,BA,,colo colo,nao
+wiki,Colorado Esporte Clube,Colorado,PR,,colorado,nao
+wiki,Comercial Atlético Clube,Comercial-PI,PI,,comercial,nao
+wiki,Comercial Futebol Clube (Ribeirão Preto),Comercial-SP,SP,,comercial,nao
+wiki,Concórdia Atlético Clube,Concórdia,SC,Concórdia,concordia,sim
+wiki,Cordino Esporte Clube,Cordino,MA,Cordino,cordino,sim
+wiki,Coritiba Foot Ball Club,Coritiba,PR,Coritiba,coritiba,sim
+wiki,Coroatá Futebol Clube,Coroatá,MA,,coroata,nao
+wiki,Corumbaense Futebol Clube,Corumbaense,MS,,corumbaense,nao
+wiki,Costa Rica Esporte Clube,Costa Rica,MS,Costa Rica,costa rica,sim
+wiki,Coxim Atlético Clube,Coxim,MS,,coxim,nao
+wiki,Crato Esporte Clube,Crato,CE,Crato,crato,sim
+wiki,Criciúma Esporte Clube,Criciúma,SC,Criciúma,criciuma,sim
+wiki,Cristal Atlético Clube,Cristal,AP,,cristal,nao
+wiki,Cruzeiro Esporte Clube,Cruzeiro,MG,Cruzeiro,cruzeiro,sim
+wiki,Cuiabá Esporte Clube,Cuiabá,MT,Cuiabá,cuiaba,sim
+wiki,Decisão Goiana Futebol Clube,Decisão Goiana,PE,,decisao goiana,nao
+wiki,Democrata Futebol Clube,Democrata-SL,MG,Democrata SL,democrata sl,sim
+wiki,Dourados Atlético Clube,Dourados,MS,Dourados,dourados,sim
+wiki,Duque de Caxias Atlético Clube,Duque de Caxias-MA,MA,,duque caxias,nao
+wiki,Duque de Caxias Futebol Clube,Duque de Caxias,RJ,,duque caxias,nao
+wiki,Esporte Clube Aracruz,Aracruz,ES,,aracruz,nao
+wiki,Esporte Clube Avenida,Avenida,RS,Avenida,avenida,sim
+wiki,Esporte Clube Bahia,Bahia,BA,Bahia,bahia,sim
+wiki,Esporte Clube Comercial,Comercial-MS,MS,,comercial,nao
+wiki,Esporte Clube Corinthians,Corinthians de Presidente Prudente,SP,Corinthians,corinthians,sim
+wiki,Esporte Clube Cruzeiro (Porto Alegre),Cruzeiro-RS,RS,,cruzeiro,nao
+wiki,Esporte Clube Cruzeiro Arapiraca,Cruzeiro de Arapiraca,AL,Cruzeiro,cruzeiro,sim
+wiki,Esporte Clube Democrata,Democrata GV,MG,Democrata GV,democrata gv,sim
+wiki,Esporte Clube Dom Pedro Bandeirante,Dom Pedro,DF,,dom pedro,nao
+wiki,Esporte Clube Espigão,Espigão,RO,,espigao,nao
+wiki,Esporte Clube Flamengo,Flamengo-PI,PI,,flamengo,nao
+wiki,Esporte Clube Guarani,Guarani-VA,RS,,guarani va,nao
+wiki,Esporte Clube Internacional,Inter de Santa Maria,RS,,inter santa maria,nao
+wiki,Esporte Clube Internacional (Lages),Inter de Lages,SC,,internacional,nao
+wiki,Esporte Clube Jacuipense,Jacuipense,BA,Jacuipense,jacuipense,sim
+wiki,Esporte Clube Juventude,Juventude,RS,Juventude,juventude,sim
+wiki,Esporte Clube Limoeiro,Esporte Limoeiro,CE,,limoeiro,nao
+wiki,Esporte Clube Macapá,Macapá,AP,,macapa,nao
+wiki,Esporte Clube Noroeste,Noroeste,SP,,noroeste,nao
+wiki,Esporte Clube Novo Hamburgo,Novo Hamburgo,RS,Novo Hamburgo,novo hamburgo,sim
+wiki,Esporte Clube Operário,Operário,MT,Operário,operario,sim
+wiki,Esporte Clube Pelotas,Pelotas,RS,,pelotas,nao
+wiki,Esporte Clube Poções,Poções,BA,,pocoes,nao
+wiki,Esporte Clube Primavera,Primavera,SP,,primavera,nao
+wiki,Esporte Clube Primeiro Passo Vitória da Conquista,Vitória da Conquista,BA,,vitoria conquista,nao
+wiki,Esporte Clube Próspera,Próspera,SC,Próspera,prospera,sim
+wiki,Esporte Clube Rio Verde,Rio Verde,GO,,rio verde,nao
+wiki,Esporte Clube Santo André,Santo André,SP,Santo André,santo andre,sim
+wiki,Esporte Clube São Bento,São Bento,SP,São Bento,sao bento,sim
+wiki,Esporte Clube São José,São José-RS,RS,São José,sao jose,sim
+wiki,Esporte Clube São Luiz,São Luíz,RS,São Luiz,sao luiz,sim
+wiki,Esporte Clube Taveirópolis,Taveirópolis,MS,,taveiropolis,nao
+wiki,Esporte Clube Tigres do Brasil,Tigres do Brasil,RJ,,tigres brasil,nao
+wiki,Esporte Clube Viana,Viana,MA,,viana,nao
+wiki,Esporte Clube Vitória,Vitória,BA,Vitória,vitoria,sim
+wiki,Esporte Clube XV de Novembro (Jaú),XV de Jaú,SP,,xv jau,nao
+wiki,Esporte Clube XV de Novembro (Piracicaba),XV de Piracicaba,SP,XV de Piracicaba,xv piracicaba,sim
+wiki,Esporte Clube Água Santa,Água Santa,SP,Água Santa,agua santa,sim
+wiki,Esporte Clube Águia Negra,Águia Negra,MS,Águia Negra,aguia negra,sim
+wiki,Estanciano Esporte Clube,Estanciano,SE,,estanciano,nao
+wiki,Estrela do Norte Futebol Clube,Estrela do Norte,ES,,estrela norte,nao
+wiki,Estudantes Sport Club,Estudantes,PE,,estudantes,nao
+wiki,Fabril Esporte Clube,Fabril,MG,,fabril,nao
+wiki,Falcon Futebol Clube,Falcon,SE,Falcon,falcon,sim
+wiki,Feirense Futebol Clube,Feirense,BA,,feirense,nao
+wiki,Ferroviário Atlético Clube (Ceará),Ferroviário,CE,Ferroviário,ferroviario,sim
+wiki,Ferroviário Atlético Clube (Fortaleza),Ferroviário,CE,Ferroviário,ferroviario,sim
+wiki,Figueirense Futebol Clube,Figueirense,SC,Figueirense,figueirense,sim
+wiki,Flamengo Sport Club de Arcoverde,Flamengo de Arcoverde,PE,,flamengo arcoverde,nao
+wiki,Flamengo do Piauí,Flamengo,PI,,flamengo,nao
+wiki,Floresta Esporte Clube,Floresta,CE,Floresta,floresta,sim
+wiki,Fluminense Esporte Clube,Fluminense-PI,PI,Fluminense,fluminense,sim
+wiki,Fluminense Football Club,Fluminense,RJ,Fluminense,fluminense,sim
+wiki,Fluminense de Feira Futebol Clube,Fluminense de Feira,BA,,fluminense feira,nao
+wiki,Fortaleza Esporte Clube,Fortaleza,CE,Fortaleza,fortaleza,sim
+wiki,Foz do Iguaçu Futebol Clube,Foz do Iguaçu,PR,,foz,nao
+wiki,Friburguense Atlético Clube,Friburguense,RJ,,friburguense,nao
+wiki,Futebol Clube Atlético Cearense,Atlético Cearense,CE,Atlético,atletico,sim
+wiki,Futebol Clube Cascavel,FC Cascavel,PR,FC Cascavel,cascavel,sim
+wiki,Futebol Clube Pantanal,FC Pantanal,MS,,pantanal,nao
+wiki,Futebol Clube Santa Cruz,Santa Cruz-RS,RS,Santa Cruz,santa cruz,sim
+wiki,Galvez Esporte Clube,Galvez,AC,Galvez,galvez,sim
+wiki,Galícia Esporte Clube,Galícia,BA,,galicia,nao
+wiki,Globo Futebol Clube,Globo,RN,Globo,globo,sim
+wiki,Goianésia Esporte Clube,Goianésia,GO,Goianésia,goianesia,sim
+wiki,Goiatuba Esporte Clube,Goiatuba,GO,Goiatuba,goiatuba,sim
+wiki,Goiás Esporte Clube,Goiás,GO,Goiás,goias,sim
+wiki,Goiânia Esporte Clube,Goiânia,GO,Goiânia,goiania,sim
+wiki,Goytacaz Futebol Clube,Goytacaz,RJ,,goytacaz,nao
+wiki,Grêmio Atlético Coariense,Grêmio Coariense,AM,,gremio coariense,nao
+wiki,Grêmio Atlético Sampaio,GAS,RR,GAS,gas,sim
+wiki,Grêmio Barueri Futebol Ltda.,Grêmio Barueri,SP,,gremio barueri,nao
+wiki,Grêmio Desportivo Prudente,Grêmio Prudente,SP,,gremio prudente,nao
+wiki,Grêmio Esportivo Anápolis,Grêmio Anápolis,GO,Grêmio Anápolis,gremio anapolis,sim
+wiki,Grêmio Esportivo Brasil,Brasil de Pelotas,RS,Brasil,brasil,sim
+wiki,Grêmio Esportivo Glória,Glória,RS,Glória,gloria,sim
+wiki,Grêmio Esportivo Jaciara,Jaciara,MT,,jaciara,nao
+wiki,Grêmio Esportivo Juventus,Juventus,SC,Juventus,juventus,sim
+wiki,Grêmio Esportivo Novorizontino,Novorizontino,SP,Novorizontino,novorizontino,sim
+wiki,Grêmio Esportivo Sapucaiense,Sapucaiense,RS,,sapucaiense,nao
+wiki,Grêmio Esportivo Sãocarlense,Sãocarlense,SP,,saocarlense,nao
+wiki,Grêmio Esportivo Tiradentes,Tiradentes-DF,DF,,tiradentes,nao
+wiki,Grêmio Esportivo de Jaciara,Grêmio Jaciara,MT,,gremio jaciara,nao
+wiki,Grêmio Foot-Ball Porto Alegrense,Grêmio,RS,Grêmio,gremio,sim
+wiki,Grêmio Maringá S/S Ltda,Grêmio Maringá,PR,Maringá,maringa,sim
+wiki,Grêmio Novorizontino,Novorizontino,SP,Novorizontino,novorizontino,sim
+wiki,Grêmio Osasco Audax,Audax,SP,,audax,nao
+wiki,Grêmio Recreativo Serrano,Serrano-PB,PB,,serrano,nao
+wiki,Grêmio de Esportes Maringá,Grêmio Maringá,PR,Maringá,maringa,sim
+wiki,Guajará Esporte Clube,Guajará,RO,,guajara,nao
+wiki,Guaporé Futebol Clube,Guaporé,RO,,guapore,nao
+wiki,Guarani Esporte Clube (Ceará),Guarani de Juazeiro,CE,,guarani juazeiro,nao
+wiki,Guarani Esporte Clube (MG),Guarani-MG,MG,,guarani,nao
+wiki,Guarani Esporte Clube (Minas Gerais),Guarani-MG,MG,,guarani,nao
+wiki,Guarani Futebol Clube,Guarani,SP,Guarani,guarani,sim
+wiki,Guarani de Palhoça Futebol Ltda.,Guarani de Palhoça,SC,,guarani palhoca,nao
+wiki,Guarany Futebol Clube,Guarany de Bagé,RS,Guarany de Bagé,guarany bage,sim
+wiki,Guarany Sporting Club,Guarany,CE,Guarany de Sobral,guarany sobral,sim
+wiki,Guaratinguetá Futebol Ltda.,Guaratinguetá,SP,,guaratingueta,nao
+wiki,Gurupi Esporte Clube,Gurupi,TO,,gurupi,nao
+wiki,Gálatas Esporte Clube,Espirito Santo,ES,,espirito santo,nao
+wiki,Hercílio Luz Futebol Clube,Hercílio Luz,SC,Hercílio Luz,hercilio luz,sim
+wiki,Holanda Esporte Clube,Holanda,AM,,holanda,nao
+wiki,Horizonte Futebol Clube,Horizonte,CE,Horizonte,horizonte,sim
+wiki,Icasa Esporte Clube,Icasa,CE,Icasa,icasa,sim
+wiki,Independente Atlético Clube,Independente-PA,PA,,independente,nao
+wiki,Independente Esporte Clube,Independente-AP,AP,Independente,independente,sim
+wiki,Independente Futebol São Joseense,São Joseense,PR,Sãojoseense,saojoseense,sim
+wiki,Independência Futebol Clube,Independência,AC,Independência,independencia,sim
+wiki,Inhumas Esporte Clube,Inhumas,GO,,inhumas,nao
+wiki,Instituto de Administração de Projetos Educacionais Futebol Clube,IAPE,MA,,iape,nao
+wiki,Intercap Esporte Clube,Intercap,TO,,intercap,nao
+wiki,Interporto Futebol Clube,Interporto,TO,Interporto,interporto,sim
+wiki,Ipatinga Futebol Clube,Ipatinga,MG,ipatinga,ipatinga,sim
+wiki,Iporá Esporte Clube,Iporá,GO,Iporá,ipora,sim
+wiki,Iraty Sport Club,Iraty,PR,,iraty,nao
+wiki,Itabirito Futebol Clube,Itabirito,MG,Itabirito,itabirito,sim
+wiki,Itabuna Esporte Clube,Itabuna,BA,Itabuna,itabuna,sim
+wiki,Itaperuna Esporte Clube,Porto Alegre,RJ,,porto alegre,nao
+wiki,Itapipoca Esporte Clube,Itapipoca,CE,,itapipoca,nao
+wiki,Ituano Futebol Clube,Ituano,SP,Ituano,ituano,sim
+wiki,Itumbiara Esporte Clube,Itumbiara,GO,,itumbiara,nao
+wiki,Ivinhema Futebol Clube,Ivinhema,MS,,ivinhema,nao
+wiki,J.Malucelli Futebol S/A,J.Malucelli,PR,,j malucelli,nao
+wiki,JV Lideral Futebol Clube,JV Lideral,MA,,jv lideral,nao
+wiki,Jacobina Esporte Clube,Jacobina,BA,,jacobina,nao
+wiki,Jacyobá Atlético Clube,Jaciobá,AL,,jacioba,nao
+wiki,Jaraguá Esporte Clube,Jaraguá,GO,Jaraguá,jaragua,sim
+wiki,Ji-Paraná Futebol Clube,Ji-Paraná,RO,Ji-Paraná,ji parana,sim
+wiki,Joinville Esporte Clube,Joinville,SC,Joinville,joinville,sim
+wiki,Juazeiro Social Club,Juazeiro,BA,,juazeiro,nao
+wiki,Juazeiro Social Clube,Juazeiro,BA,,juazeiro,nao
+wiki,Kaburé Esporte Clube,Kaburé,TO,,kabure,nao
+wiki,Lagarto Esporte Clube,Lagarto EC,SE,Lagarto,lagarto,sim
+wiki,Lagarto Futebol Clube,Lagarto,SE,Lagarto,lagarto,sim
+wiki,Legião Futebol Clube,Legião,DF,,legiao,nao
+wiki,Linhares Esporte Clube,Linhares,ES,,linhares,nao
+wiki,Linhares Futebol Clube,Linhares,ES,,linhares,nao
+wiki,Londrina Esporte Clube,Londrina,PR,Londrina,londrina,sim
+wiki,Luminense Atlético Clube,Luminense,MA,,luminense,nao
+wiki,Luverdense Esporte Clube,Luverdense,MT,Luverdense,luverdense,sim
+wiki,Macaé Esporte Futebol Clube,Macaé,RJ,,macae,nao
+wiki,Madureira Esporte Clube,Madureira,RJ,Madureira,madureira,sim
+wiki,Manauara Esporte Clube,Manauara,AM,Manauara,manauara,sim
+wiki,Manaus Futebol Clube,Manaus,AM,Manaus,manaus,sim
+wiki,Manchete Futebol Clube do Recife,Santo Amaro,PE,,santo amaro,nao
+wiki,Maracanã Esporte Clube,Maracanã-CE,CE,Maracanã,maracana,sim
+wiki,Maranhão Atlético Clube,Maranhão,MA,Maranhão,maranhao,sim
+wiki,Maricá Futebol Clube,Maricá,RJ,Maricá,marica,sim
+wiki,Maringá Futebol Clube (2010),Maringá,PR,Maringá,maringa,sim
+wiki,Marília Atlético Clube,Marília,SP,Marília,marilia,sim
+wiki,Mineiros Esporte Clube,Mineiros,GO,,mineiros,nao
+wiki,Mirassol Futebol Clube,Mirassol,SP,Mirassol,mirassol,sim
+wiki,Misto Esporte Clube,Misto,MS,,misto,nao
+wiki,Mixto Esporte Clube,Mixto,MT,Mixto,mixto,sim
+wiki,Mogi Mirim Esporte Clube,Mogi Mirim,SP,,mogi mirim,nao
+wiki,Monte Roraima Futebol Clube,Monte Roraima,RR,,monte roraima,nao
+wiki,Moto Club,Moto Club,MA,Moto Club,moto club,sim
+wiki,Moto Club de São Luís,Moto Clube,MA,Moto Club,moto club,sim
+wiki,Murici Futebol Clube,Murici,AL,Murici,murici,sim
+wiki,Nacional Atlético Clube (Paraná),Nacional-PR,PR,,nacional,nao
+wiki,Nacional Atlético Clube (Patos),Nacional de Patos,PB,Nacional,nacional,sim
+wiki,Nacional Atlético Clube (São Paulo),Nacional-SP,SP,,nacional,nao
+wiki,Nacional Esporte Clube Ltda,Nacional-MG,MG,,nacional,nao
+wiki,Nacional Fast Clube,Fast Clube,AM,Fast Clube,fast,sim
+wiki,Nacional Futebol Clube (Amazonas),Nacional-AM,AM,Nacional,nacional,sim
+wiki,Nacional Futebol Clube (Manaus),Nacional-AM,AM,Nacional,nacional,sim
+wiki,Nauás Esporte Clube,Nauás,AC,,nauas,nao
+wiki,Nova Iguaçu Futebol Clube,Nova Iguaçu,RJ,Nova Iguaçu,nova iguacu,sim
+wiki,Nova Mutum Esporte Clube,Nova Mutum,MT,Nova Mutum,nova mutum,sim
+wiki,Nova Venécia Futebol Clube,Nova Venécia,ES,Nova Venécia,nova venecia,sim
+wiki,Novo Futebol Clube,Novo,MS,,novo,nao
+wiki,Novo Horizonte Futebol Clube,Novo Horizonte,GO,,novo horizonte,nao
+wiki,Náutico Futebol Clube,Náutico-RR,RR,Náutico,nautico,sim
+wiki,Olaria Atlético Clube,Olaria,RJ,Olaria,olaria,sim
+wiki,Olímpico Pirambu Futebol Clube,Pirambu,SE,,pirambu,nao
+wiki,Operário Ferroviário Esporte Clube,Operário Ferroviário,PR,Operário,operario,sim
+wiki,Operário Futebol Clube,Operário-MS,MS,Operário,operario,sim
+wiki,Operário Futebol Clube (Mato Grosso),Operário FC,MT,Operário,operario,sim
+wiki,Oratório Recreativo Clube,Oratório,AP,Oratório,oratorio,sim
+wiki,Osasco Sporting,Oeste,SP,Oeste,oeste,sim
+wiki,Pacajus Esporte Clube,Pacajus,CE,Pacajus,pacajus,sim
+wiki,Palmas Futebol e Regatas,Palmas,TO,Palmas,palmas,sim
+wiki,Paragominas Futebol Clube,Paragominas,PA,Paragominas,paragominas,sim
+wiki,Paraná Clube,Paraná,PR,Paraná,parana,sim
+wiki,Paraná Soccer Technical Center,PSTC,PR,,pstc,nao
+wiki,Parauapebas Futebol Clube,Parauapebas,PA,,parauapebas,nao
+wiki,Parnahyba Sport Club,Parnahyba,PI,Parnahyba,parnahyba,sim
+wiki,Paulista Futebol Clube,Lousano Paulista,SP,,lousano paulista,nao
+wiki,Paulistano Futebol Clube,Paulistano,PE,,paulistano,nao
+wiki,Paysandu Sport Club,Paysandu,PA,Paysandu,paysandu,sim
+wiki,Penarol Atlético Clube,Penarol,AM,Penarol,penarol,sim
+wiki,Petrolina Social Futebol Clube,Petrolina,PE,Petrolina,petrolina,sim
+wiki,Piauí Esporte Clube,Piauí,PI,,piaui,nao
+wiki,Planaltina Esporte Clube,Planaltina,DF,,planaltina,nao
+wiki,Plácido de Castro Futebol Club,Plácido de Castro,AC,,placido castro,nao
+wiki,Ponte Preta,Ponte Preta,SP,Ponte Preta,ponte preta,sim
+wiki,Porto Sport Club,Porto-BA,BA,,porto,nao
+wiki,Porto Velho Esporte Clube,Porto Velho,RO,Porto Velho,porto velho,sim
+wiki,Porto Vitória Futebol Clube,Porto Vitória,ES,Porto Vitória,porto vitoria,sim
+wiki,Pouso Alegre Futebol Clube,Pouso Alegre,MG,Pouso Alegre,pouso alegre,sim
+wiki,Primavera Atlético Clube,Primavera-MT,MT,,primavera,nao
+wiki,Princesa do Solimões Esporte Clube,Princesa do Solimões,AM,Princesa do Solimões,princesa solimoes,sim
+wiki,Prudentópolis Futebol Clube,Prudentópolis,PR,,prudentopolis,nao
+wiki,Real Ariquemes Esporte Clube,Real Ariquemes,RO,Real Ariquemes,real ariquemes,sim
+wiki,Real Brasília Futebol Clube,Real Brasília,DF,Real Brasília,real brasilia,sim
+wiki,Real Noroeste Capixaba Futebol Clube,Real Noroeste,ES,Real Noroeste,real noroeste,sim
+wiki,Red Bull Bragantino,Bragantino,SP,Red Bull Bragantino,red bull bragantino,sim
+wiki,Red Bull Bragantino II,Red Bull Brasil,SP,,red bull brasil,nao
+wiki,Resende Futebol Clube,Resende,RJ,Resende,resende,sim
+wiki,Retrô Futebol Clube Brasil,Retrô,PE,Retrô,retro,sim
+wiki,Rio Branco Atlético Clube,Rio Branco-ES,ES,Rio Branco,rio branco,sim
+wiki,Rio Branco Esporte Clube,Rio Branco-SP,SP,,rio branco,nao
+wiki,Rio Branco Football Club,Rio Branco-AC,AC,Rio Branco,rio branco,sim
+wiki,Rio Branco Futebol Clube,Rio Branco VN,ES,Rio Branco VN,rio branco vn,sim
+wiki,Rio Branco Sport Club,Rio Branco-PR,PR,Rio Branco,rio branco,sim
+wiki,Rio Branco de Andradas Futebol Clube,Rio Branco-MG,MG,,rio branco,nao
+wiki,Rio Claro Futebol Clube,Rio Claro,SP,,rio claro,nao
+wiki,Rio Pardo Futebol Clube,Rio Pardo,ES,,rio pardo,nao
+wiki,River Atlético Clube,River,PI,River,river,sim
+wiki,Roma Esporte Apucarana,Roma Apucarana,PR,,roma apucarana,nao
+wiki,Rondoniense Social Clube,Rondoniense,RO,,rondoniense,nao
+wiki,Ríver Atlético Clube,Ríver,PI,River,river,sim
+wiki,Salgueiro Atlético Clube,Salgueiro,PE,Salgueiro,salgueiro,sim
+wiki,Sampaio Corrêa Futebol Clube,Sampaio Corrêa,MA,Sampaio Corrêa,sampaio correa,sim
+wiki,Sampaio Corrêa Futebol e Esporte,Sampaio Corrêa-RJ,RJ,,sampaio correa,nao
+wiki,Santa Catarina Clube,Santa Catarina,SC,,santa catarina,nao
+wiki,Santa Cruz Futebol Clube,Santa Cruz,PE,Santa Cruz,santa cruz,sim
+wiki,Santa Cruz Futebol Clube (Natal),Santa Cruz de Natal,RN,Santa Cruz,santa cruz,sim
+wiki,Santa Cruz Recreativo Esporte Clube,Santa Cruz-PB,PB,,santa cruz,nao
+wiki,Santa Helena Esporte Clube,Santa Helena,GO,,santa helena,nao
+wiki,Santana Esporte Clube,Santana,AP,Santana,santana,sim
+wiki,Santos Futebol Clube,Santos,SP,Santos,santos,sim
+wiki,Santos Futebol Clube (Macapá),Santos-AP,AP,,santos,nao
+wiki,Serra Branca Esporte Clube,Serra Branca,PB,,serra branca,nao
+wiki,Serra Futebol Clube,Serra,ES,Serra,serra,sim
+wiki,Serra Talhada Futebol Clube,Serra Talhada,PE,,serra talhada,nao
+wiki,Serrano Sport Club,Serrano-BA,BA,,serrano,nao
+wiki,Sertãozinho Futebol Clube,Sertãozinho,SP,,sertaozinho,nao
+wiki,Sinop Futebol Clube,Sinop,MT,,sinop,nao
+wiki,Sobradinho Esporte Clube,Botafogo Sobradinho,DF,,sobradinho,nao
+wiki,Sociedade Ação Futebol,Ação,MT,Ação,acao,sim
+wiki,Sociedade Desportiva Juazeirense,Juazeirense,BA,Juazeirense,juazeirense,sim
+wiki,Sociedade Desportiva Serra Futebol Clube,Serra,ES,Serra,serra,sim
+wiki,Sociedade Desportiva Sparta,Sparta,TO,,sparta,nao
+wiki,Sociedade Esportiva Ariquemes,SE Ariquemes,RO,,se ariquemes,nao
+wiki,Sociedade Esportiva Ceilandense,Ceilandense,DF,,ceilandense,nao
+wiki,Sociedade Esportiva Juventude,Juventude Samas,MA,Juventude,juventude,sim
+wiki,Sociedade Esportiva Matonense,Matonense,SP,,matonense,nao
+wiki,Sociedade Esportiva Matsubara,Matsubara,PR,,matsubara,nao
+wiki,Sociedade Esportiva Palmeiras,Palmeiras,SP,Palmeiras,palmeiras,sim
+wiki,Sociedade Esportiva Picos,Picos,PI,Picos,picos,sim
+wiki,Sociedade Esportiva Pontaporanense,Pontaporanense,MS,,pontaporanense,nao
+wiki,Sociedade Esportiva River Plate,River Plate-SE,SE,,river plate,nao
+wiki,Sociedade Esportiva Santa Inês,Santa Inês,MA,,santa ines,nao
+wiki,Sociedade Esportiva São Borja,São Borja,RS,,sao borja,nao
+wiki,Sociedade Esportiva Tiradentes,Tiradentes-PI,PI,,tiradentes,nao
+wiki,Sociedade Esportiva União Cacoalense,União Cacoalense,RO,,uniao cacoalense,nao
+wiki,Sociedade Esportiva Vila Aurora,Vila Aurora,MT,,vila aurora,nao
+wiki,Sociedade Esportiva Ypiranga Futebol Clube,Ypiranga-PE,PE,,ypiranga,nao
+wiki,Sociedade Esportiva de Picos,Picos,PI,Picos,picos,sim
+wiki,Sociedade Esportiva do Gama,Gama,DF,Gama,gama,sim
+wiki,Sociedade Esportiva e Recreativa Caxias do Sul,Caxias,RS,Caxias,caxias,sim
+wiki,Sociedade Esportiva e Recreativa Chapadão,Chapadão,MS,,chapadao,nao
+wiki,Sociedade Esportiva e Recreativa Juventude,Juventude-MT,MT,,juventude,nao
+wiki,Sociedade Esportiva e Recreativa São José,São José-AP,AP,,sao jose,nao
+wiki,Sociedade Imperatriz de Desportos,Imperatriz,MA,Imperatriz,imperatriz,sim
+wiki,Sociedade Sportiva Sete de Setembro,Sete de Setembro-AL,AL,,sete setembro,nao
+wiki,Sousa Esporte Clube,Sousa,PB,Sousa,sousa,sim
+wiki,Sport Club Corinthians Alagoano,Corinthians,AL,,corinthians,nao
+wiki,Sport Club Corinthians Paulista,Corinthians,SP,Corinthians,corinthians,sim
+wiki,Sport Club Genus de Porto Velho,Genus,RO,,genus,nao
+wiki,Sport Club Guarany,Guarany de Cruz Alta,RS,,guarany cruz alta,nao
+wiki,Sport Club Internacional,Internacional,RS,Internacional,internacional,sim
+wiki,Sport Club Penedense,Penedense,AL,Penedense,penedense,sim
+wiki,Sport Club Santa Cruz,Santa Cruz-RN,RN,Santa Cruz,santa cruz,sim
+wiki,Sport Club Santa Rita,Santa Rita,AL,,santa rita,nao
+wiki,Sport Club São Paulo,São Paulo-RS,RS,,sao paulo,nao
+wiki,Sport Club Ulbra,Ulbra,RS,,ulbra,nao
+wiki,Sport Club Ulbra Ji-Paraná,Ulbra-RO,RO,,ulbra,nao
+wiki,Sport Club do Recife,Sport,PE,Sport,sport,sim
+wiki,Sport Clube Gaúcho,Gaúcho,RS,,gaucho,nao
+wiki,Sport Clube Humaitá,Humaitá,AC,Humaitá,humaita,sim
+wiki,São Bernardo Futebol Clube,São Bernardo,SP,São Bernardo FC,sao bernardo,sim
+wiki,São Caetano Futebol,São Caetano,SP,,sao caetano,nao
+wiki,São Domingos Futebol Clube,São Domingos,SE,,sao domingos,nao
+wiki,São Francisco Futebol Clube (Acre),São Francisco-AC,AC,São Francisco,sao francisco,sim
+wiki,São Francisco Futebol Clube (Santarém),São Francisco,PA,,sao francisco,nao
+wiki,São Gabriel Futebol Clube,São Gabriel,RS,,sao gabriel,nao
+wiki,São Gonçalo Futebol Clube (Rio Grande do Norte),São Gonçalo FC,RN,,sao goncalo,nao
+wiki,São José Esporte Clube,São José-SP,SP,São José,sao jose,sim
+wiki,São Paulo Crystal Futebol Clube,São Paulo Crystal,PB,São Paulo Crystal,sao paulo crystal,sim
+wiki,São Paulo Futebol Clube,São Paulo,SP,São Paulo,sao paulo,sim
+wiki,São Raimundo Esporte Clube (Amazonas),São Raimundo-AM,AM,São Raimundo,sao raimundo,sim
+wiki,São Raimundo Esporte Clube (Manaus),São Raimundo-AM,AM,São Raimundo,sao raimundo,sim
+wiki,São Raimundo Esporte Clube (Pará),São Raimundo-PA,PA,,sao raimundo,nao
+wiki,São Raimundo Esporte Clube (Roraima),São Raimundo-RR,RR,São Raimundo,sao raimundo,sim
+wiki,Taguatinga Esporte Clube,Taguatinga,DF,,taguatinga,nao
+wiki,Tocantins Esporte Clube,Tocantins de Miracema,TO,,tocantins miracema,nao
+wiki,Tocantins Futebol Clube,Tocantins de Palmas,TO,Palmas,palmas,sim
+wiki,Tocantinópolis Esporte Clube,Tocantinópolis,TO,Tocantinópolis,tocantinopolis,sim
+wiki,Toledo Esporte Clube,Toledo,PR,,toledo,nao
+wiki,Tombense Futebol Clube,Tombense,MG,Tombense,tombense,sim
+wiki,Trem Desportivo Clube,Trem,AP,Trem,trem,sim
+wiki,Treze Futebol Clube,Treze,PB,Treze,treze,sim
+wiki,Tubarão Futebol Clube,Tubarão,SC,,tubarao,nao
+wiki,Tuna Luso Brasileira,Tuna Luso,PA,Tuna Luso,tuna luso,sim
+wiki,Tuntum Esporte Clube,Tuntum,MA,Tuntum,tuntum,sim
+wiki,Tupi Football Club,Tupi,MG,,tupi,nao
+wiki,Tupynambás Futebol Clube,Tupynambás,MG,,tupynambas,nao
+wiki,Uberaba Sport Club,Uberaba,MG,,uberaba,nao
+wiki,Uberlândia Esporte Clube,Uberlândia,MG,Uberlândia,uberlandia,sim
+wiki,Ubiratan Esporte Clube,Ubiratan,MS,,ubiratan,nao
+wiki,Unibol Futebol Clube,Unibol,PE,,unibol,nao
+wiki,União Agrícola Barbarense Futebol Clube,União Barbarense,SP,,uniao barbarense,nao
+wiki,União Atlética Araguainense,União Araguainense,TO,União,uniao,sim
+wiki,União Atlético Clube (Tocantins),União-TO,TO,União,uniao,sim
+wiki,União Bandeirante Futebol Clube,União Bandeirante,PR,,uniao bandeirante,nao
+wiki,União Esporte Clube,União Rondonópolis,MT,União,uniao,sim
+wiki,União Esporte Clube (Rondonópolis),União Rondonópolis,MT,União,uniao,sim
+wiki,União Recreativa dos Trabalhadores,URT,MG,URT,urt,sim
+wiki,União São João Esporte Clube,União São João,SP,,uniao sao joao,nao
+wiki,Valeriodoce Esporte Clube,Valerio,MG,,valerio,nao
+wiki,Vera Cruz Futebol Clube (Vitória de Santo Antão),Vera Cruz,PE,,vera cruz,nao
+wiki,Veranópolis Esporte Clube Recreativo e Cultural,Veranópolis,RS,,veranopolis,nao
+wiki,Vila Nova Futebol Clube,Vila Nova,GO,Vila Nova,vila nova,sim
+wiki,Vilavelhense Futebol Clube,Vilavelhense,ES,,vilavelhense,nao
+wiki,Vilhena Esporte Club,Vilhena,RO,,vilhena,nao
+wiki,Vilhenense Esportivo Clube,Vilhenense,RO,,vilhenense,nao
+wiki,Villa Nova Atlético Clube,Villa Nova,MG,Villa Nova,villa nova,sim
+wiki,Vitória Futebol Clube (Brasil),Vitória-ES,ES,Vitória,vitoria,sim
+wiki,Vitória Futebol Clube (Vitória),Vitória-ES,ES,Vitória,vitoria,sim
+wiki,Volta Redonda Futebol Clube,Volta Redonda,RJ,Volta Redonda,volta redonda,sim
+wiki,Votoraty Futebol Clube,Votoraty,SP,,votoraty,nao
+wiki,Vênus Atlético Clube,Vênus,PA,,venus,nao
+wiki,Ypiranga Clube,Ypiranga-AP,AP,Ypiranga,ypiranga,sim
+wiki,Ypiranga Futebol Clube (Erechim),Ypiranga de Erechim,RS,Ypiranga,ypiranga,sim
+wiki,Ypiranga Futebol Clube (RS),Ypiranga-RS,RS,Ypiranga,ypiranga,sim
+wiki,Águia de Marabá Futebol Clube,Águia de Marabá,PA,Águia de Marabá,aguia maraba,sim

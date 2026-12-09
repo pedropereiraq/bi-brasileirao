@@ -4,7 +4,8 @@ Banco de dados e motor de cálculo do BI do Campeonato Brasileiro do
 **ECBahiaNumeros** / **Podcast45 — Nordeste 45 Minutos**. Migração do BI que
 hoje roda em Power BI para Python, com publicação como site estático.
 
-**Fase atual: 1 — o banco.** Nenhuma página do site foi construída ainda.
+**Fase atual: 2 — as telas.** O banco está de pé e o site tem trinta e quatro
+telas, cada uma gerando um card 2400 × 1350.
 
 ---
 
@@ -189,7 +190,6 @@ está na pasta do projeto no Google Drive, em
 
 ## Próxima fase
 
-As páginas, uma a uma, com a identidade do ECBahiaNumeros. As três tabelas fato
-já foram desenhadas para servi-las: as páginas 10, 11 e 16 (médias por posição e
-projeções) saem de `fato_posicao_etapa` e `fato_pontuacao_etapa`; a 4, a 6 e a 7
-(mando de campo) saem do `local` de `fato_clube_etapa`.
+O ranking da CBF, que já tem camada de dados e duas telas, ainda não fecha com os
+PDFs de 2014, 2015 e 2019, e faltam os PDFs de 2013–2016, 2018–2020 e 2024 — o
+que falta está em `ferramentas/ranking/LEIA.md`.

@@ -1,0 +1,237 @@
+posicao,clube,uf,pontos
+1,Flamengo,RJ,16768
+2,Palmeiras,SP,16110
+3,Grêmio,RS,15180
+4,Internacional,RS,13310
+5,Athlético,PR,12968
+6,Santos,SP,12776
+7,Corinthians,SP,12032
+8,São Paulo,SP,11870
+9,Atlético,MG,11789
+10,Cruzeiro,MG,11768
+11,Bahia,BA,10175
+12,Fluminense,RJ,9666
+13,Botafogo,RJ,9529
+14,Ceará,CE,9128
+15,Chapecoense,SC,8985
+16,Vasco da Gama,RJ,8828
+17,América,MG,8404
+18,Fortaleza,CE,8086
+19,Atlético,GO,7310
+20,Sport,PE,7043
+21,Goiás,GO,7027
+22,Red Bull Bragantino,SP,6332
+23,Vitória,BA,6114
+24,Ponte Preta,SP,5994
+25,Coritiba,PR,5937
+26,Avaí,SC,5819
+27,Juventude,RS,5725
+28,Cuiabá,MT,5679
+29,Paraná,PR,5175
+30,CSA,AL,4852
+31,CRB,AL,4766
+32,Figueirense,SC,4350
+33,Sampaio Corrêa,MA,4343
+34,Vila Nova,GO,4177
+35,Paysandu,PA,4120
+36,Brasil,RS,4111
+37,Londrina,PR,3908
+38,Oeste,SP,3846
+39,Náutico,PE,3662
+40,Guarani,SP,3660
+41,Santa Cruz,PE,3538
+42,Criciúma,SC,3407
+43,Operário,PR,3319
+44,Botafogo,SP,2984
+45,Boa Esporte,MG,2692
+46,São Bento,SP,2593
+47,Confiança,SE,2580
+48,Luverdense,MT,2521
+49,Botafogo,PB,2490
+50,Remo,PA,2367
+51,Ypiranga,RS,2194
+52,ABC,RN,2180
+53,Brusque,SC,2067
+54,Tombense,MG,2031
+55,Volta Redonda,RJ,1931
+56,São José,RS,1878
+57,Ferroviário,CE,1792
+58,Joinville,SC,1656
+59,América,RN,1470
+60,Atlético,AC,1464
+61,Imperatriz,MA,1454
+62,Globo,RN,1409
+63,Manaus,AM,1391
+64,Salgueiro,PE,1351
+65,Treze,PB,1319
+66,Ituano,SP,1175
+67,Moto Club,MA,1162
+68,Altos,PI,1159
+69,Tupi,MG,1106
+70,Aparecidense,GO,1079
+71,Jacuipense,BA,1063
+72,Campinense,PB,1017
+73,Itabaiana,SE,990
+74,Rio Branco,AC,983
+75,Ferroviária,SP,967
+76,Santos,AP,964
+77,River,PI,956
+78,ASA,AL,947
+79,São Raimundo,RR,928
+80,Sinop,MT,920
+81,Juazeirense,BA,916
+82,Caxias,RS,902
+83,Brasiliense,DF,895
+84,Caldense,MG,887
+85,Novorizontino,SP,854
+86,Central,PE,825
+87,Fast Clube,AM,806
+88,Tubarão,SC,783
+89,Bragantino,PA,777
+90,URT,MG,724
+91,Floresta,CE,709
+92,Galvez,AC,694
+93,Boavista,RJ,689
+94,União Rond.,MT,681
+95,São Raimundo,PA,679
+96,Coruripe,AL,661
+97,Fluminense de Feira,BA,660
+98,Mirassol,SP,653
+99,Palmas,TO,645
+100,Portuguesa,RJ,624
+100,Vitória,ES,624
+102,Sergipe,SE,612
+103,Bahia de Feira,BA,584
+104,Independente,PA,568
+105,Real Desportivo,RO,564
+106,Baré,RR,561
+107,Cianorte,PR,539
+108,Vitória da Conquista,BA,533
+109,Afogados,PE,505
+110,São Caetano,SP,504
+111,Macaé,RJ,493
+112,Corumbaense,MS,492
+113,Mogi Mirim,SP,491
+114,Gama,DF,460
+115,Novo Hamburgo,RS,456
+116,Iporá,GO,443
+117,Bangu,RJ,432
+118,Villa Nova,MG,430
+119,Atlético,CE,410
+119,Ceilândia,DF,410
+121,Maringá,PR,408
+121,Potiguar,RN,408
+123,Foz,PR,406
+123,Murici,AL,406
+125,Guarany de Sobral,CE,402
+125,Interporto,TO,402
+127,Maranhão,MA,387
+128,São Luiz,RS,385
+129,Águia Negra,MS,380
+130,Goianésia,GO,376
+131,América,PE,357
+131,Barcelona,RO,357
+133,Guarani de Juazeiro,CE,356
+134,Operário,MT,355
+135,Internacional,SC,340
+136,Espírito Santo,ES,332
+137,Atlético,BA,330
+137,Frei Paulistano,SE,330
+137,Marcílio Dias,SC,330
+137,Nacional,AM,330
+137,Toledo,PR,330
+137,Vilhenense,RO,330
+143,Goiânia,GO,320
+144,Portuguesa,SP,314
+144,Ypiranga,AP,314
+146,Avenida,RS,304
+146,Santa Cruz,RN,304
+146,Serra,ES,304
+149,Cordino,MA,300
+150,Juventude,MA,295
+151,Linense,SP,276
+152,FC Cascavel,PR,265
+153,Operário,MS,264
+153,Sobradinho,DF,264
+155,Atlético,PB,255
+155,Cabofriense,RJ,255
+155,Itumbiara,GO,255
+155,Jaciobá,AL,255
+155,Ji-Paraná,RO,255
+155,Nacional,PR,255
+155,Pelotas,RS,255
+155,Real Noroeste,ES,255
+155,Tupynambás,MG,255
+164,Uberlândia,MG,252
+165,Madureira,RJ,249
+166,Princesa do Solimões,AM,230
+167,XV de Piracicaba,SP,227
+168,Parnahyba,PI,223
+169,Gurupi,TO,220
+170,Americano,RJ,213
+171,Comercial,MS,208
+172,Anapolina,GO,204
+172,Atlético,RR,204
+172,Gaúcho,RS,204
+172,Hercílio Luz,SC,204
+172,Itaboraí,RJ,204
+172,Patrocinense,MG,204
+172,Serrano,PB,204
+172,Vitória,PE,204
+180,Audax,SP,203
+180,Dom Bosco,MT,203
+180,Genus,RO,203
+180,PSTC,PR,203
+180,Sete de Setembro,MS,203
+180,São Francisco,PA,203
+186,Atlético,ES,198
+186,Nova Iguaçu,RJ,198
+186,Novoperário,MS,198
+189,Anápolis,GO,190
+190,Desportiva,ES,183
+190,Luziânia,DF,183
+192,Santo André,SP,155
+192,Sousa,PB,155
+194,ASSU,RN,153
+194,Belo Jardim,PE,153
+194,Flamengo,PE,153
+194,Macapá,AP,153
+194,Metropolitano,SC,153
+194,Plácido de Castro,AC,153
+194,Prudentópolis,PR,153
+194,Quatro de Julho,PI,153
+194,Santa Rita,AL,153
+194,Sparta,TO,153
+194,São Paulo,RS,153
+194,Trem,AP,153
+206,São Bernardo,SP,130
+207,Red Bull,SP,127
+208,Tocantinópolis,TO,126
+209,Aquidauanense,MS,125
+209,Lagarto,SE,125
+211,Guaratinguetá,SP,108
+212,Atlético,PE,102
+212,Jacobina,BA,102
+212,Tocantins de Miracema,TO,102
+215,Mixto,MT,100
+216,Rondoniense,RO,81
+217,Náutico,RR,76
+218,Barbalha,CE,75
+218,Caucaia,CE,75
+218,Inter de Limeira,SP,75
+221,J. Malucelli,PR,61
+222,Votuporanguense,SP,60
+223,Araguaia,MT,51
+223,Galícia,BA,51
+223,ICASA,CE,51
+223,Serra Talhada,PE,51
+223,Águia de Marabá,PA,51
+228,Aimoré,RS,45
+229,Friburguense,RJ,30
+230,Brasília,DF,25
+230,Estanciano,SE,25
+230,Ivinhema,MS,25
+230,Lajeadense,RS,25
+230,Parauapebas,PA,25
+230,Resende,RJ,25
+230,Rio Branco,ES,25

@@ -24,9 +24,21 @@ const gabarito = JSON.parse(readFileSync(join(AQUI, "gabarito.json"), "utf-8"));
 // Ordem das colunas em cada linha do esperado, definida no gerador do gabarito.
 const [EQUIPE, POS, PTS, J, T, E, D, GP, GC] = [0, 1, 2, 3, 4, 5, 6, 7, 8];
 
+// Os três casos que a história não desfaz, fixados no gerador: jogo não
+// realizado, tapetão e empate absoluto. O quarto é a edição em curso, e esse
+// o calendário decide — na entressafra não há nenhuma, e foi o que aconteceu
+// em dezembro de 2026. Cobrar quatro aqui derrubava todo push do intervalo
+// entre temporadas por um motivo que não é defeito: o gerador em Python já
+// trata a ausência, e era só este teste que não tratava.
+const FIXAS = ["A2016", "A2018", "A2025"];
+
 test("o gabarito foi gerado e tem as edições esperadas", () => {
   const apelidos = Object.keys(gabarito.edicoes);
-  assert.ok(apelidos.length >= 4, `só ${apelidos.length} edições no gabarito`);
+  assert.ok(apelidos.length >= FIXAS.length,
+            `só ${apelidos.length} edições no gabarito`);
+  for (const fixa of FIXAS) {
+    assert.ok(apelidos.includes(fixa), `falta ${fixa} no gabarito`);
+  }
   for (const apelido of apelidos) {
     assert.ok(gabarito.edicoes[apelido].jogos.length > 0);
   }

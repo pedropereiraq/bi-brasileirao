@@ -16,3 +16,13 @@ site/.chave
 site/.wrangler/
 site/node_modules/
 site/node_modules/
+
+# Caches de páginas baixadas pelos coletores do ranking. São grandes, são
+# reconstrutíveis e não são dado: o dado está em dados/ranking/.
+ferramentas/ranking/cache/
+ferramentas/ranking/cache_ogol/
+ferramentas/ranking/*.log
+ferramentas/ranking/pdf/
+
+# Pasta que o app do Claude cria para os arquivos que ele entrega.
+Claude outputs/

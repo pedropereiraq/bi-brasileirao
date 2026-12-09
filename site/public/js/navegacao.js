@@ -69,6 +69,16 @@ export const SECOES = [
       ["/degraus.html", "Distâncias para a equipe de baixo"],
     ],
   },
+  {
+    // O ranking da CBF não é do Brasileirão: ele soma Série A, B, C, D e Copa
+    // do Brasil dos cinco anos anteriores. Por isso é seção à parte — as telas
+    // daqui não têm série nem rodada, e as de lá não têm Série D.
+    nome: "Rankings",
+    telas: [
+      ["/ranking-cbf.html", "Ranking CBF"],
+      ["/ranking-evolucao.html", "Evolução no ranking CBF"],
+    ],
+  },
   // Uma tela só: menu suspenso para um item é um clique cobrado à toa.
   { nome: "Dados", telas: [["/atualizar.html", "Atualizar dados"]] },
 ];

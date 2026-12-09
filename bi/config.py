@@ -19,6 +19,19 @@ EXCEL_HISTORICO = Path(
 )
 DE_PARA_CLUBES = FONTES / "de_para_clubes.csv"
 
+# A planilha histórica do Pedro, no Google Drive: tem a Série C desde 1981 e a
+# Série D desde 2009, que o Excel do repositório não cobre. Ela é editada à mão
+# e o runner da nuvem não a alcança, então quem a lê é
+# `ferramentas/historico/extrair_planilha.py`, na máquina dele; o que o banco lê
+# são os dois extratos versionados abaixo. Nunca gravar nela por fora do Excel.
+PLANILHA_HISTORICA = Path(os.environ.get(
+    "BI_PLANILHA",
+    Path.home() / "Meu Drive (pedro@pqdata.com.br)" / "Podcast45"
+    / "Novo BI Brasileirão" / "Campeonato Brasileiro - Histórico.xlsx",
+))
+JOGOS_C_D = FONTES / "jogos_c_d.csv"
+CLUBES_NOVOS = FONTES / "clubes_novos.csv"
+
 # Jogos coletados da edição corrente, um arquivo por série/ano.
 def caminho_jogos_corrente(serie: str, ano: int) -> Path:
     return DADOS / "corrente" / f"jogos_{serie}{ano}.csv"
@@ -89,12 +102,21 @@ SOFASCORE_BASE = "https://api.sofascore.com/api/v1"
 
 TORNEIOS = {"A": 325, "B": 390}
 
+# Os torneios de que o ranking da CBF precisa e que o BI ainda não coleta. Não
+# entram em TORNEIOS de propósito: o motor é feito para pontos corridos, e a
+# Copa do Brasil é mata-mata. Ficam registrados aqui porque estes ids não se
+# descobrem sem navegador — a API recusa o IP de casa.
+TORNEIOS_RANKING = {"C": 1281, "D": 10326, "CDB": 373}
+
 # Cache de ids de temporada já conferidos. Ano ausente cai em descobrir_temporada().
 TEMPORADAS = {
     ("A", 2026): 87678,
     ("B", 2026): 89840,
     ("A", 2025): 72034,
     ("B", 2025): 72603,
+    ("C", 2026): 90642,
+    ("D", 2026): 92447,
+    ("CDB", 2026): 89353,
 }
 
 # A API rejeita cliente que não tenha assinatura TLS de navegador (403 seco em
