@@ -1,0 +1,2569 @@
+ano,fase,clube,uf,identidade,fonte
+1989,f1,América-RN,RN,ogol:america-rn,ogol
+1989,f1,Atlético Goianiense,GO,ogol:atletico-goianiense,ogol
+1989,quartas,Atlético Mineiro,MG,ogol:atletico-mineiro,ogol
+1989,f1,Atlético Paranaense,PR,ogol:athletico-paranaense,ogol
+1989,f1,Avaí,SC,ogol:avai,ogol
+1989,quartas,Bahia,BA,ogol:bahia,ogol
+1989,oitavas,Blumenau,SC,ogol:blumenau,ogol
+1989,f1,Botafogo-PB,PB,ogol:botafogo-pb,ogol
+1989,f1,CSA,AL,ogol:csa,ogol
+1989,f1,Confiança,SE,ogol:confianca,ogol
+1989,quartas,Corinthians,SP,ogol:corinthians,ogol
+1989,oitavas,Cruzeiro,MG,ogol:cruzeiro,ogol
+1989,f1,Ferroviário,CE,ogol:ferroviario,ogol
+1989,semi,Flamengo,RJ,ogol:flamengo,ogol
+1989,f1,Flamengo-PI,PI,ogol:flamengo-pi,ogol
+1989,f1,Fortaleza,CE,ogol:fortaleza,ogol
+1989,semi,Goiás,GO,ogol:goias,ogol
+1989,campeao,Grêmio,RS,ogol:gremio,ogol
+1989,oitavas,Guarani,SP,ogol:guarani,ogol
+1989,f1,Ibiraçu,ES,ogol:ibiracu,ogol
+1989,oitavas,Internacional,RS,ogol:internacional,ogol
+1989,oitavas,Mixto,MT,ogol:mixto,ogol
+1989,oitavas,Náutico,PE,ogol:nautico,ogol
+1989,f1,Operário-MS,MS,ogol:operario-ms,ogol
+1989,f1,Paysandu,PA,ogol:paysandu,ogol
+1989,f1,Pinheiros-PR,PR,ogol:pinheiros-pr,ogol
+1989,f1,Rio Negro-AM,AM,ogol:rio-negro-am,ogol
+1989,f1,Sampaio Corrêa,MA,ogol:sampaio-correa,ogol
+1989,vice,Sport,PE,ogol:sport,ogol
+1989,oitavas,Tiradentes-DF,DF,ogol:tiradentes-df,ogol
+1989,oitavas,Vasco,RJ,ogol:vasco,ogol
+1989,quartas,Vitória,BA,ogol:vitoria,ogol
+1990,f1,América-RN,RN,ogol:america-rn,ogol
+1990,quartas,Atlético Mineiro,MG,ogol:atletico-mineiro,ogol
+1990,quartas,Bahia,BA,ogol:bahia,ogol
+1990,oitavas,Botafogo,RJ,ogol:botafogo,ogol
+1990,f1,Capelense,AL,ogol:capelense,ogol
+1990,oitavas,Ceará,CE,ogol:ceara,ogol
+1990,oitavas,Coritiba,PR,ogol:coritiba,ogol
+1990,semi,Criciúma,SC,ogol:criciuma,ogol
+1990,f1,Cruzeiro,MG,ogol:cruzeiro,ogol
+1990,f1,Desportiva Ferroviária,ES,ogol:desportiva-ferroviaria,ogol
+1990,campeao,Flamengo,RJ,ogol:flamengo,ogol
+1990,vice,Goiás,GO,ogol:goias,ogol
+1990,oitavas,Grêmio,RS,ogol:gremio,ogol
+1990,f1,Internacional,RS,ogol:internacional,ogol
+1990,f1,Joinville,SC,ogol:joinville,ogol
+1990,f1,Juventus-AC,AC,ogol:juventus-ac,ogol
+1990,f1,Mixto,MT,ogol:mixto,ogol
+1990,f1,Moto Club,MA,ogol:moto-club,ogol
+1990,semi,Náutico,PE,ogol:nautico,ogol
+1990,oitavas,Operário-MS,MS,ogol:operario-ms,ogol
+1990,quartas,Remo,PA,ogol:remo,ogol
+1990,oitavas,Rio Negro-AM,AM,ogol:rio-negro-am,ogol
+1990,f1,River-PI,PI,ogol:river-pi,ogol
+1990,oitavas,Santa Cruz,PE,ogol:santa-cruz,ogol
+1990,f1,Sergipe,SE,ogol:sergipe,ogol
+1990,f1,São José,RS,ogol:sao-jose,ogol
+1990,quartas,São Paulo,SP,ogol:sao-paulo,ogol
+1990,oitavas,Taguatinga,DF,ogol:taguatinga,ogol
+1990,f1,Treze,PB,ogol:treze,ogol
+1990,f1,União Bandeirante,PR,ogol:uniao-bandeirante,ogol
+1990,f1,Vila Nova,GO,ogol:vila-nova,ogol
+1990,f1,Vitória,BA,ogol:vitoria,ogol
+1991,f1,AA Colatina,ES,ogol:aa-colatina,ogol
+1991,f1,ABC,RN,ogol:abc,ogol
+1991,oitavas,Atlético Mineiro,MG,ogol:atletico-mineiro,ogol
+1991,f1,Atlético Paranaense,PR,ogol:athletico-paranaense,ogol
+1991,f1,Auto Esporte,PB,ogol:auto-esporte,ogol
+1991,quartas,Botafogo,RJ,ogol:botafogo,ogol
+1991,f1,CSA,AL,ogol:csa,ogol
+1991,f1,Caiçara,PI,ogol:caicara,ogol
+1991,oitavas,Caxias,RS,ogol:caxias,ogol
+1991,f1,Ceará,CE,ogol:ceara,ogol
+1991,f1,Confiança,SE,ogol:confianca,ogol
+1991,quartas,Corinthians,SP,ogol:corinthians,ogol
+1991,semi,Coritiba,PR,ogol:coritiba,ogol
+1991,campeao,Criciúma,SC,ogol:criciuma,ogol
+1991,oitavas,Cruzeiro,MG,ogol:cruzeiro,ogol
+1991,oitavas,Fluminense de Feira,BA,ogol:fluminense-de-feira,ogol
+1991,f1,Gama,DF,ogol:gama,ogol
+1991,quartas,Goiás,GO,ogol:goias,ogol
+1991,f1,Goiânia,GO,ogol:goiania,ogol
+1991,vice,Grêmio,RS,ogol:gremio,ogol
+1991,oitavas,Paysandu,PA,ogol:paysandu,ogol
+1991,semi,Remo,PA,ogol:remo,ogol
+1991,f1,Rio Branco-AC,AC,ogol:rio-branco-ac,ogol
+1991,f1,Rio Negro-AM,AM,ogol:rio-negro-am,ogol
+1991,f1,Sampaio Corrêa,MA,ogol:sampaio-correa,ogol
+1991,oitavas,Santa Cruz,PE,ogol:santa-cruz,ogol
+1991,oitavas,Sport,PE,ogol:sport,ogol
+1991,f1,Ubiratan-MS,MS,ogol:ubiratan-ms,ogol
+1991,f1,União Rondonópolis,MT,ogol:uniao-rondonopolis,ogol
+1991,oitavas,Vasco,RJ,ogol:vasco,ogol
+1991,quartas,Vitória,BA,ogol:vitoria,ogol
+1991,f1,XV de Piracicaba,SP,ogol:xv-de-piracicaba,ogol
+1992,f1,Amapá,AP,ogol:amapa,ogol
+1992,f1,América-RN,RN,ogol:america-rn,ogol
+1992,f1,At. Acreano,AC,ogol:at-acreano,ogol
+1992,oitavas,Atlético Mineiro,MG,ogol:atletico-mineiro,ogol
+1992,quartas,Atlético Paranaense,PR,ogol:athletico-paranaense,ogol
+1992,oitavas,Bahia,BA,ogol:bahia,ogol
+1992,quartas,CSA,AL,ogol:csa,ogol
+1992,f1,Campinense,PB,ogol:campinense,ogol
+1992,oitavas,Corinthians,SP,ogol:corinthians,ogol
+1992,quartas,Criciúma,SC,ogol:criciuma,ogol
+1992,f1,Democrata-GV,MG,ogol:democrata-gv,ogol
+1992,vice,Fluminense,RJ,ogol:fluminense,ogol
+1992,oitavas,Fortaleza,CE,ogol:fortaleza,ogol
+1992,f1,Goiás,GO,ogol:goias,ogol
+1992,quartas,Grêmio,RS,ogol:gremio,ogol
+1992,campeao,Internacional,RS,ogol:internacional,ogol
+1992,f1,Ji-Paraná,RO,ogol:ji-parana,ogol
+1992,f1,Juventude-MT,MT,ogol:juventude-mt,ogol
+1992,f1,Muniz Freire,ES,ogol:muniz-freire,ogol
+1992,f1,Nacional-AM,AM,ogol:nacional-am,ogol
+1992,f1,Náutico,PE,ogol:nautico,ogol
+1992,f1,Operário-MS,MS,ogol:operario-ms,ogol
+1992,semi,Palmeiras,SP,ogol:palmeiras,ogol
+1992,oitavas,Paraná,PR,ogol:parana,ogol
+1992,f1,Picos,PI,ogol:picos,ogol
+1992,oitavas,Remo,PA,ogol:remo,ogol
+1992,f1,Sampaio Corrêa,MA,ogol:sampaio-correa,ogol
+1992,oitavas,Sergipe,SE,ogol:sergipe,ogol
+1992,semi,Sport,PE,ogol:sport,ogol
+1992,f1,Taguatinga,DF,ogol:taguatinga,ogol
+1992,f1,Tuna Luso,PA,ogol:tuna-luso,ogol
+1992,oitavas,Vasco,RJ,ogol:vasco,ogol
+1993,f1,4 de Julho,PI,ogol:4-de-julho,ogol
+1993,f1,América Mineiro,MG,ogol:america-mineiro,ogol
+1993,f1,América-RN,RN,ogol:america-rn,ogol
+1993,f1,Auto Esporte,PB,ogol:auto-esporte,ogol
+1993,f1,Brusque,SC,ogol:brusque,ogol
+1993,f1,CRB,AL,ogol:crb,ogol
+1993,quartas,Ceará,CE,ogol:ceara,ogol
+1993,campeao,Cruzeiro,MG,ogol:cruzeiro,ogol
+1993,f1,Desportiva Ferroviária,ES,ogol:desportiva-ferroviaria,ogol
+1993,semi,Flamengo,RJ,ogol:flamengo,ogol
+1993,f1,Goiatuba EC,GO,ogol:goiatuba-ec,ogol
+1993,vice,Grêmio,RS,ogol:gremio,ogol
+1993,oitavas,Internacional,RS,ogol:internacional,ogol
+1993,f1,Ji-Paraná,RO,ogol:ji-parana,ogol
+1993,quartas,Londrina,PR,ogol:londrina,ogol
+1993,oitavas,Náutico,PE,ogol:nautico,ogol
+1993,f1,Operário-MS,MS,ogol:operario-ms,ogol
+1993,quartas,Palmeiras,SP,ogol:palmeiras,ogol
+1993,oitavas,Paysandu,PA,ogol:paysandu,ogol
+1993,oitavas,Remo,PA,ogol:remo,ogol
+1993,oitavas,Rio Branco-AC,AC,ogol:rio-branco-ac,ogol
+1993,f1,Sampaio Corrêa,MA,ogol:sampaio-correa,ogol
+1993,f1,Sergipe,SE,ogol:sergipe,ogol
+1993,f1,Sorriso EC,MT,ogol:sorriso-ec,ogol
+1993,oitavas,Sport,PE,ogol:sport,ogol
+1993,f1,Sul América,AM,ogol:sul-america,ogol
+1993,quartas,São Paulo,SP,ogol:sao-paulo,ogol
+1993,f1,Taguatinga,DF,ogol:taguatinga,ogol
+1993,f1,Trem,AP,ogol:trem,ogol
+1993,oitavas,União Bandeirante,PR,ogol:uniao-bandeirante,ogol
+1993,semi,Vasco,RJ,ogol:vasco,ogol
+1993,oitavas,Vitória,BA,ogol:vitoria,ogol
+1994,f1,4 de Julho,PI,ogol:4-de-julho,ogol
+1994,f1,ABC,RN,ogol:abc,ogol
+1994,f1,América Mineiro,MG,ogol:america-mineiro,ogol
+1994,quartas,Atlético Mineiro,MG,ogol:atletico-mineiro,ogol
+1994,oitavas,Bahia,BA,ogol:bahia,ogol
+1994,f1,CRB,AL,ogol:crb,ogol
+1994,f1,Campinense,PB,ogol:campinense,ogol
+1994,vice,Ceará,CE,ogol:ceara,ogol
+1994,quartas,Comercial-MS,MS,ogol:comercial-ms,ogol
+1994,oitavas,Corinthians,SP,ogol:corinthians,ogol
+1994,f1,Criciúma,SC,ogol:criciuma,ogol
+1994,f1,Fluminense,RJ,ogol:fluminense,ogol
+1994,campeao,Grêmio,RS,ogol:gremio,ogol
+1994,f1,Independência-AC,AC,ogol:independencia-ac,ogol
+1994,quartas,Internacional,RS,ogol:internacional,ogol
+1994,oitavas,Kaburé,TO,ogol:kabure,ogol
+1994,semi,Linhares EC,ES,ogol:linhares-ec,ogol
+1994,f1,Maranhão,MA,ogol:maranhao,ogol
+1994,f1,Nacional-AM,AM,ogol:nacional-am,ogol
+1994,oitavas,Palmeiras,SP,ogol:palmeiras,ogol
+1994,f1,Paraná,PR,ogol:parana,ogol
+1994,f1,Paysandu,PA,ogol:paysandu,ogol
+1994,oitavas,Remo,PA,ogol:remo,ogol
+1994,oitavas,SE Ariquemes,RO,ogol:se-ariquemes,ogol
+1994,oitavas,Santa Cruz,PE,ogol:santa-cruz,ogol
+1994,f1,Sergipe,SE,ogol:sergipe,ogol
+1994,f1,Sorriso EC,MT,ogol:sorriso-ec,ogol
+1994,oitavas,São José-AP,AP,ogol:sao-jose-ap,ogol
+1994,f1,Taguatinga,DF,ogol:taguatinga,ogol
+1994,semi,Vasco,RJ,ogol:vasco,ogol
+1994,f1,Vila Nova,GO,ogol:vila-nova,ogol
+1994,quartas,Vitória,BA,ogol:vitoria,ogol
+1995,f1,ABC,RN,wiki:ABC Futebol Clube,chave
+1995,quartas,Atlético Mineiro,MG,wiki:Clube Atlético Mineiro,chave
+1995,oitavas,Bahia,BA,wiki:Esporte Clube Bahia,chave
+1995,f1,CSA,AL,wiki:Centro Sportivo Alagoano,chave
+1995,campeao,Corinthians,SP,wiki:Sport Club Corinthians Paulista,chave
+1995,f1,Cristal,AP,wiki:Cristal Atlético Clube,chave
+1995,quartas,Cruzeiro,MG,wiki:Cruzeiro Esporte Clube,chave
+1995,f1,Democrata GV,MG,wiki:Esporte Clube Democrata,chave
+1995,f1,Desportiva Ferroviária,ES,wiki:Associação Desportiva Ferroviária Vale do Rio Doce,chave
+1995,f1,Ferroviário,CE,wiki:Ferroviário Atlético Clube (Ceará),chave
+1995,semi,Flamengo,RJ,wiki:Clube de Regatas do Flamengo,chave
+1995,f1,Flamengo-PI,PI,wiki:Esporte Clube Flamengo,chave
+1995,f1,Gama,DF,wiki:Sociedade Esportiva do Gama,chave
+1995,vice,Grêmio,RS,wiki:Grêmio Foot-Ball Porto Alegrense,chave
+1995,oitavas,Internacional,RS,wiki:Sport Club Internacional,chave
+1995,f1,Juventude,RS,wiki:Esporte Clube Juventude,chave
+1995,oitavas,Kaburé,TO,wiki:Kaburé Esporte Clube,chave
+1995,f1,Maranhão,MA,wiki:Maranhão Atlético Clube,chave
+1995,oitavas,Nacional,AM,wiki:Nacional Futebol Clube (Amazonas),chave
+1995,f1,Náutico,PE,wiki:Clube Náutico Capibaribe,chave
+1995,f1,Operário VG,MT,wiki:Clube Esportivo Operário Várzea-Grandense,chave
+1995,f1,Palmares,,wiki:,chave
+1995,oitavas,Palmeiras,SP,wiki:Sociedade Esportiva Palmeiras,chave
+1995,quartas,Paraná,PR,wiki:Paraná Clube,chave
+1995,f1,Pontaporanense,MS,wiki:Sociedade Esportiva Pontaporanense,chave
+1995,oitavas,Remo,PA,wiki:Clube do Remo,chave
+1995,oitavas,Rio Branco-AC,AC,wiki:Rio Branco Football Club,chave
+1995,f1,Sport,PE,wiki:Sport Club do Recife,chave
+1995,quartas,São Paulo,SP,wiki:São Paulo Futebol Clube,chave
+1995,semi,Vasco da Gama,RJ,wiki:Club de Regatas Vasco da Gama,chave
+1995,oitavas,Vitória,BA,wiki:Esporte Clube Vitória,chave
+1995,f1,Volta Redonda,RJ,wiki:Volta Redonda Futebol Clube,chave
+1996,f2,ABC,RN,wiki:ABC Futebol Clube,chave
+1996,f2,América Mineiro,MG,wiki:América Futebol Clube (Belo Horizonte),chave
+1996,f1,Araguaína,,wiki:,chave
+1996,oitavas,Atlético Mineiro,MG,wiki:Clube Atlético Mineiro,chave
+1996,oitavas,Atlético Paranaense,PR,wiki:Club Athletico Paranaense,chave
+1996,f1,Atlético Roraima,RR,wiki:Atlético Roraima Clube,chave
+1996,f2,Bahia,BA,wiki:Esporte Clube Bahia,chave
+1996,oitavas,Botafogo,RJ,wiki:Botafogo de Futebol e Regatas,chave
+1996,f2,CRB,AL,wiki:Clube de Regatas Brasil,chave
+1996,quartas,Corinthians,SP,wiki:Sport Club Corinthians Paulista,chave
+1996,f2,Corisabbá,PI,wiki:Associação Atlética Corisabbá,chave
+1996,oitavas,Coritiba,PR,wiki:Coritiba Foot Ball Club,chave
+1996,quartas,Criciúma,SC,wiki:Criciúma Esporte Clube,chave
+1996,f1,Cristal,AP,wiki:Cristal Atlético Clube,chave
+1996,campeao,Cruzeiro,MG,wiki:Cruzeiro Esporte Clube,chave
+1996,f1,Ferroviário,CE,wiki:Ferroviário Atlético Clube (Ceará),chave
+1996,semi,Flamengo,RJ,wiki:Clube de Regatas do Flamengo,chave
+1996,oitavas,Fluminense,RJ,wiki:Fluminense Football Club,chave
+1996,f1,Gama,DF,wiki:Sociedade Esportiva do Gama,chave
+1996,f2,Goiás,GO,wiki:Goiás Esporte Clube,chave
+1996,semi,Grêmio,RS,wiki:Grêmio Foot-Ball Porto Alegrense,chave
+1996,quartas,Internacional,RS,wiki:Sport Club Internacional,chave
+1996,f1,Ji-Paraná,RO,wiki:Ji-Paraná Futebol Clube,chave
+1996,f2,Juventus-AC,AC,wiki:Atlético Clube Juventus,chave
+1996,f2,Linhares EC,ES,wiki:Linhares Esporte Clube,chave
+1996,f1,Maranhão,MA,wiki:Maranhão Atlético Clube,chave
+1996,f1,Nacional,AM,wiki:Nacional Futebol Clube (Amazonas),chave
+1996,f2,Operário VG,MT,wiki:Clube Esportivo Operário Várzea-Grandense,chave
+1996,f2,Operário-MS,MS,wiki:Operário Futebol Clube,chave
+1996,vice,Palmeiras,SP,wiki:Sociedade Esportiva Palmeiras,chave
+1996,quartas,Paraná,PR,wiki:Paraná Clube,chave
+1996,oitavas,Remo,PA,wiki:Clube do Remo,chave
+1996,f2,Santa Cruz,PE,wiki:Santa Cruz Futebol Clube,chave
+1996,f2,Santa Cruz-PB,PB,wiki:Santa Cruz Recreativo Esporte Clube,chave
+1996,f2,Santos,SP,wiki:Santos Futebol Clube,chave
+1996,f2,Sergipe,SE,wiki:Club Sportivo Sergipe,chave
+1996,oitavas,São Paulo,SP,wiki:São Paulo Futebol Clube,chave
+1996,oitavas,Vasco da Gama,RJ,wiki:Club de Regatas Vasco da Gama,chave
+1996,f2,Vila Nova,GO,wiki:Vila Nova Futebol Clube,chave
+1996,f2,Vitória,BA,wiki:Esporte Clube Vitória,chave
+1997,f1,América de Natal,RN,wiki:América Futebol Clube (Rio Grande do Norte),chave
+1997,oitavas,Atlético Mineiro,MG,wiki:Clube Atlético Mineiro,chave
+1997,quartas,Atlético Paranaense,PR,wiki:Club Athletico Paranaense,chave
+1997,f1,Bahia,BA,wiki:Esporte Clube Bahia,chave
+1997,f1,Botafogo,RJ,wiki:Botafogo de Futebol e Regatas,chave
+1997,quartas,Ceará,CE,wiki:Ceará Sporting Club,chave
+1997,semi,Corinthians,SP,wiki:Sport Club Corinthians Paulista,chave
+1997,oitavas,Coritiba,PR,wiki:Coritiba Foot Ball Club,chave
+1997,f1,Cruzeiro,MG,wiki:Cruzeiro Esporte Clube,chave
+1997,f1,Figueirense,SC,wiki:Figueirense Futebol Clube,chave
+1997,vice,Flamengo,RJ,wiki:Clube de Regatas do Flamengo,chave
+1997,f1,Fluminense,RJ,wiki:Fluminense Football Club,chave
+1997,f1,Fortaleza,CE,wiki:Fortaleza Esporte Clube,chave
+1997,f1,Goiás,GO,wiki:Goiás Esporte Clube,chave
+1997,campeao,Grêmio,RS,wiki:Grêmio Foot-Ball Porto Alegrense,chave
+1997,quartas,Internacional,RS,wiki:Sport Club Internacional,chave
+1997,f1,Juventude,RS,wiki:Esporte Clube Juventude,chave
+1997,f1,Nacional,AM,wiki:Nacional Futebol Clube (Amazonas),chave
+1997,semi,Palmeiras,SP,wiki:Sociedade Esportiva Palmeiras,chave
+1997,f1,Paraná,PR,wiki:Paraná Clube,chave
+1997,oitavas,Portuguesa,SP,wiki:Associação Portuguesa de Desportos,chave
+1997,f1,Remo,PA,wiki:Clube do Remo,chave
+1997,oitavas,Rio Branco-AC,AC,wiki:Rio Branco Football Club,chave
+1997,f1,River-PI,PI,wiki:River Atlético Clube,chave
+1997,oitavas,Santa Cruz,PE,wiki:Santa Cruz Futebol Clube,chave
+1997,oitavas,Santos,SP,wiki:Santos Futebol Clube,chave
+1997,f1,Sergipe,SE,wiki:Club Sportivo Sergipe,chave
+1997,f1,Sport,PE,wiki:Sport Club do Recife,chave
+1997,oitavas,São Paulo,SP,wiki:São Paulo Futebol Clube,chave
+1997,oitavas,Vasco da Gama,RJ,wiki:Club de Regatas Vasco da Gama,chave
+1997,f1,Vila Nova,GO,wiki:Vila Nova Futebol Clube,chave
+1997,quartas,Vitória,BA,wiki:Esporte Clube Vitória,chave
+1998,f1,Alvorada,TO,wiki:Associação Atlética Alvorada,chave
+1998,f1,Amapá,AP,wiki:Amapá Clube,chave
+1998,oitavas,América Mineiro,MG,wiki:América Futebol Clube (Belo Horizonte),chave
+1998,oitavas,Atlético Mineiro,MG,wiki:Clube Atlético Mineiro,chave
+1998,oitavas,Bahia,BA,wiki:Esporte Clube Bahia,chave
+1998,oitavas,Botafogo,RJ,wiki:Botafogo de Futebol e Regatas,chave
+1998,f1,Botafogo-PB,PB,wiki:Botafogo Futebol Clube (João Pessoa),chave
+1998,f1,Ceará,CE,wiki:Ceará Sporting Club,chave
+1998,oitavas,Corinthians,SP,wiki:Sport Club Corinthians Paulista,chave
+1998,vice,Cruzeiro,MG,wiki:Cruzeiro Esporte Clube,chave
+1998,oitavas,Flamengo,RJ,wiki:Clube de Regatas do Flamengo,chave
+1998,f1,Fluminense,RJ,wiki:Fluminense Football Club,chave
+1998,f1,Gama,DF,wiki:Sociedade Esportiva do Gama,chave
+1998,f1,Goiás,GO,wiki:Goiás Esporte Clube,chave
+1998,oitavas,Grêmio,RS,wiki:Grêmio Foot-Ball Porto Alegrense,chave
+1998,f1,Internacional,RS,wiki:Sport Club Internacional,chave
+1998,f1,Itabaiana,SE,wiki:Associação Olímpica de Itabaiana,chave
+1998,f1,Linhares EC,ES,wiki:Linhares Esporte Clube,chave
+1998,f1,Operário,MT,wiki:Esporte Clube Operário,chave
+1998,campeao,Palmeiras,SP,wiki:Sociedade Esportiva Palmeiras,chave
+1998,quartas,Paraná,PR,wiki:Paraná Clube,chave
+1998,f1,Picos,PI,wiki:Sociedade Esportiva de Picos,chave
+1998,f1,Portuguesa,SP,wiki:Associação Portuguesa de Desportos,chave
+1998,f1,Rio Branco-AC,AC,wiki:Rio Branco Football Club,chave
+1998,f1,Sampaio Corrêa,MA,wiki:Sampaio Corrêa Futebol Clube,chave
+1998,semi,Santos,SP,wiki:Santos Futebol Clube,chave
+1998,quartas,Sport,PE,wiki:Sport Club do Recife,chave
+1998,quartas,São Paulo,SP,wiki:São Paulo Futebol Clube,chave
+1998,f1,São Raimundo-AM,AM,wiki:São Raimundo Esporte Clube (Amazonas),chave
+1998,semi,Vasco da Gama,RJ,wiki:Club de Regatas Vasco da Gama,chave
+1998,oitavas,Vila Nova,GO,wiki:Vila Nova Futebol Clube,chave
+1998,quartas,Vitória,BA,wiki:Esporte Clube Vitória,chave
+1999,f1,ABC,RN,ogol:abc,ogol
+1999,f2,América Mineiro,MG,ogol:america-mineiro,ogol
+1999,f2,América-RN,RN,ogol:america-rn,ogol
+1999,f2,Atlético Mineiro,MG,ogol:atletico-mineiro,ogol
+1999,quartas,Atlético Paranaense,PR,ogol:athletico-paranaense,ogol
+1999,f1,Atlético Roraima,RR,ogol:atletico-roraima,ogol
+1999,f2,Avaí,SC,ogol:avai,ogol
+1999,quartas,Bahia,BA,ogol:bahia,ogol
+1999,vice,Botafogo,RJ,ogol:botafogo,ogol
+1999,f1,Botafogo-PB,PB,ogol:botafogo-pb,ogol
+1999,f1,Botafogo-SP,SP,ogol:botafogo-sp,ogol
+1999,f1,CR Guará,DF,ogol:cr-guara,ogol
+1999,f1,CRB,AL,ogol:crb,ogol
+1999,f1,CSA,AL,ogol:csa,ogol
+1999,f2,Camaçari,BA,ogol:camacari,ogol
+1999,f1,Caxias,RS,ogol:caxias,ogol
+1999,f1,Ceará,CE,ogol:ceara,ogol
+1999,f1,Comercial-MS,MS,ogol:comercial-ms,ogol
+1999,oitavas,Corinthians,SP,ogol:corinthians,ogol
+1999,oitavas,Coritiba,PR,ogol:coritiba,ogol
+1999,f2,Criciúma,SC,ogol:criciuma,ogol
+1999,f2,Cruzeiro,MG,ogol:cruzeiro,ogol
+1999,f1,Figueirense,SC,ogol:figueirense,ogol
+1999,quartas,Flamengo,RJ,ogol:flamengo,ogol
+1999,f1,Flamengo-PI,PI,ogol:flamengo-pi,ogol
+1999,f2,Fluminense,RJ,ogol:fluminense,ogol
+1999,f1,Fortaleza,CE,ogol:fortaleza,ogol
+1999,f2,Gama,DF,ogol:gama,ogol
+1999,quartas,Goiás,GO,ogol:goias,ogol
+1999,oitavas,Grêmio,RS,ogol:gremio,ogol
+1999,oitavas,Guarani,SP,ogol:guarani,ogol
+1999,f2,Independência-AC,AC,ogol:independencia-ac,ogol
+1999,semi,Internacional,RS,ogol:internacional,ogol
+1999,f1,Interporto,TO,ogol:interporto,ogol
+1999,f1,Ji-Paraná,RO,ogol:ji-parana,ogol
+1999,campeao,Juventude,RS,ogol:juventude,ogol
+1999,f1,Lagartense,SE,ogol:lagartense,ogol
+1999,f1,Linhares EC,ES,ogol:linhares-ec,ogol
+1999,f1,Moto Club,MA,ogol:moto-club,ogol
+1999,f1,Nacional-AM,AM,ogol:nacional-am,ogol
+1999,semi,Palmeiras,SP,ogol:palmeiras,ogol
+1999,f1,Paraná,PR,ogol:parana,ogol
+1999,f1,Paysandu,PA,ogol:paysandu,ogol
+1999,f1,Picos,PI,ogol:picos,ogol
+1999,f2,Ponte Preta,SP,ogol:ponte-preta,ogol
+1999,f1,Porto-PE,PE,ogol:porto-pe,ogol
+1999,oitavas,Portuguesa,SP,ogol:portuguesa,ogol
+1999,f1,Remo,PA,ogol:remo,ogol
+1999,f1,Rio Branco-ES,ES,ogol:rio-branco-es,ogol
+1999,f1,Sampaio Corrêa,MA,ogol:sampaio-correa,ogol
+1999,f1,Santa Cruz,PE,ogol:santa-cruz,ogol
+1999,f2,Santos,SP,ogol:santos,ogol
+1999,f1,Sergipe,SE,ogol:sergipe,ogol
+1999,f1,Sinop,MT,ogol:sinop,ogol
+1999,f2,Sport,PE,ogol:sport,ogol
+1999,oitavas,São Paulo,SP,ogol:sao-paulo,ogol
+1999,f1,São Raimundo-AM,AM,ogol:sao-raimundo-am,ogol
+1999,f2,Treze,PB,ogol:treze,ogol
+1999,f1,Ubiratan-MS,MS,ogol:ubiratan-ms,ogol
+1999,oitavas,Vasco,RJ,ogol:vasco,ogol
+1999,f2,Vila Nova,GO,ogol:vila-nova,ogol
+1999,f1,Villa Nova-MG,MG,ogol:villa-nova-mg,ogol
+1999,oitavas,Vitória,BA,ogol:vitoria,ogol
+1999,f2,Ypiranga-AP,AP,ogol:ypiranga-ap,ogol
+2000,oitavas,ABC,RN,wiki:ABC Futebol Clube,chave
+2000,f2,América Mineiro,MG,wiki:América Futebol Clube (Belo Horizonte),chave
+2000,oitavas,América de Natal,RN,wiki:América Futebol Clube (Rio Grande do Norte),chave
+2000,semi,Atlético Mineiro,MG,wiki:Clube Atlético Mineiro,chave
+2000,oitavas,Atlético Paranaense,PR,wiki:Club Athletico Paranaense,chave
+2000,oitavas,Bahia,BA,wiki:Esporte Clube Bahia,chave
+2000,quartas,Botafogo,RJ,wiki:Botafogo de Futebol e Regatas,chave
+2000,f2,Botafogo-PB,PB,wiki:Botafogo Futebol Clube (João Pessoa),chave
+2000,f2,Botafogo-SP,SP,wiki:Botafogo Futebol Clube (Ribeirão Preto),chave
+2000,f3,Caxias,RS,wiki:Sociedade Esportiva e Recreativa Caxias do Sul,chave
+2000,f2,Comercial-MS,MS,wiki:Esporte Clube Comercial,chave
+2000,oitavas,Corinthians,SP,wiki:Sport Club Corinthians Paulista,chave
+2000,f3,Coritiba,PR,wiki:Coritiba Foot Ball Club,chave
+2000,campeao,Cruzeiro,MG,wiki:Cruzeiro Esporte Clube,chave
+2000,f2,Dom Pedro,DF,wiki:Esporte Clube Dom Pedro Bandeirante,chave
+2000,f2,Figueirense,SC,wiki:Figueirense Futebol Clube,chave
+2000,quartas,Flamengo,RJ,wiki:Clube de Regatas do Flamengo,chave
+2000,quartas,Fluminense,RJ,wiki:Fluminense Football Club,chave
+2000,f2,Fortaleza,CE,wiki:Fortaleza Esporte Clube,chave
+2000,f3,Goiás,GO,wiki:Goiás Esporte Clube,chave
+2000,f3,Grêmio,RS,wiki:Grêmio Foot-Ball Porto Alegrense,chave
+2000,f3,Guarani,SP,wiki:Guarani Futebol Clube,chave
+2000,f2,Independência,AC,wiki:Independência Futebol Clube,chave
+2000,f3,Internacional,RS,wiki:Sport Club Internacional,chave
+2000,f2,Ji-Paraná,RO,wiki:Ji-Paraná Futebol Clube,chave
+2000,oitavas,Juventude,RS,wiki:Esporte Clube Juventude,chave
+2000,f3,Maranhão,MA,wiki:Maranhão Atlético Clube,chave
+2000,f2,Nacional,AM,wiki:Nacional Futebol Clube (Amazonas),chave
+2000,f2,Náutico,PE,wiki:Clube Náutico Capibaribe,chave
+2000,quartas,Palmeiras,SP,wiki:Sociedade Esportiva Palmeiras,chave
+2000,f2,Paraná,PR,wiki:Paraná Clube,chave
+2000,f3,Ponte Preta,SP,wiki:Associação Atlética Ponte Preta,chave
+2000,oitavas,Portuguesa,SP,wiki:Associação Portuguesa de Desportos,chave
+2000,f2,Poções,BA,wiki:Esporte Clube Poções,chave
+2000,f3,Remo,PA,wiki:Clube do Remo,chave
+2000,f2,Rio Branco-ES,ES,wiki:Rio Branco Atlético Clube,chave
+2000,f2,River-PI,PI,wiki:River Atlético Clube,chave
+2000,f2,Sampaio Corrêa,MA,wiki:Sampaio Corrêa Futebol Clube,chave
+2000,f2,Santa Cruz,PE,wiki:Santa Cruz Futebol Clube,chave
+2000,semi,Santos,SP,wiki:Santos Futebol Clube,chave
+2000,f2,Sergipe,SE,wiki:Club Sportivo Sergipe,chave
+2000,f2,Serra,ES,wiki:Serra Futebol Clube,chave
+2000,f3,Sinop,MT,wiki:Sinop Futebol Clube,chave
+2000,vice,São Paulo,SP,wiki:São Paulo Futebol Clube,chave
+2000,f3,São Raimundo-AM,AM,wiki:São Raimundo Esporte Clube (Amazonas),chave
+2000,f2,Ubiratan,MS,wiki:Ubiratan Esporte Clube,chave
+2000,f2,União Rondonópolis,MT,wiki:União Esporte Clube,chave
+2000,oitavas,Vasco da Gama,RJ,wiki:Club de Regatas Vasco da Gama,chave
+2000,f2,Vitória,BA,wiki:Esporte Clube Vitória,chave
+2001,f2,ABC,RN,wiki:ABC Futebol Clube,chave
+2001,f1,ASA,AL,wiki:Agremiação Sportiva Arapiraquense,chave
+2001,f1,Americano,RJ,wiki:Americano Futebol Clube,chave
+2001,f1,América Mineiro,MG,wiki:América Futebol Clube (Belo Horizonte),chave
+2001,f1,América de Natal,RN,wiki:América Futebol Clube (Rio Grande do Norte),chave
+2001,f1,Anapolina,GO,wiki:Associação Atlética Anapolina,chave
+2001,f2,Atlético Mineiro,MG,wiki:Clube Atlético Mineiro,chave
+2001,quartas,Atlético Paranaense,PR,wiki:Club Athletico Paranaense,chave
+2001,oitavas,Bahia,BA,wiki:Esporte Clube Bahia,chave
+2001,f2,Botafogo,RJ,wiki:Botafogo de Futebol e Regatas,chave
+2001,f1,Botafogo-PB,PB,wiki:Botafogo Futebol Clube (João Pessoa),chave
+2001,f1,CSA,AL,wiki:Centro Sportivo Alagoano,chave
+2001,f1,Cachoeiro,ES,wiki:Cachoeiro Futebol Clube,chave
+2001,f1,Castanhal,PA,wiki:Castanhal Esporte Clube,chave
+2001,f1,Caxias,RS,wiki:Sociedade Esportiva e Recreativa Caxias do Sul,chave
+2001,f2,Ceará,CE,wiki:Ceará Sporting Club,chave
+2001,f1,Comercial-MS,MS,wiki:Esporte Clube Comercial,chave
+2001,vice,Corinthians,SP,wiki:Sport Club Corinthians Paulista,chave
+2001,semi,Coritiba,PR,wiki:Coritiba Foot Ball Club,chave
+2001,libertadores,Cruzeiro,MG,wiki:Cruzeiro Esporte Clube,libertadores
+2001,f1,Desportiva Ferroviária,ES,wiki:Associação Desportiva Ferroviária Vale do Rio Doce,chave
+2001,f1,Figueirense,SC,wiki:Figueirense Futebol Clube,chave
+2001,quartas,Flamengo,RJ,wiki:Clube de Regatas do Flamengo,chave
+2001,oitavas,Flamengo-PI,PI,wiki:Esporte Clube Flamengo,chave
+2001,oitavas,Fluminense,RJ,wiki:Fluminense Football Club,chave
+2001,quartas,Fortaleza,CE,wiki:Fortaleza Esporte Clube,chave
+2001,f2,Gama,DF,wiki:Sociedade Esportiva do Gama,chave
+2001,oitavas,Goiás,GO,wiki:Goiás Esporte Clube,chave
+2001,f2,Goiânia,GO,wiki:Goiânia Esporte Clube,chave
+2001,campeao,Grêmio,RS,wiki:Grêmio Foot-Ball Porto Alegrense,chave
+2001,f1,Guajará,RO,wiki:Guajará Esporte Clube,chave
+2001,f2,Guarani,SP,wiki:Guarani Futebol Clube,chave
+2001,f2,Internacional,RS,wiki:Sport Club Internacional,chave
+2001,f1,Joinville,SC,wiki:Joinville Esporte Clube,chave
+2001,oitavas,Juventude,RS,wiki:Esporte Clube Juventude,chave
+2001,f2,Juventude-MT,MT,wiki:Sociedade Esportiva e Recreativa Juventude,chave
+2001,f1,Lagartense,SE,wiki:Atlético Clube Lagartense,chave
+2001,f1,Malutrom,PR,wiki:J.Malucelli Futebol S/A,chave
+2001,f2,Mixto,MT,wiki:Mixto Esporte Clube,chave
+2001,f1,Moto Club,MA,wiki:Moto Club,chave
+2001,f2,Nacional,AM,wiki:Nacional Futebol Clube (Amazonas),chave
+2001,f1,Náutico,PE,wiki:Clube Náutico Capibaribe,chave
+2001,f1,Operário-MS,MS,wiki:Operário Futebol Clube,chave
+2001,f1,Palmas,TO,wiki:Palmas Futebol e Regatas,chave
+2001,libertadores,Palmeiras,SP,wiki:Sociedade Esportiva Palmeiras,libertadores
+2001,f1,Paraná,PR,wiki:Paraná Clube,chave
+2001,f1,Paysandu,PA,wiki:Paysandu Sport Club,chave
+2001,semi,Ponte Preta,SP,wiki:Associação Atlética Ponte Preta,chave
+2001,oitavas,Portuguesa,SP,wiki:Associação Portuguesa de Desportos,chave
+2001,oitavas,Remo,PA,wiki:Clube do Remo,chave
+2001,f2,Rio Branco-AC,AC,wiki:Rio Branco Football Club,chave
+2001,f1,Rio Negro-RR,RR,wiki:Atlético Rio Negro Clube (Roraima),chave
+2001,f1,River-PI,PI,wiki:River Atlético Clube,chave
+2001,f1,Sampaio Corrêa,MA,wiki:Sampaio Corrêa Futebol Clube,chave
+2001,f2,Santa Cruz,PE,wiki:Santa Cruz Futebol Clube,chave
+2001,f2,Santos,SP,wiki:Santos Futebol Clube,chave
+2001,f1,Santos-AP,AP,wiki:Santos Futebol Clube (Macapá),chave
+2001,f1,Sergipe,SE,wiki:Club Sportivo Sergipe,chave
+2001,f2,Sport,PE,wiki:Sport Club do Recife,chave
+2001,libertadores,São Caetano,SP,wiki:Associação Desportiva São Caetano,libertadores
+2001,quartas,São Paulo,SP,wiki:São Paulo Futebol Clube,chave
+2001,f2,São Raimundo-AM,AM,wiki:São Raimundo Esporte Clube (Amazonas),chave
+2001,f1,Treze,PB,wiki:Treze Futebol Clube,chave
+2001,f1,URT,MG,wiki:União Recreativa dos Trabalhadores,chave
+2001,libertadores,Vasco da Gama,RJ,wiki:Club de Regatas Vasco da Gama,libertadores
+2001,f1,Vila Nova,GO,wiki:Vila Nova Futebol Clube,chave
+2001,f1,Villa Nova,MG,wiki:Villa Nova Atlético Clube,chave
+2001,oitavas,Vitória,BA,wiki:Esporte Clube Vitória,chave
+2002,f2,ASA,AL,wiki:Agremiação Sportiva Arapiraquense,chave
+2002,f1,Alegrense,ES,wiki:Alegrense Futebol Clube,chave
+2002,f2,Americano,RJ,wiki:Americano Futebol Clube,chave
+2002,f1,América Mineiro,MG,wiki:América Futebol Clube (Belo Horizonte),chave
+2002,f2,América de Natal,RN,wiki:América Futebol Clube (Rio Grande do Norte),chave
+2002,f1,Anapolina,GO,wiki:Associação Atlética Anapolina,chave
+2002,semi,Atlético Mineiro,MG,wiki:Clube Atlético Mineiro,chave
+2002,libertadores,Atlético Paranaense,PR,wiki:Club Athletico Paranaense,libertadores
+2002,f1,Atlético Roraima,RR,wiki:Atlético Roraima Clube,chave
+2002,quartas,Bahia,BA,wiki:Esporte Clube Bahia,chave
+2002,f1,Bandeirante-DF,DF,wiki:Clube Atlético Bandeirante,chave
+2002,oitavas,Botafogo,RJ,wiki:Botafogo de Futebol e Regatas,chave
+2002,f1,Botafogo-PB,PB,wiki:Botafogo Futebol Clube (João Pessoa),chave
+2002,f1,Botafogo-SP,SP,wiki:Botafogo Futebol Clube (Ribeirão Preto),chave
+2002,f1,Bragantino,SP,wiki:Red Bull Bragantino,chave
+2002,vice,Brasiliense,DF,wiki:Brasiliense Futebol Clube,chave
+2002,f1,CENE,MS,wiki:Clube Esportivo Nova Esperança,chave
+2002,oitavas,CSA,AL,wiki:Centro Sportivo Alagoano,chave
+2002,f1,Caxias,RS,wiki:Sociedade Esportiva e Recreativa Caxias do Sul,chave
+2002,f2,Ceará,CE,wiki:Ceará Sporting Club,chave
+2002,f1,Comercial-MS,MS,wiki:Esporte Clube Comercial,chave
+2002,oitavas,Confiança,SE,wiki:Associação Desportiva Confiança,chave
+2002,campeao,Corinthians,SP,wiki:Sport Club Corinthians Paulista,chave
+2002,f1,Coritiba,PR,wiki:Coritiba Foot Ball Club,chave
+2002,f1,Coríntians de Caicó,RN,wiki:Atlético Clube Corintians,chave
+2002,f2,Criciúma,SC,wiki:Criciúma Esporte Clube,chave
+2002,oitavas,Cruzeiro,MG,wiki:Cruzeiro Esporte Clube,chave
+2002,oitavas,Figueirense,SC,wiki:Figueirense Futebol Clube,chave
+2002,libertadores,Flamengo,RJ,wiki:Clube de Regatas do Flamengo,libertadores
+2002,f2,Flamengo-PI,PI,wiki:Esporte Clube Flamengo,chave
+2002,quartas,Fluminense,RJ,wiki:Fluminense Football Club,chave
+2002,f2,Fortaleza,CE,wiki:Fortaleza Esporte Clube,chave
+2002,f1,Gama,DF,wiki:Sociedade Esportiva do Gama,chave
+2002,f1,Goiás,GO,wiki:Goiás Esporte Clube,chave
+2002,libertadores,Grêmio,RS,wiki:Grêmio Foot-Ball Porto Alegrense,libertadores
+2002,f2,Guarani,SP,wiki:Guarani Futebol Clube,chave
+2002,f1,Independente-AP,AP,wiki:Independente Esporte Clube,chave
+2002,oitavas,Internacional,RS,wiki:Sport Club Internacional,chave
+2002,f1,Ji-Paraná,RO,wiki:Ji-Paraná Futebol Clube,chave
+2002,f1,Joinville,SC,wiki:Joinville Esporte Clube,chave
+2002,f1,Juazeiro,BA,wiki:Juazeiro Social Clube,chave
+2002,oitavas,Juventude,RS,wiki:Esporte Clube Juventude,chave
+2002,f1,Juventude-MT,MT,wiki:Sociedade Esportiva e Recreativa Juventude,chave
+2002,f2,Londrina,PR,wiki:Londrina Esporte Clube,chave
+2002,f1,Moto Club,MA,wiki:Moto Club,chave
+2002,f2,Náutico,PE,wiki:Clube Náutico Capibaribe,chave
+2002,f1,Palmas,TO,wiki:Palmas Futebol e Regatas,chave
+2002,f1,Palmeiras,SP,wiki:Sociedade Esportiva Palmeiras,chave
+2002,quartas,Paraná,PR,wiki:Paraná Clube,chave
+2002,f2,Paysandu,PA,wiki:Paysandu Sport Club,chave
+2002,f2,Ponte Preta,SP,wiki:Associação Atlética Ponte Preta,chave
+2002,oitavas,Portuguesa,SP,wiki:Associação Portuguesa de Desportos,chave
+2002,f1,Remo,PA,wiki:Clube do Remo,chave
+2002,f1,Rio Negro-AM,AM,wiki:Atlético Rio Negro Clube (Amazonas),chave
+2002,f1,River-PI,PI,wiki:River Atlético Clube,chave
+2002,f1,Sampaio Corrêa,MA,wiki:Sampaio Corrêa Futebol Clube,chave
+2002,f2,Santa Cruz,PE,wiki:Santa Cruz Futebol Clube,chave
+2002,f2,Santos,SP,wiki:Santos Futebol Clube,chave
+2002,f1,Sergipe,SE,wiki:Club Sportivo Sergipe,chave
+2002,f2,Sport,PE,wiki:Sport Club do Recife,chave
+2002,libertadores,São Caetano,SP,wiki:São Caetano Futebol,libertadores
+2002,semi,São Paulo,SP,wiki:São Paulo Futebol Clube,chave
+2002,f1,São Raimundo-AM,AM,wiki:São Raimundo Esporte Clube (Amazonas),chave
+2002,f1,Treze,PB,wiki:Treze Futebol Clube,chave
+2002,quartas,Vasco da Gama,RJ,wiki:Club de Regatas Vasco da Gama,chave
+2002,f1,Vasco-AC,AC,wiki:Associação Desportiva Vasco da Gama,chave
+2002,f1,Vila Nova,GO,wiki:Vila Nova Futebol Clube,chave
+2002,f2,Vitória,BA,wiki:Esporte Clube Vitória,chave
+2003,f1,Alegrense,ES,wiki:Alegrense Futebol Clube,chave
+2003,f1,Americano,RJ,wiki:Americano Futebol Clube,chave
+2003,f2,América de Natal,RN,wiki:América Futebol Clube (Rio Grande do Norte),chave
+2003,f1,Anapolina,GO,wiki:Associação Atlética Anapolina,chave
+2003,f1,Atlético Cajazeirense,PB,wiki:Atlético Cajazeirense de Desportos,chave
+2003,quartas,Atlético Mineiro,MG,wiki:Clube Atlético Mineiro,chave
+2003,f2,Atlético Paranaense,PR,wiki:Club Athletico Paranaense,chave
+2003,f2,Atlético Roraima,RR,wiki:Atlético Roraima Clube,chave
+2003,oitavas,Bahia,BA,wiki:Esporte Clube Bahia,chave
+2003,f1,Bangu,RJ,wiki:Bangu Atlético Clube,chave
+2003,oitavas,Botafogo,RJ,wiki:Botafogo de Futebol e Regatas,chave
+2003,f1,Botafogo-PB,PB,wiki:Botafogo Futebol Clube (João Pessoa),chave
+2003,f1,CENE,MS,wiki:Clube Esportivo Nova Esperança,chave
+2003,f2,CFA,RO,wiki:Clube de Futebol da Amazônia,chave
+2003,f1,CFZ de Brasília,GO,wiki:CFZ de Brasília Sociedade Esportiva,chave
+2003,f1,CRB,AL,wiki:Clube de Regatas Brasil,chave
+2003,f2,Caldense,MG,wiki:Associação Atlética Caldense,chave
+2003,f2,Ceará,CE,wiki:Ceará Sporting Club,chave
+2003,f1,Comercial-MS,MS,wiki:Esporte Clube Comercial,chave
+2003,f1,Confiança,SE,wiki:Associação Desportiva Confiança,chave
+2003,libertadores,Corinthians,SP,wiki:Sport Club Corinthians Paulista,libertadores
+2003,f1,Corinthians-AL,AL,wiki:Sport Club Corinthians Alagoano,chave
+2003,f1,Coritiba,PR,wiki:Coritiba Foot Ball Club,chave
+2003,f2,Coríntians de Caicó,RN,wiki:Atlético Clube Corintians,chave
+2003,f2,Criciúma,SC,wiki:Criciúma Esporte Clube,chave
+2003,campeao,Cruzeiro,MG,wiki:Cruzeiro Esporte Clube,chave
+2003,f1,Dom Bosco,MT,wiki:Clube Esportivo Dom Bosco,chave
+2003,oitavas,Figueirense,SC,wiki:Figueirense Futebol Clube,chave
+2003,vice,Flamengo,RJ,wiki:Clube de Regatas do Flamengo,chave
+2003,f2,Flamengo-PI,PI,wiki:Esporte Clube Flamengo,chave
+2003,oitavas,Fluminense,RJ,wiki:Fluminense Football Club,chave
+2003,f1,Fluminense de Feira,BA,wiki:Fluminense de Feira Futebol Clube,chave
+2003,f2,Fortaleza,CE,wiki:Fortaleza Esporte Clube,chave
+2003,f2,Gama,DF,wiki:Sociedade Esportiva do Gama,chave
+2003,semi,Goiás,GO,wiki:Goiás Esporte Clube,chave
+2003,libertadores,Grêmio,RS,wiki:Grêmio Foot-Ball Porto Alegrense,libertadores
+2003,f2,Guarani,SP,wiki:Guarani Futebol Clube,chave
+2003,f1,Guarani-VA,RS,wiki:Esporte Clube Guarani,chave
+2003,f2,Internacional,RS,wiki:Sport Club Internacional,chave
+2003,f1,Ipatinga,MG,wiki:Ipatinga Futebol Clube,chave
+2003,f1,Iraty,PR,wiki:Iraty Sport Club,chave
+2003,f1,Itabaiana,SE,wiki:Associação Olímpica de Itabaiana,chave
+2003,f2,Ituano,SP,wiki:Ituano Futebol Clube,chave
+2003,f1,Juventude,RS,wiki:Esporte Clube Juventude,chave
+2003,f2,Moto Club,MA,wiki:Moto Club,chave
+2003,f1,Nacional,AM,wiki:Nacional Futebol Clube (Amazonas),chave
+2003,oitavas,Náutico,PE,wiki:Clube Náutico Capibaribe,chave
+2003,f1,Operário FC,MT,wiki:Operário Futebol Clube (Mato Grosso),chave
+2003,oitavas,Palmeiras,SP,wiki:Sociedade Esportiva Palmeiras,chave
+2003,libertadores,Paysandu,PA,wiki:Paysandu Sport Club,libertadores
+2003,f1,Pelotas,RS,wiki:Esporte Clube Pelotas,chave
+2003,oitavas,Remo,PA,wiki:Clube do Remo,chave
+2003,f1,Rio Branco-AC,AC,wiki:Rio Branco Football Club,chave
+2003,f1,Rio Branco-ES,ES,wiki:Rio Branco Atlético Clube,chave
+2003,f1,River-PI,PI,wiki:River Atlético Clube,chave
+2003,f1,Sampaio Corrêa,MA,wiki:Sampaio Corrêa Futebol Clube,chave
+2003,f1,Santa Cruz,PE,wiki:Santa Cruz Futebol Clube,chave
+2003,libertadores,Santos,SP,wiki:Santos Futebol Clube,libertadores
+2003,semi,Sport,PE,wiki:Sport Club do Recife,chave
+2003,f2,São Caetano,SP,wiki:São Caetano Futebol,chave
+2003,quartas,São Paulo,SP,wiki:São Paulo Futebol Clube,chave
+2003,f1,São Raimundo-AM,AM,wiki:São Raimundo Esporte Clube (Amazonas),chave
+2003,f1,Tocantinópolis,TO,wiki:Tocantinópolis Esporte Clube,chave
+2003,f1,Tuna Luso,PA,wiki:Tuna Luso Brasileira,chave
+2003,quartas,Vasco da Gama,RJ,wiki:Club de Regatas Vasco da Gama,chave
+2003,oitavas,Vila Nova,GO,wiki:Vila Nova Futebol Clube,chave
+2003,quartas,Vitória,BA,wiki:Esporte Clube Vitória,chave
+2003,f1,Ypiranga-AP,AP,wiki:Ypiranga Clube,chave
+2004,semi,15 de Novembro,RS,wiki:Clube 15 de Novembro,chave
+2004,f1,ASA,AL,wiki:Agremiação Sportiva Arapiraquense,chave
+2004,f1,America,RJ,wiki:America Football Club (Rio de Janeiro),chave
+2004,oitavas,Americano,RJ,wiki:Americano Futebol Clube,chave
+2004,f2,América Mineiro,MG,wiki:América Futebol Clube (Belo Horizonte),chave
+2004,f1,América de Natal,RN,wiki:América Futebol Clube (Rio Grande do Norte),chave
+2004,f1,Atlético Cajazeirense,PB,wiki:Atlético Cajazeirense de Desportos,chave
+2004,f2,Atlético Mineiro,MG,wiki:Clube Atlético Mineiro,chave
+2004,f1,Atlético Roraima,RR,wiki:Atlético Roraima Clube,chave
+2004,f1,Bangu,RJ,wiki:Bangu Atlético Clube,chave
+2004,f1,Barra do Garças,MT,wiki:Barra do Garças Futebol Clube,chave
+2004,f2,Botafogo,RJ,wiki:Botafogo de Futebol e Regatas,chave
+2004,f1,Botafogo-PB,PB,wiki:Botafogo Futebol Clube (João Pessoa),chave
+2004,f2,Brasiliense,DF,wiki:Brasiliense Futebol Clube,chave
+2004,f2,CENE,MS,wiki:Clube Esportivo Nova Esperança,chave
+2004,f1,CRB,AL,wiki:Clube de Regatas Brasil,chave
+2004,f1,CTE Colatina,ES,wiki:Centro de Treinamento Edmílson Colatina Futebol Clube,chave
+2004,f1,Catuense,BA,wiki:Catuense Futebol S/A,chave
+2004,f1,Caxias-SC,SC,wiki:Caxias Futebol Clube,chave
+2004,f1,Chapadão,MS,wiki:Sociedade Esportiva e Recreativa Chapadão,chave
+2004,f1,Confiança,SE,wiki:Associação Desportiva Confiança,chave
+2004,quartas,Corinthians,SP,wiki:Sport Club Corinthians Paulista,chave
+2004,libertadores,Coritiba,PR,wiki:Coritiba Foot Ball Club,libertadores
+2004,libertadores,Cruzeiro,MG,wiki:Cruzeiro Esporte Clube,libertadores
+2004,f1,Cuiabá,MT,wiki:Cuiabá Esporte Clube,chave
+2004,f2,Ferroviário,CE,wiki:Ferroviário Atlético Clube (Ceará),chave
+2004,f1,Figueirense,SC,wiki:Figueirense Futebol Clube,chave
+2004,vice,Flamengo,RJ,wiki:Clube de Regatas do Flamengo,chave
+2004,f1,Flamengo-PI,PI,wiki:Esporte Clube Flamengo,chave
+2004,oitavas,Fluminense,RJ,wiki:Fluminense Football Club,chave
+2004,oitavas,Fortaleza,CE,wiki:Fortaleza Esporte Clube,chave
+2004,oitavas,Gama,DF,wiki:Sociedade Esportiva do Gama,chave
+2004,oitavas,Goiás,GO,wiki:Goiás Esporte Clube,chave
+2004,quartas,Grêmio,RS,wiki:Grêmio Foot-Ball Porto Alegrense,chave
+2004,oitavas,Guarani,SP,wiki:Guarani Futebol Clube,chave
+2004,oitavas,Internacional,RS,wiki:Sport Club Internacional,chave
+2004,f2,Juventude,RS,wiki:Esporte Clube Juventude,chave
+2004,f2,Londrina,PR,wiki:Londrina Esporte Clube,chave
+2004,f1,Maranhão,MA,wiki:Maranhão Atlético Clube,chave
+2004,f2,Nacional,AM,wiki:Nacional Futebol Clube (Amazonas),chave
+2004,f1,Novo Horizonte,GO,wiki:Novo Horizonte Futebol Clube,chave
+2004,quartas,Palmas,TO,wiki:Palmas Futebol e Regatas,chave
+2004,quartas,Palmeiras,SP,wiki:Sociedade Esportiva Palmeiras,chave
+2004,f1,Paranavaí,PR,wiki:Atlético Clube Paranavaí,chave
+2004,f1,Parnahyba,PI,wiki:Parnahyba Sport Club,chave
+2004,f1,Portuguesa Santista,SP,wiki:Associação Atlética Portuguesa,chave
+2004,f2,Prudentópolis,,wiki:,chave
+2004,f1,Remo,PA,wiki:Clube do Remo,chave
+2004,f2,Rio Branco-AC,AC,wiki:Rio Branco Football Club,chave
+2004,f1,Rio Negro-AM,AM,wiki:Atlético Rio Negro Clube (Amazonas),chave
+2004,f2,Sampaio Corrêa,MA,wiki:Sampaio Corrêa Futebol Clube,chave
+2004,oitavas,Santa Cruz,PE,wiki:Santa Cruz Futebol Clube,chave
+2004,campeao,Santo André,SP,wiki:Esporte Clube Santo André,chave
+2004,libertadores,Santos,SP,wiki:Santos Futebol Clube,libertadores
+2004,f1,Sergipe,SE,wiki:Club Sportivo Sergipe,chave
+2004,f1,Serra,ES,wiki:Serra Futebol Clube,chave
+2004,f2,Sport,PE,wiki:Sport Club do Recife,chave
+2004,libertadores,São Caetano,SP,wiki:São Caetano Futebol,libertadores
+2004,f2,São Gabriel,RS,wiki:São Gabriel Futebol Clube,chave
+2004,f1,São Gonçalo-RN,RN,wiki:São Gonçalo Futebol Clube (Rio Grande do Norte),chave
+2004,libertadores,São Paulo,SP,wiki:São Paulo Futebol Clube,libertadores
+2004,f1,Tuna Luso,PA,wiki:Tuna Luso Brasileira,chave
+2004,f2,Tupi,MG,wiki:Tupi Football Club,chave
+2004,f1,Uberlândia,MG,wiki:Uberlândia Esporte Clube,chave
+2004,f1,União Barbarense,SP,wiki:União Agrícola Barbarense Futebol Clube,chave
+2004,f1,União Cacoalense,RO,wiki:Sociedade Esportiva União Cacoalense,chave
+2004,f2,Vasco da Gama,RJ,wiki:Club de Regatas Vasco da Gama,chave
+2004,semi,Vitória,BA,wiki:Esporte Clube Vitória,chave
+2004,f1,Ypiranga-AP,AP,wiki:Ypiranga Clube,chave
+2005,f1,4 de Julho,PI,wiki:4 de Julho Esporte Clube,chave
+2005,f1,America,RJ,wiki:America Football Club (Rio de Janeiro),chave
+2005,f1,Americano,RJ,wiki:Americano Futebol Clube,chave
+2005,f1,América Mineiro,MG,wiki:América Futebol Clube (Belo Horizonte),chave
+2005,quartas,Atlético Mineiro,MG,wiki:Clube Atlético Mineiro,chave
+2005,libertadores,Atlético Paranaense,PR,wiki:Club Athletico Paranaense,libertadores
+2005,f1,Atlético de Ibirama,SC,wiki:Clube Atlético Hermann Aichinger,chave
+2005,f1,Bahia,BA,wiki:Esporte Clube Bahia,chave
+2005,quartas,Baraúnas,RN,wiki:Associação Cultural Esporte Clube Baraúnas,chave
+2005,f2,Botafogo,RJ,wiki:Botafogo de Futebol e Regatas,chave
+2005,f2,Brasiliense,DF,wiki:Brasiliense Futebol Clube,chave
+2005,f1,CENE,MS,wiki:Clube Esportivo Nova Esperança,chave
+2005,f1,CFZ de Brasília,GO,wiki:CFZ de Brasília Sociedade Esportiva,chave
+2005,f1,CRAC,GO,wiki:Clube Recreativo e Atlético Catalano,chave
+2005,f1,Caldense,MG,wiki:Associação Atlética Caldense,chave
+2005,f1,Campinense,PB,wiki:Campinense Clube,chave
+2005,semi,Ceará,CE,wiki:Ceará Sporting Club,chave
+2005,f1,Chapadão,MS,wiki:Sociedade Esportiva e Recreativa Chapadão,chave
+2005,f2,Cianorte,PR,wiki:Cianorte Futebol Clube,chave
+2005,f1,Confiança,SE,wiki:Associação Desportiva Confiança,chave
+2005,oitavas,Corinthians,SP,wiki:Sport Club Corinthians Paulista,chave
+2005,f1,Corinthians-AL,AL,wiki:Sport Club Corinthians Alagoano,chave
+2005,oitavas,Coritiba,PR,wiki:Coritiba Foot Ball Club,chave
+2005,f1,Coruripe,AL,wiki:Associação Atlética Coruripe,chave
+2005,semi,Cruzeiro,MG,wiki:Cruzeiro Esporte Clube,chave
+2005,f1,Cuiabá,MT,wiki:Cuiabá Esporte Clube,chave
+2005,f2,Esportivo,RS,wiki:Clube Esportivo Bento Gonçalves,chave
+2005,f1,Estrela do Norte,ES,wiki:Estrela do Norte Futebol Clube,chave
+2005,quartas,Figueirense,SC,wiki:Figueirense Futebol Clube,chave
+2005,oitavas,Flamengo,RJ,wiki:Clube de Regatas do Flamengo,chave
+2005,vice,Fluminense,RJ,wiki:Fluminense Football Club,chave
+2005,f2,Fortaleza,CE,wiki:Fortaleza Esporte Clube,chave
+2005,f2,Friburguense,RJ,wiki:Friburguense Atlético Clube,chave
+2005,oitavas,Grêmio,RS,wiki:Grêmio Foot-Ball Porto Alegrense,chave
+2005,f1,Grêmio Coariense,AM,wiki:Grêmio Atlético Coariense,chave
+2005,f2,Guarani,SP,wiki:Guarani Futebol Clube,chave
+2005,oitavas,Internacional,RS,wiki:Sport Club Internacional,chave
+2005,f2,Ipatinga,MG,wiki:Ipatinga Futebol Clube,chave
+2005,oitavas,Ituano,SP,wiki:Ituano Futebol Clube,chave
+2005,f1,Juventude,RS,wiki:Esporte Clube Juventude,chave
+2005,f1,Londrina,PR,wiki:Londrina Esporte Clube,chave
+2005,f2,Moto Club,MA,wiki:Moto Club,chave
+2005,f2,Náutico,PE,wiki:Clube Náutico Capibaribe,chave
+2005,f1,Palmas,TO,wiki:Palmas Futebol e Regatas,chave
+2005,libertadores,Palmeiras,SP,wiki:Sociedade Esportiva Palmeiras,libertadores
+2005,campeao,Paulista,SP,wiki:Paulista Futebol Clube,chave
+2005,f2,Paysandu,PA,wiki:Paysandu Sport Club,chave
+2005,f1,Potiguar de Mossoró,RN,wiki:Associação Cultural e Desportiva Potiguar,chave
+2005,f2,Remo,PA,wiki:Clube do Remo,chave
+2005,f1,Rio Branco-AC,AC,wiki:Rio Branco Football Club,chave
+2005,f1,River-PI,PI,wiki:River Atlético Clube,chave
+2005,f1,Sampaio Corrêa,MA,wiki:Sampaio Corrêa Futebol Clube,chave
+2005,oitavas,Santa Cruz,PE,wiki:Santa Cruz Futebol Clube,chave
+2005,libertadores,Santo André,SP,wiki:Esporte Clube Santo André,libertadores
+2005,libertadores,Santos,SP,wiki:Santos Futebol Clube,libertadores
+2005,f1,Sergipe,SE,wiki:Club Sportivo Sergipe,chave
+2005,f1,Serra,ES,wiki:Serra Futebol Clube,chave
+2005,f2,São Caetano,SP,wiki:São Caetano Futebol,chave
+2005,libertadores,São Paulo,SP,wiki:São Paulo Futebol Clube,libertadores
+2005,f1,São Raimundo-AM,AM,wiki:São Raimundo Esporte Clube (Amazonas),chave
+2005,f1,São Raimundo-RR,RR,wiki:São Raimundo Esporte Clube (Roraima),chave
+2005,quartas,Treze,PB,wiki:Treze Futebol Clube,chave
+2005,f1,Ulbra,RS,wiki:Sport Club Ulbra,chave
+2005,f1,União Cacoalense,RO,wiki:Sociedade Esportiva União Cacoalense,chave
+2005,f1,União Rondonópolis,MT,wiki:União Esporte Clube,chave
+2005,oitavas,Vasco da Gama,RJ,wiki:Club de Regatas Vasco da Gama,chave
+2005,f2,Vila Nova,GO,wiki:Vila Nova Futebol Clube,chave
+2005,f2,Vitória,BA,wiki:Esporte Clube Vitória,chave
+2005,f2,Ypiranga-AP,AP,wiki:Ypiranga Clube,chave
+2006,oitavas,15 de Novembro,RS,wiki:Clube 15 de Novembro,chave
+2006,f2,ABC,RN,wiki:ABC Futebol Clube,chave
+2006,f1,ASA,AL,wiki:Agremiação Sportiva Arapiraquense,chave
+2006,f1,Americano,RJ,wiki:Americano Futebol Clube,chave
+2006,f1,América Mineiro,MG,wiki:América Futebol Clube (Belo Horizonte),chave
+2006,quartas,Atlético Mineiro,MG,wiki:Clube Atlético Mineiro,chave
+2006,f2,Atlético Paranaense,PR,wiki:Club Athletico Paranaense,chave
+2006,f1,Atlético de Ibirama,SC,wiki:Clube Atlético Hermann Aichinger,chave
+2006,f1,Bahia,BA,wiki:Esporte Clube Bahia,chave
+2006,f2,Botafogo,RJ,wiki:Botafogo de Futebol e Regatas,chave
+2006,f1,Botafogo-PB,PB,wiki:Botafogo Futebol Clube (João Pessoa),chave
+2006,oitavas,Brasiliense,DF,wiki:Brasiliense Futebol Clube,chave
+2006,f2,CENE,MS,wiki:Clube Esportivo Nova Esperança,chave
+2006,f2,CRB,AL,wiki:Clube de Regatas Brasil,chave
+2006,f1,Cabofriense,RJ,wiki:Associação Desportiva Cabofriense,chave
+2006,f2,Ceilândia,DF,wiki:Ceilândia Esporte Clube,chave
+2006,f1,Colinas,TO,wiki:Colinas Esporte Clube,chave
+2006,libertadores,Corinthians,SP,wiki:Sport Club Corinthians Paulista,libertadores
+2006,f2,Coritiba,PR,wiki:Coritiba Foot Ball Club,chave
+2006,oitavas,Criciúma,SC,wiki:Criciúma Esporte Clube,chave
+2006,quartas,Cruzeiro,MG,wiki:Cruzeiro Esporte Clube,chave
+2006,f1,Estrela do Norte,ES,wiki:Estrela do Norte Futebol Clube,chave
+2006,campeao,Flamengo,RJ,wiki:Clube de Regatas do Flamengo,chave
+2006,semi,Fluminense,RJ,wiki:Fluminense Football Club,chave
+2006,oitavas,Fortaleza,CE,wiki:Fortaleza Esporte Clube,chave
+2006,libertadores,Goiás,GO,wiki:Goiás Esporte Clube,libertadores
+2006,f2,Grêmio,RS,wiki:Grêmio Foot-Ball Porto Alegrense,chave
+2006,f1,Grêmio Coariense,AM,wiki:Grêmio Atlético Coariense,chave
+2006,oitavas,Guarani,SP,wiki:Guarani Futebol Clube,chave
+2006,f1,Icasa,CE,wiki:Associação Desportiva Recreativa Cultural Icasa,chave
+2006,f1,Imperatriz,MA,wiki:Sociedade Imperatriz de Desportos,chave
+2006,libertadores,Internacional,RS,wiki:Sport Club Internacional,libertadores
+2006,semi,Ipatinga,MG,wiki:Ipatinga Futebol Clube,chave
+2006,f2,Iraty,PR,wiki:Iraty Sport Club,chave
+2006,f1,Itabaiana,SE,wiki:Associação Olímpica de Itabaiana,chave
+2006,f1,Londrina,PR,wiki:Londrina Esporte Clube,chave
+2006,f2,Mineiros,GO,wiki:Mineiros Esporte Clube,chave
+2006,f1,Moto Club,MA,wiki:Moto Club,chave
+2006,f1,Nacional,AM,wiki:Nacional Futebol Clube (Amazonas),chave
+2006,f1,Noroeste,SP,wiki:Esporte Clube Noroeste,chave
+2006,f1,Novo Hamburgo,RS,wiki:Esporte Clube Novo Hamburgo,chave
+2006,oitavas,Náutico,PE,wiki:Clube Náutico Capibaribe,chave
+2006,f1,Operário FC,MT,wiki:Operário Futebol Clube (Mato Grosso),chave
+2006,f1,Operário-MS,MS,wiki:Operário Futebol Clube,chave
+2006,libertadores,Palmeiras,SP,wiki:Sociedade Esportiva Palmeiras,libertadores
+2006,f1,Parnahyba,PI,wiki:Parnahyba Sport Club,chave
+2006,libertadores,Paulista,SP,wiki:Paulista Futebol Clube,libertadores
+2006,f2,Paysandu,PA,wiki:Paysandu Sport Club,chave
+2006,f1,Piauí,PI,wiki:Piauí Esporte Clube,chave
+2006,f2,Potiguar de Mossoró,RN,wiki:Associação Cultural e Desportiva Potiguar,chave
+2006,f2,Remo,PA,wiki:Clube do Remo,chave
+2006,f1,Rio Branco-AC,AC,wiki:Rio Branco Football Club,chave
+2006,f2,Santa Cruz,PE,wiki:Santa Cruz Futebol Clube,chave
+2006,f1,Santo André,SP,wiki:Esporte Clube Santo André,chave
+2006,quartas,Santos,SP,wiki:Santos Futebol Clube,chave
+2006,f1,Sergipe,SE,wiki:Club Sportivo Sergipe,chave
+2006,f1,Serra,ES,wiki:Serra Futebol Clube,chave
+2006,f2,São Caetano,SP,wiki:São Caetano Futebol,chave
+2006,f1,São José-AP,AP,wiki:Sociedade Esportiva e Recreativa São José,chave
+2006,libertadores,São Paulo,SP,wiki:São Paulo Futebol Clube,libertadores
+2006,f1,São Raimundo-RR,RR,wiki:São Raimundo Esporte Clube (Roraima),chave
+2006,f1,Treze,PB,wiki:Treze Futebol Clube,chave
+2006,f2,URT,MG,wiki:União Recreativa dos Trabalhadores,chave
+2006,f1,Ulbra,RS,wiki:Sport Club Ulbra,chave
+2006,vice,Vasco da Gama,RJ,wiki:Club de Regatas Vasco da Gama,chave
+2006,f1,Vila Aurora,MT,wiki:Sociedade Esportiva Vila Aurora,chave
+2006,oitavas,Vila Nova,GO,wiki:Vila Nova Futebol Clube,chave
+2006,f1,Vilhena,RO,wiki:Vilhena Esporte Club,chave
+2006,oitavas,Vitória,BA,wiki:Esporte Clube Vitória,chave
+2006,quartas,Volta Redonda,RJ,wiki:Volta Redonda Futebol Clube,chave
+2007,f1,ADAP/Galo Maringá,PR,wiki:ADAP/Galo Maringá Futebol Clube,chave
+2007,f1,ADESG,AC,wiki:Associação Desportiva Senador Guiomard,chave
+2007,f2,America,RJ,wiki:America Football Club (Rio de Janeiro),chave
+2007,f2,América de Natal,RN,wiki:América Futebol Clube (Rio Grande do Norte),chave
+2007,f2,Ananindeua,PA,wiki:Clube Municipal Ananindeua,chave
+2007,f1,Araguaína,TO,wiki:Araguaína Futebol e Regatas,chave
+2007,oitavas,Atlético Goianiense,GO,wiki:Atlético Clube Goianiense,chave
+2007,quartas,Atlético Mineiro,MG,wiki:Clube Atlético Mineiro,chave
+2007,quartas,Atlético Paranaense,PR,wiki:Club Athletico Paranaense,chave
+2007,oitavas,Avaí,SC,wiki:Avaí Futebol Clube,chave
+2007,oitavas,Bahia,BA,wiki:Esporte Clube Bahia,chave
+2007,f1,Baraúnas,RN,wiki:Associação Cultural Esporte Clube Baraúnas,chave
+2007,f1,Barra do Garças,MT,wiki:Barra do Garças Futebol Clube,chave
+2007,f1,Barras,PI,wiki:Barras Futebol Club,chave
+2007,f1,Baré,RR,wiki:Baré Esporte Clube,chave
+2007,semi,Botafogo,RJ,wiki:Botafogo de Futebol e Regatas,chave
+2007,semi,Brasiliense,DF,wiki:Brasiliense Futebol Clube,chave
+2007,f1,CSA,AL,wiki:Centro Sportivo Alagoano,chave
+2007,f1,Campinense,PB,wiki:Campinense Clube,chave
+2007,f1,Caxias,RS,wiki:Sociedade Esportiva e Recreativa Caxias do Sul,chave
+2007,f2,Ceará,CE,wiki:Ceará Sporting Club,chave
+2007,f1,Chapadão,MS,wiki:Sociedade Esportiva e Recreativa Chapadão,chave
+2007,f1,Colo Colo,BA,wiki:Colo Colo de Futebol e Regatas,chave
+2007,oitavas,Corinthians,SP,wiki:Sport Club Corinthians Paulista,chave
+2007,oitavas,Coritiba,PR,wiki:Coritiba Foot Ball Club,chave
+2007,f1,Coruripe,AL,wiki:Associação Atlética Coruripe,chave
+2007,f1,Coxim,MS,wiki:Coxim Atlético Clube,chave
+2007,oitavas,Cruzeiro,MG,wiki:Cruzeiro Esporte Clube,chave
+2007,f1,Fast Clube,AM,wiki:Nacional Fast Clube,chave
+2007,f1,Ferroviária,SP,wiki:Associação Ferroviária de Esportes,chave
+2007,vice,Figueirense,SC,wiki:Figueirense Futebol Clube,chave
+2007,libertadores,Flamengo,RJ,wiki:Clube de Regatas do Flamengo,libertadores
+2007,campeao,Fluminense,RJ,wiki:Fluminense Football Club,chave
+2007,f2,Fortaleza,CE,wiki:Fortaleza Esporte Clube,chave
+2007,oitavas,Gama,DF,wiki:Sociedade Esportiva do Gama,chave
+2007,f2,Goiás,GO,wiki:Goiás Esporte Clube,chave
+2007,libertadores,Grêmio,RS,wiki:Grêmio Foot-Ball Porto Alegrense,libertadores
+2007,f1,Guarani,SP,wiki:Guarani Futebol Clube,chave
+2007,libertadores,Internacional,RS,wiki:Sport Club Internacional,libertadores
+2007,quartas,Ipatinga,MG,wiki:Ipatinga Futebol Clube,chave
+2007,f1,Itabaiana,SE,wiki:Associação Olímpica de Itabaiana,chave
+2007,f2,Juventude,RS,wiki:Esporte Clube Juventude,chave
+2007,f1,Madureira,RJ,wiki:Madureira Esporte Clube,chave
+2007,f1,Moto Club,MA,wiki:Moto Club,chave
+2007,f2,Noroeste,SP,wiki:Esporte Clube Noroeste,chave
+2007,quartas,Náutico,PE,wiki:Clube Náutico Capibaribe,chave
+2007,f1,Operário VG,MT,wiki:Clube Esportivo Operário Várzea-Grandense,chave
+2007,f2,Palmeiras,SP,wiki:Sociedade Esportiva Palmeiras,chave
+2007,libertadores,Paraná,PR,wiki:Paraná Clube,libertadores
+2007,f1,Parnahyba,PI,wiki:Parnahyba Sport Club,chave
+2007,f2,Paysandu,PA,wiki:Paysandu Sport Club,chave
+2007,f1,Pirambu,SE,wiki:Olímpico Pirambu Futebol Clube,chave
+2007,f1,Ponte Preta,SP,wiki:Associação Atlética Ponte Preta,chave
+2007,f2,Portuguesa,SP,wiki:Associação Portuguesa de Desportos,chave
+2007,f1,Rio Branco-PR,PR,wiki:Rio Branco Sport Club,chave
+2007,f1,Sampaio Corrêa,MA,wiki:Sampaio Corrêa Futebol Clube,chave
+2007,f1,Santa Cruz,PE,wiki:Santa Cruz Futebol Clube,chave
+2007,libertadores,Santos,SP,wiki:Santos Futebol Clube,libertadores
+2007,oitavas,Sport,PE,wiki:Sport Club do Recife,chave
+2007,f1,São José-AP,AP,wiki:Sociedade Esportiva e Recreativa São José,chave
+2007,libertadores,São Paulo,SP,wiki:São Paulo Futebol Clube,libertadores
+2007,f1,São Raimundo-AM,AM,wiki:São Raimundo Esporte Clube (Amazonas),chave
+2007,f2,Treze,PB,wiki:Treze Futebol Clube,chave
+2007,f2,Ulbra-RO,RO,wiki:Sport Club Ulbra Ji-Paraná,chave
+2007,f2,Vasco da Gama,RJ,wiki:Club de Regatas Vasco da Gama,chave
+2007,f1,Veranópolis,RS,wiki:Veranópolis Esporte Clube Recreativo e Cultural,chave
+2007,f1,Vilavelhense,ES,wiki:Vilavelhense Futebol Clube,chave
+2007,f2,Villa Nova,MG,wiki:Villa Nova Atlético Clube,chave
+2007,f2,Vitória,BA,wiki:Esporte Clube Vitória,chave
+2007,f1,Vitória-ES,ES,wiki:Vitória Futebol Clube (Brasil),chave
+2008,f1,ABC,RN,wiki:ABC Futebol Clube,chave
+2008,f1,América de Propriá,SE,wiki:América Futebol Clube (Sergipe),chave
+2008,oitavas,Atlético Goianiense,GO,wiki:Atlético Clube Goianiense,chave
+2008,quartas,Atlético Mineiro,MG,wiki:Clube Atlético Mineiro,chave
+2008,f1,Atlético Paranaense,PR,wiki:Club Athletico Paranaense,chave
+2008,f1,Atlético Roraima,RR,wiki:Atlético Roraima Clube,chave
+2008,f1,Bahia,BA,wiki:Esporte Clube Bahia,chave
+2008,f1,Baraúnas,RN,wiki:Associação Cultural Esporte Clube Baraúnas,chave
+2008,f1,Barras,PI,wiki:Barras Futebol Club,chave
+2008,semi,Botafogo,RJ,wiki:Botafogo de Futebol e Regatas,chave
+2008,f2,Bragantino,SP,wiki:Red Bull Bragantino,chave
+2008,f2,Brasiliense,DF,wiki:Brasiliense Futebol Clube,chave
+2008,f1,CENE,MS,wiki:Clube Esportivo Nova Esperança,chave
+2008,f1,Cacerense,MT,wiki:Cacerense Esporte Clube,chave
+2008,f2,Central,PE,wiki:Central Sport Club,chave
+2008,f2,Chapecoense,SC,wiki:Associação Chapecoense de Futebol,chave
+2008,vice,Corinthians,SP,wiki:Sport Club Corinthians Paulista,chave
+2008,quartas,Corinthians-AL,AL,wiki:Sport Club Corinthians Alagoano,chave
+2008,f2,Coritiba,PR,wiki:Coritiba Foot Ball Club,chave
+2008,f1,Coruripe,AL,wiki:Associação Atlética Coruripe,chave
+2008,oitavas,Criciúma,SC,wiki:Criciúma Esporte Clube,chave
+2008,libertadores,Cruzeiro,MG,wiki:Cruzeiro Esporte Clube,libertadores
+2008,f1,Democrata GV,MG,wiki:Esporte Clube Democrata,chave
+2008,f1,Esportivo Guará,DF,wiki:Clube Esportivo Guará,chave
+2008,f2,Fast Clube,AM,wiki:Nacional Fast Clube,chave
+2008,libertadores,Flamengo,RJ,wiki:Clube de Regatas do Flamengo,libertadores
+2008,libertadores,Fluminense,RJ,wiki:Fluminense Football Club,libertadores
+2008,f2,Fortaleza,CE,wiki:Fortaleza Esporte Clube,chave
+2008,oitavas,Goiás,GO,wiki:Goiás Esporte Clube,chave
+2008,f2,Grêmio,RS,wiki:Grêmio Foot-Ball Porto Alegrense,chave
+2008,f1,Grêmio Jaciara,MT,wiki:Grêmio Esportivo de Jaciara,chave
+2008,f1,Guarani,SP,wiki:Guarani Futebol Clube,chave
+2008,f2,Icasa,CE,wiki:Associação Desportiva Recreativa Cultural Icasa,chave
+2008,f1,Imperatriz,MA,wiki:Sociedade Imperatriz de Desportos,chave
+2008,quartas,Internacional,RS,wiki:Sport Club Internacional,chave
+2008,f1,Itabaiana,SE,wiki:Associação Olímpica de Itabaiana,chave
+2008,f1,Ituiutaba,MG,wiki:Boa Esporte Clube,chave
+2008,f1,Jaguaré,ES,wiki:Associação Jaguaré Esporte Clube,chave
+2008,oitavas,Juventude,RS,wiki:Esporte Clube Juventude,chave
+2008,f2,Juventus-SP,SP,wiki:Clube Atlético Juventus,chave
+2008,f1,Linhares,ES,wiki:Linhares Futebol Clube,chave
+2008,f2,Madureira,RJ,wiki:Madureira Esporte Clube,chave
+2008,f1,Maranhão,MA,wiki:Maranhão Atlético Clube,chave
+2008,f2,Nacional,AM,wiki:Nacional Futebol Clube (Amazonas),chave
+2008,f1,Nacional de Patos,PB,wiki:Nacional Atlético Clube (Patos),chave
+2008,oitavas,Náutico,PE,wiki:Clube Náutico Capibaribe,chave
+2008,f1,Palmas,TO,wiki:Palmas Futebol e Regatas,chave
+2008,oitavas,Palmeiras,SP,wiki:Sociedade Esportiva Palmeiras,chave
+2008,f2,Paranavaí,PR,wiki:Atlético Clube Paranavaí,chave
+2008,oitavas,Paraná,PR,wiki:Paraná Clube,chave
+2008,oitavas,Portuguesa,SP,wiki:Associação Portuguesa de Desportos,chave
+2008,f1,Remo,PA,wiki:Clube do Remo,chave
+2008,f1,Rio Branco-AC,AC,wiki:Rio Branco Football Club,chave
+2008,f2,River-PI,PI,wiki:River Atlético Clube,chave
+2008,f1,Roma Apucarana,PR,wiki:Roma Esporte Apucarana,chave
+2008,f1,Santa Cruz,PE,wiki:Santa Cruz Futebol Clube,chave
+2008,libertadores,Santos,SP,wiki:Santos Futebol Clube,libertadores
+2008,f1,Sousa,PB,wiki:Sousa Esporte Clube,chave
+2008,campeao,Sport,PE,wiki:Sport Club do Recife,chave
+2008,quartas,São Caetano,SP,wiki:São Caetano Futebol,chave
+2008,libertadores,São Paulo,SP,wiki:São Paulo Futebol Clube,libertadores
+2008,f1,Trem,AP,wiki:Trem Desportivo Clube,chave
+2008,f1,Tuna Luso,PA,wiki:Tuna Luso Brasileira,chave
+2008,f1,Ulbra,RS,wiki:Sport Club Ulbra,chave
+2008,f1,Ulbra-RO,RO,wiki:Sport Club Ulbra Ji-Paraná,chave
+2008,semi,Vasco da Gama,RJ,wiki:Club de Regatas Vasco da Gama,chave
+2008,f2,Vitória,BA,wiki:Esporte Clube Vitória,chave
+2008,f2,Volta Redonda,RJ,wiki:Volta Redonda Futebol Clube,chave
+2008,f1,Águia Negra,MS,wiki:Esporte Clube Águia Negra,chave
+2009,f2,ABC,RN,wiki:ABC Futebol Clube,chave
+2009,f1,ASA,AL,wiki:Agremiação Sportiva Arapiraquense,chave
+2009,oitavas,Americano,RJ,wiki:Americano Futebol Clube,chave
+2009,f1,América Mineiro,MG,wiki:América Futebol Clube (Belo Horizonte),chave
+2009,f1,América de Natal,RN,wiki:América Futebol Clube (Rio Grande do Norte),chave
+2009,oitavas,Atlético Mineiro,MG,wiki:Clube Atlético Mineiro,chave
+2009,oitavas,Atlético Paranaense,PR,wiki:Club Athletico Paranaense,chave
+2009,f1,Atlético Roraima,RR,wiki:Atlético Roraima Clube,chave
+2009,f1,Atlético Sorocaba,SP,wiki:Clube Atlético Sorocaba,chave
+2009,f2,Bahia,BA,wiki:Esporte Clube Bahia,chave
+2009,f1,Barras,PI,wiki:Barras Futebol Club,chave
+2009,f2,Botafogo,RJ,wiki:Botafogo de Futebol e Regatas,chave
+2009,f2,Brasiliense,DF,wiki:Brasiliense Futebol Clube,chave
+2009,oitavas,CSA,AL,wiki:Centro Sportivo Alagoano,chave
+2009,f1,Campinense,PB,wiki:Campinense Clube,chave
+2009,f1,Caxias,RS,wiki:Sociedade Esportiva e Recreativa Caxias do Sul,chave
+2009,f1,Ceará,CE,wiki:Ceará Sporting Club,chave
+2009,f2,Central,PE,wiki:Central Sport Club,chave
+2009,f2,Confiança,SE,wiki:Associação Desportiva Confiança,chave
+2009,campeao,Corinthians,SP,wiki:Sport Club Corinthians Paulista,chave
+2009,semi,Coritiba,PR,wiki:Coritiba Foot Ball Club,chave
+2009,f2,Criciúma,SC,wiki:Criciúma Esporte Clube,chave
+2009,f1,Cristal,AP,wiki:Cristal Atlético Clube,chave
+2009,libertadores,Cruzeiro,MG,wiki:Cruzeiro Esporte Clube,libertadores
+2009,f1,Desportiva Ferroviária,ES,wiki:Associação Desportiva Ferroviária Vale do Rio Doce,chave
+2009,f1,Dom Pedro,DF,wiki:Esporte Clube Dom Pedro Bandeirante,chave
+2009,f1,Fast Clube,AM,wiki:Nacional Fast Clube,chave
+2009,f2,Figueirense,SC,wiki:Figueirense Futebol Clube,chave
+2009,quartas,Flamengo,RJ,wiki:Clube de Regatas do Flamengo,chave
+2009,f1,Flamengo-PI,PI,wiki:Esporte Clube Flamengo,chave
+2009,quartas,Fluminense,RJ,wiki:Fluminense Football Club,chave
+2009,oitavas,Fortaleza,CE,wiki:Fortaleza Esporte Clube,chave
+2009,oitavas,Goiás,GO,wiki:Goiás Esporte Clube,chave
+2009,libertadores,Grêmio,RS,wiki:Grêmio Foot-Ball Porto Alegrense,libertadores
+2009,f2,Guarani,SP,wiki:Guarani Futebol Clube,chave
+2009,f2,Guaratinguetá,SP,wiki:Guaratinguetá Futebol Ltda.,chave
+2009,f1,Holanda,AM,wiki:Holanda Esporte Clube,chave
+2009,oitavas,Icasa,CE,wiki:Associação Desportiva Recreativa Cultural Icasa,chave
+2009,vice,Internacional,RS,wiki:Sport Club Internacional,chave
+2009,f1,Itabaiana,SE,wiki:Associação Olímpica de Itabaiana,chave
+2009,f1,Itumbiara,GO,wiki:Itumbiara Esporte Clube,chave
+2009,f1,Ivinhema,MS,wiki:Ivinhema Futebol Clube,chave
+2009,f1,J.Malucelli,PR,wiki:J.Malucelli Futebol S/A,chave
+2009,f2,Juventude,RS,wiki:Esporte Clube Juventude,chave
+2009,f2,Misto,MS,wiki:Misto Esporte Clube,chave
+2009,f1,Mixto,MT,wiki:Mixto Esporte Clube,chave
+2009,f1,Moto Club,MA,wiki:Moto Club,chave
+2009,f1,Nacional de Patos,PB,wiki:Nacional Atlético Clube (Patos),chave
+2009,oitavas,Náutico,PE,wiki:Clube Náutico Capibaribe,chave
+2009,libertadores,Palmeiras,SP,wiki:Sociedade Esportiva Palmeiras,libertadores
+2009,f2,Paraná,PR,wiki:Paraná Clube,chave
+2009,quartas,Ponte Preta,SP,wiki:Associação Atlética Ponte Preta,chave
+2009,f1,Portuguesa,SP,wiki:Associação Portuguesa de Desportos,chave
+2009,f1,Potiguar de Mossoró,RN,wiki:Associação Cultural e Desportiva Potiguar,chave
+2009,f2,Remo,PA,wiki:Clube do Remo,chave
+2009,f1,Rio Branco-AC,AC,wiki:Rio Branco Football Club,chave
+2009,f1,Sampaio Corrêa,MA,wiki:Sampaio Corrêa Futebol Clube,chave
+2009,f1,Santa Cruz,PE,wiki:Santa Cruz Futebol Clube,chave
+2009,f2,Santos,SP,wiki:Santos Futebol Clube,chave
+2009,f1,Serra,ES,wiki:Serra Futebol Clube,chave
+2009,libertadores,Sport,PE,wiki:Sport Club do Recife,libertadores
+2009,libertadores,São Paulo,SP,wiki:São Paulo Futebol Clube,libertadores
+2009,f1,Tocantins de Palmas,TO,wiki:Tocantins Futebol Clube,chave
+2009,f1,Tupi,MG,wiki:Tupi Football Club,chave
+2009,f1,União Rondonópolis,MT,wiki:União Esporte Clube,chave
+2009,semi,Vasco da Gama,RJ,wiki:Club de Regatas Vasco da Gama,chave
+2009,f1,Vilhena,RO,wiki:Vilhena Esporte Club,chave
+2009,quartas,Vitória,BA,wiki:Esporte Clube Vitória,chave
+2009,f2,Águia de Marabá,PA,wiki:Águia de Marabá Futebol Clube,chave
+2010,f2,ASA,AL,wiki:Agremiação Sportiva Arapiraquense,chave
+2010,f1,ASSU,RN,wiki:Associação Sportiva Sociedade Unida,chave
+2010,f1,América de Natal,RN,wiki:América Futebol Clube (Rio Grande do Norte),chave
+2010,f1,América-AM,AM,wiki:América Futebol Clube (Amazonas),chave
+2010,f1,Araguaia AC,MT,wiki:Araguaia Atlético Clube,chave
+2010,f1,Araguaína,TO,wiki:Araguaína Futebol e Regatas,chave
+2010,semi,Atlético Goianiense,GO,wiki:Atlético Clube Goianiense,chave
+2010,quartas,Atlético Mineiro,MG,wiki:Clube Atlético Mineiro,chave
+2010,oitavas,Atlético Paranaense,PR,wiki:Club Athletico Paranaense,chave
+2010,f1,Atlético Roraima,RR,wiki:Atlético Roraima Clube,chave
+2010,oitavas,Avaí,SC,wiki:Avaí Futebol Clube,chave
+2010,f2,Bahia,BA,wiki:Esporte Clube Bahia,chave
+2010,f2,Botafogo,RJ,wiki:Botafogo de Futebol e Regatas,chave
+2010,f1,Brasiliense,DF,wiki:Brasiliense Futebol Clube,chave
+2010,f1,Brasília,DF,wiki:Brasília Futebol Clube,chave
+2010,f2,Ceará,CE,wiki:Ceará Sporting Club,chave
+2010,f1,Cerâmica,RS,wiki:Cerâmica Atlético Clube,chave
+2010,f2,Chapecoense,SC,wiki:Associação Chapecoense de Futebol,chave
+2010,f1,Confiança,SE,wiki:Associação Desportiva Confiança,chave
+2010,libertadores,Corinthians,SP,wiki:Sport Club Corinthians Paulista,libertadores
+2010,oitavas,Corinthians Paranaense,PR,wiki:J.Malucelli Futebol S/A,chave
+2010,f1,Corinthians-AL,AL,wiki:Sport Club Corinthians Alagoano,chave
+2010,f2,Coritiba,PR,wiki:Coritiba Foot Ball Club,chave
+2010,libertadores,Cruzeiro,MG,wiki:Cruzeiro Esporte Clube,libertadores
+2010,libertadores,Flamengo,RJ,wiki:Clube de Regatas do Flamengo,libertadores
+2010,f1,Flamengo-PI,PI,wiki:Esporte Clube Flamengo,chave
+2010,quartas,Fluminense,RJ,wiki:Fluminense Football Club,chave
+2010,f2,Fortaleza,CE,wiki:Fortaleza Esporte Clube,chave
+2010,oitavas,Goiás,GO,wiki:Goiás Esporte Clube,chave
+2010,semi,Grêmio,RS,wiki:Grêmio Foot-Ball Porto Alegrense,chave
+2010,oitavas,Guarani,SP,wiki:Guarani Futebol Clube,chave
+2010,libertadores,Internacional,RS,wiki:Sport Club Internacional,libertadores
+2010,f1,Ituiutaba,MG,wiki:Boa Esporte Clube,chave
+2010,f1,Ivinhema,MS,wiki:Ivinhema Futebol Clube,chave
+2010,f1,JV Lideral,MA,wiki:JV Lideral Futebol Clube,chave
+2010,f1,Juventude,RS,wiki:Esporte Clube Juventude,chave
+2010,f1,Juventus-AC,AC,wiki:Atlético Clube Juventus,chave
+2010,f1,Londrina,PR,wiki:Londrina Esporte Clube,chave
+2010,f1,Luverdense,MT,wiki:Luverdense Esporte Clube,chave
+2010,f1,Nacional,AM,wiki:Nacional Futebol Clube (Amazonas),chave
+2010,f1,Naviraiense,MS,wiki:Clube Esportivo Naviraiense,chave
+2010,f2,Náutico,PE,wiki:Clube Náutico Capibaribe,chave
+2010,quartas,Palmeiras,SP,wiki:Sociedade Esportiva Palmeiras,chave
+2010,f2,Paraná,PR,wiki:Paraná Clube,chave
+2010,f2,Paysandu,PA,wiki:Paysandu Sport Club,chave
+2010,f1,Picos,PI,wiki:Sociedade Esportiva de Picos,chave
+2010,f2,Ponte Preta,SP,wiki:Associação Atlética Ponte Preta,chave
+2010,oitavas,Portuguesa,SP,wiki:Associação Portuguesa de Desportos,chave
+2010,f1,Potyguar Seridoense,RN,wiki:Associação Cultural e Desportiva Potyguar Seridoense,chave
+2010,f2,Remo,PA,wiki:Clube do Remo,chave
+2010,f2,Sampaio Corrêa,MA,wiki:Sampaio Corrêa Futebol Clube,chave
+2010,oitavas,Santa Cruz,PE,wiki:Santa Cruz Futebol Clube,chave
+2010,campeao,Santos,SP,wiki:Santos Futebol Clube,chave
+2010,f1,Sousa,PB,wiki:Sousa Esporte Clube,chave
+2010,oitavas,Sport,PE,wiki:Sport Club do Recife,chave
+2010,f1,São Domingos,SE,wiki:São Domingos Futebol Clube,chave
+2010,f2,São José-AP,AP,wiki:Sociedade Esportiva e Recreativa São José,chave
+2010,f1,São Mateus,ES,wiki:Centro Educativo Recreativo Associação Atlética São Mateus,chave
+2010,libertadores,São Paulo,SP,wiki:São Paulo Futebol Clube,libertadores
+2010,f1,São Raimundo-PA,PA,wiki:São Raimundo Esporte Clube (Pará),chave
+2010,f1,Tigres do Brasil,RJ,wiki:Esporte Clube Tigres do Brasil,chave
+2010,f1,Treze,PB,wiki:Treze Futebol Clube,chave
+2010,f2,Uberaba,MG,wiki:Uberaba Sport Club,chave
+2010,quartas,Vasco da Gama,RJ,wiki:Club de Regatas Vasco da Gama,chave
+2010,f1,Vilhena,RO,wiki:Vilhena Esporte Club,chave
+2010,vice,Vitória,BA,wiki:Esporte Clube Vitória,chave
+2010,f1,Vitória-ES,ES,wiki:Vitória Futebol Clube (Brasil),chave
+2010,f2,Votoraty,SP,wiki:Votoraty Futebol Clube,chave
+2010,f1,Ypiranga de Erechim,RS,wiki:Ypiranga Futebol Clube (Erechim),chave
+2011,f2,ABC,RN,wiki:ABC Futebol Clube,chave
+2011,f1,ASA,AL,wiki:Agremiação Sportiva Arapiraquense,chave
+2011,f2,Atlético Goianiense,GO,wiki:Atlético Clube Goianiense,chave
+2011,f2,Atlético Mineiro,MG,wiki:Clube Atlético Mineiro,chave
+2011,quartas,Atlético Paranaense,PR,wiki:Club Athletico Paranaense,chave
+2011,semi,Avaí,SC,wiki:Avaí Futebol Clube,chave
+2011,oitavas,Bahia,BA,wiki:Esporte Clube Bahia,chave
+2011,f2,Bangu,RJ,wiki:Bangu Atlético Clube,chave
+2011,f1,Barras,PI,wiki:Barras Futebol Club,chave
+2011,f1,Baré,RR,wiki:Baré Esporte Clube,chave
+2011,oitavas,Botafogo,RJ,wiki:Botafogo de Futebol e Regatas,chave
+2011,f2,Botafogo-PB,PB,wiki:Botafogo Futebol Clube (João Pessoa),chave
+2011,f2,Brasiliense,DF,wiki:Brasiliense Futebol Clube,chave
+2011,f1,Brusque,SC,wiki:Brusque Futebol Clube,chave
+2011,oitavas,Caxias,RS,wiki:Sociedade Esportiva e Recreativa Caxias do Sul,chave
+2011,semi,Ceará,CE,wiki:Ceará Sporting Club,chave
+2011,f1,Ceilândia,DF,wiki:Ceilândia Esporte Clube,chave
+2011,f1,Comercial-MS,MS,wiki:Esporte Clube Comercial,chave
+2011,f1,Comercial-PI,PI,wiki:Comercial Atlético Clube,chave
+2011,libertadores,Corinthians,SP,wiki:Sport Club Corinthians Paulista,libertadores
+2011,f1,Corintians de Caicó,RN,wiki:Atlético Clube Corintians,chave
+2011,vice,Coritiba,PR,wiki:Coritiba Foot Ball Club,chave
+2011,libertadores,Cruzeiro,MG,wiki:Cruzeiro Esporte Clube,libertadores
+2011,f1,Cuiabá,MT,wiki:Cuiabá Esporte Clube,chave
+2011,f1,Fast Clube,AM,wiki:Nacional Fast Clube,chave
+2011,quartas,Flamengo,RJ,wiki:Clube de Regatas do Flamengo,chave
+2011,libertadores,Fluminense,RJ,wiki:Fluminense Football Club,libertadores
+2011,f2,Fortaleza,CE,wiki:Fortaleza Esporte Clube,chave
+2011,oitavas,Goiás,GO,wiki:Goiás Esporte Clube,chave
+2011,libertadores,Grêmio,RS,wiki:Grêmio Foot-Ball Porto Alegrense,libertadores
+2011,oitavas,Grêmio Prudente,SP,wiki:Grêmio Desportivo Prudente,chave
+2011,f2,Guarani,SP,wiki:Guarani Futebol Clube,chave
+2011,f1,Gurupi,TO,wiki:Gurupi Esporte Clube,chave
+2011,oitavas,Horizonte,CE,wiki:Horizonte Futebol Clube,chave
+2011,f1,IAPE,MA,wiki:Instituto de Administração de Projetos Educacionais Futebol Clube,chave
+2011,libertadores,Internacional,RS,wiki:Sport Club Internacional,libertadores
+2011,f2,Ipatinga,MG,wiki:Ipatinga Futebol Clube,chave
+2011,f1,Iraty,PR,wiki:Iraty Sport Club,chave
+2011,f1,Murici,AL,wiki:Murici Futebol Clube,chave
+2011,f1,Naviraiense,MS,wiki:Clube Esportivo Naviraiense,chave
+2011,oitavas,Náutico,PE,wiki:Clube Náutico Capibaribe,chave
+2011,quartas,Palmeiras,SP,wiki:Sociedade Esportiva Palmeiras,chave
+2011,f2,Paraná,PR,wiki:Paraná Clube,chave
+2011,f2,Paulista,SP,wiki:Paulista Futebol Clube,chave
+2011,f2,Paysandu,PA,wiki:Paysandu Sport Club,chave
+2011,f1,Penarol,AM,wiki:Penarol Atlético Clube,chave
+2011,f2,Ponte Preta,SP,wiki:Associação Atlética Ponte Preta,chave
+2011,f1,Portuguesa,SP,wiki:Associação Portuguesa de Desportos,chave
+2011,f1,Rio Branco-AC,AC,wiki:Rio Branco Football Club,chave
+2011,f1,Rio Branco-ES,ES,wiki:Rio Branco Atlético Clube,chave
+2011,f1,River Plate-SE,SE,wiki:Sociedade Esportiva River Plate,chave
+2011,f2,Sampaio Corrêa,MA,wiki:Sampaio Corrêa Futebol Clube,chave
+2011,f2,Santa Cruz,PE,wiki:Santa Cruz Futebol Clube,chave
+2011,f1,Santa Helena,GO,wiki:Santa Helena Esporte Clube,chave
+2011,oitavas,Santo André,SP,wiki:Esporte Clube Santo André,chave
+2011,libertadores,Santos,SP,wiki:Santos Futebol Clube,libertadores
+2011,f1,Sport,PE,wiki:Sport Club do Recife,chave
+2011,f1,São Domingos,SE,wiki:São Domingos Futebol Clube,chave
+2011,f1,São José-RS,RS,wiki:Esporte Clube São José,chave
+2011,quartas,São Paulo,SP,wiki:São Paulo Futebol Clube,chave
+2011,f1,Trem,AP,wiki:Trem Desportivo Clube,chave
+2011,f1,Treze,PB,wiki:Treze Futebol Clube,chave
+2011,f2,Uberaba,MG,wiki:Uberaba Sport Club,chave
+2011,f1,União Rondonópolis,MT,wiki:União Esporte Clube,chave
+2011,campeao,Vasco da Gama,RJ,wiki:Club de Regatas Vasco da Gama,chave
+2011,f1,Vilhena,RO,wiki:Vilhena Esporte Club,chave
+2011,f1,Vitória,BA,wiki:Esporte Clube Vitória,chave
+2011,f1,Vitória-ES,ES,wiki:Vitória Futebol Clube (Brasil),chave
+2011,f1,Ypiranga de Erechim,RS,wiki:Ypiranga Futebol Clube (Erechim),chave
+2011,f1,Águia de Marabá,PA,wiki:Águia de Marabá Futebol Clube,chave
+2012,f1,4 de Julho,PI,wiki:4 de Julho Esporte Clube,chave
+2012,f2,ABC,RN,wiki:ABC Futebol Clube,chave
+2012,f2,ASA,AL,wiki:Agremiação Sportiva Arapiraquense,chave
+2012,f2,América Mineiro,MG,wiki:América Futebol Clube (Belo Horizonte),chave
+2012,f1,América de Natal,RN,wiki:América Futebol Clube (Rio Grande do Norte),chave
+2012,f1,Aquidauanense,MS,wiki:Aquidauanense Futebol Clube,chave
+2012,f2,Atlético Goianiense,GO,wiki:Atlético Clube Goianiense,chave
+2012,oitavas,Atlético Mineiro,MG,wiki:Clube Atlético Mineiro,chave
+2012,quartas,Atlético Paranaense,PR,wiki:Club Athletico Paranaense,chave
+2012,f1,Auto Esporte-PB,PB,wiki:Auto Esporte Clube (Paraíba),chave
+2012,quartas,Bahia,BA,wiki:Esporte Clube Bahia,chave
+2012,f2,Bahia de Feira,BA,wiki:Associação Desportiva Bahia de Feira,chave
+2012,f1,Boavista-RJ,RJ,wiki:Boavista Sport Club,chave
+2012,oitavas,Botafogo,RJ,wiki:Botafogo de Futebol e Regatas,chave
+2012,f1,Brasiliense,DF,wiki:Brasiliense Futebol Clube,chave
+2012,f1,CENE,MS,wiki:Clube Esportivo Nova Esperança,chave
+2012,f2,Ceará,CE,wiki:Ceará Sporting Club,chave
+2012,f2,Chapecoense,SC,wiki:Associação Chapecoense de Futebol,chave
+2012,f1,Comercial-PI,PI,wiki:Comercial Atlético Clube,chave
+2012,libertadores,Corinthians,SP,wiki:Sport Club Corinthians Paulista,libertadores
+2012,vice,Coritiba,PR,wiki:Coritiba Foot Ball Club,chave
+2012,f1,Coruripe,AL,wiki:Associação Atlética Coruripe,chave
+2012,f2,Criciúma,SC,wiki:Criciúma Esporte Clube,chave
+2012,oitavas,Cruzeiro,MG,wiki:Cruzeiro Esporte Clube,chave
+2012,f1,Cuiabá,MT,wiki:Cuiabá Esporte Clube,chave
+2012,f1,Espigão,RO,wiki:Esporte Clube Espigão,chave
+2012,libertadores,Flamengo,RJ,wiki:Clube de Regatas do Flamengo,libertadores
+2012,libertadores,Fluminense,RJ,wiki:Fluminense Football Club,libertadores
+2012,oitavas,Fortaleza,CE,wiki:Fortaleza Esporte Clube,chave
+2012,f1,Gama,DF,wiki:Sociedade Esportiva do Gama,chave
+2012,quartas,Goiás,GO,wiki:Goiás Esporte Clube,chave
+2012,semi,Grêmio,RS,wiki:Grêmio Foot-Ball Porto Alegrense,chave
+2012,f2,Guarani,SP,wiki:Guarani Futebol Clube,chave
+2012,f1,Gurupi,TO,wiki:Gurupi Esporte Clube,chave
+2012,f2,Horizonte,CE,wiki:Horizonte Futebol Clube,chave
+2012,f1,Independente-PA,PA,wiki:Independente Atlético Clube,chave
+2012,libertadores,Internacional,RS,wiki:Sport Club Internacional,libertadores
+2012,f2,Ipatinga,MG,wiki:Ipatinga Futebol Clube,chave
+2012,f2,Juventude,RS,wiki:Esporte Clube Juventude,chave
+2012,f1,Luminense,MA,wiki:Luminense Atlético Clube,chave
+2012,f1,Luverdense,MT,wiki:Luverdense Esporte Clube,chave
+2012,f1,Madureira,RJ,wiki:Madureira Esporte Clube,chave
+2012,f1,Nacional,AM,wiki:Nacional Futebol Clube (Amazonas),chave
+2012,f2,Náutico,PE,wiki:Clube Náutico Capibaribe,chave
+2012,f1,Operário-PR,PR,wiki:Operário Ferroviário Esporte Clube,chave
+2012,campeao,Palmeiras,SP,wiki:Sociedade Esportiva Palmeiras,chave
+2012,oitavas,Paraná,PR,wiki:Paraná Clube,chave
+2012,f1,Paulista,SP,wiki:Paulista Futebol Clube,chave
+2012,oitavas,Paysandu,PA,wiki:Paysandu Sport Club,chave
+2012,f2,Penarol,AM,wiki:Penarol Atlético Clube,chave
+2012,oitavas,Ponte Preta,SP,wiki:Associação Atlética Ponte Preta,chave
+2012,oitavas,Portuguesa,SP,wiki:Associação Portuguesa de Desportos,chave
+2012,f1,Real,RR,wiki:Associação Esportiva Real,chave
+2012,f1,Real Noroeste,ES,wiki:Real Noroeste Capixaba Futebol Clube,chave
+2012,f2,Remo,PA,wiki:Clube do Remo,chave
+2012,f1,Rio Branco-AC,AC,wiki:Rio Branco Football Club,chave
+2012,f1,River Plate-SE,SE,wiki:Sociedade Esportiva River Plate,chave
+2012,f1,Sampaio Corrêa,MA,wiki:Sampaio Corrêa Futebol Clube,chave
+2012,f1,Santa Cruz,PE,wiki:Santa Cruz Futebol Clube,chave
+2012,f1,Santa Cruz-RN,RN,wiki:Sport Club Santa Cruz,chave
+2012,libertadores,Santos,SP,wiki:Santos Futebol Clube,libertadores
+2012,f1,Sapucaiense,RS,wiki:Grêmio Esportivo Sapucaiense,chave
+2012,f2,Sport,PE,wiki:Sport Club do Recife,chave
+2012,f1,São Domingos,SE,wiki:São Domingos Futebol Clube,chave
+2012,f1,São Mateus,ES,wiki:Centro Educativo Recreativo Associação Atlética São Mateus,chave
+2012,semi,São Paulo,SP,wiki:São Paulo Futebol Clube,chave
+2012,f1,Trem,AP,wiki:Trem Desportivo Clube,chave
+2012,f1,Treze,PB,wiki:Treze Futebol Clube,chave
+2012,libertadores,Vasco da Gama,RJ,wiki:Club de Regatas Vasco da Gama,libertadores
+2012,quartas,Vitória,BA,wiki:Esporte Clube Vitória,chave
+2013,f3,ABC,RN,ogol:abc,ogol
+2013,f3,ASA,AL,ogol:asa,ogol
+2013,f3,América Mineiro,MG,ogol:america-mineiro,ogol
+2013,f2,América-RN,RN,ogol:america-rn,ogol
+2013,f1,Aracruz,ES,ogol:aracruz,ogol
+2013,f2,Arapongas,PR,ogol:arapongas,ogol
+2013,f3,Atlético Goianiense,GO,ogol:atletico-goianiense,ogol
+2013,oitavas,Atlético Mineiro,MG,ogol:atletico-mineiro,ogol
+2013,vice,Atlético Paranaense,PR,ogol:athletico-paranaense,ogol
+2013,preliminar,Atlético-AC,AC,ogol:atletico-ac,ogol
+2013,f2,Avaí,SC,ogol:avai,ogol
+2013,f2,Bahia,BA,ogol:bahia,ogol
+2013,f1,Bangu,RJ,ogol:bangu,ogol
+2013,f1,Boa Esporte,MG,ogol:boa-esporte,ogol
+2013,quartas,Botafogo,RJ,ogol:botafogo,ogol
+2013,f2,Bragantino,SP,ogol:red-bull-bragantino,ogol
+2013,f3,CRAC,GO,ogol:crac,ogol
+2013,f2,CRB,AL,ogol:crb,ogol
+2013,f1,CSA,AL,ogol:csa,ogol
+2013,f1,Cametá,PA,ogol:cameta,ogol
+2013,f2,Campinense,PB,ogol:campinense,ogol
+2013,f1,Caxias,RS,ogol:caxias,ogol
+2013,f2,Ceará,CE,ogol:ceara,ogol
+2013,f1,Ceilândia,DF,ogol:ceilandia,ogol
+2013,f2,Cianorte,PR,ogol:cianorte,ogol
+2013,f2,Confiança,SE,ogol:confianca,ogol
+2013,quartas,Corinthians,SP,ogol:corinthians,ogol
+2013,f2,Coritiba,PR,ogol:coritiba,ogol
+2013,f3,Criciúma,SC,ogol:criciuma,ogol
+2013,oitavas,Cruzeiro,MG,ogol:cruzeiro,ogol
+2013,f1,Desportiva Ferroviária,ES,ogol:desportiva-ferroviaria,ogol
+2013,f1,Fast Clube,AM,ogol:fast-clube,ogol
+2013,f3,Figueirense,SC,ogol:figueirense,ogol
+2013,campeao,Flamengo,RJ,ogol:flamengo,ogol
+2013,f1,Flamengo-PI,PI,ogol:flamengo-pi,ogol
+2013,oitavas,Fluminense,RJ,ogol:fluminense,ogol
+2013,f3,Fortaleza,CE,ogol:fortaleza,ogol
+2013,f1,GE Brasil,RS,ogol:ge-brasil,ogol
+2013,semi,Goiás,GO,ogol:goias,ogol
+2013,semi,Grêmio,RS,ogol:gremio,ogol
+2013,f1,Grêmio Barueri,SP,ogol:gremio-barueri,ogol
+2013,f1,Guarani,SP,ogol:guarani,ogol
+2013,f1,Guarani de Juazeiro,CE,ogol:guarani-de-juazeiro,ogol
+2013,f1,Gurupi,TO,ogol:gurupi,ogol
+2013,quartas,Internacional,RS,ogol:internacional,ogol
+2013,f2,Ipatinga,MG,ogol:ipatinga,ogol
+2013,f1,Itabaiana,SE,ogol:itabaiana,ogol
+2013,f1,Ji-Paraná,RO,ogol:ji-parana,ogol
+2013,f2,Joinville,SC,ogol:joinville,ogol
+2013,oitavas,Luverdense,MT,ogol:luverdense,ogol
+2013,f1,Luziânia,GO,ogol:luziania,ogol
+2013,f1,Maranhão,MA,ogol:maranhao,ogol
+2013,f1,Mixto,MT,ogol:mixto,ogol
+2013,oitavas,Nacional-AM,AM,ogol:nacional-am,ogol
+2013,f2,Naviraiense,MS,ogol:naviraiense,ogol
+2013,f1,Noroeste,SP,ogol:noroeste,ogol
+2013,f1,Náutico,PE,ogol:nautico,ogol
+2013,f1,Oratório,AP,ogol:oratorio,ogol
+2013,oitavas,Palmeiras,SP,ogol:palmeiras,ogol
+2013,f1,Paraná,PR,ogol:parana,ogol
+2013,f1,Parnahyba,PI,ogol:parnahyba,ogol
+2013,f3,Paysandu,PA,ogol:paysandu,ogol
+2013,f3,Ponte Preta,SP,ogol:ponte-preta,ogol
+2013,f1,Portuguesa,SP,ogol:portuguesa,ogol
+2013,f1,Remo,PA,ogol:remo,ogol
+2013,f2,Resende,RJ,ogol:resende,ogol
+2013,f1,Rio Branco-AC,AC,ogol:rio-branco-ac,ogol
+2013,oitavas,Salgueiro,PE,ogol:salgueiro,ogol
+2013,f1,Sampaio Corrêa,MA,ogol:sampaio-correa,ogol
+2013,f2,Santa Cruz,PE,ogol:santa-cruz,ogol
+2013,f1,Santa Cruz-RN,RN,ogol:santa-cruz-rn,ogol
+2013,f2,Santo André,SP,ogol:santo-andre,ogol
+2013,oitavas,Santos,SP,ogol:santos,ogol
+2013,f1,Sobradinho,DF,ogol:sobradinho,ogol
+2013,f1,Sousa,PB,ogol:sousa,ogol
+2013,f2,Sport,PE,ogol:sport,ogol
+2013,f2,São Bernardo,SP,ogol:sao-bernardo,ogol
+2013,f1,São Caetano,SP,ogol:sao-caetano,ogol
+2013,sulamericana,São Paulo,SP,wiki:São Paulo Futebol Clube,sulamericana
+2013,f1,São Raimundo-RR,RR,ogol:sao-raimundo-rr,ogol
+2013,f1,Tupi,MG,ogol:tupi,ogol
+2013,quartas,Vasco,RJ,ogol:vasco,ogol
+2013,f1,Veranópolis,RS,ogol:veranopolis,ogol
+2013,f2,Vitória,BA,ogol:vitoria,ogol
+2013,f1,Vitória da Conquista,BA,ogol:vitoria-da-conquista,ogol
+2013,f1,Volta Redonda,RJ,ogol:volta-redonda,ogol
+2013,f1,Águia,PA,ogol:aguia,ogol
+2013,f1,Águia Negra,MS,ogol:aguia-negra,ogol
+2014,quartas,ABC,RN,ogol:abc,ogol
+2014,f2,ASA,AL,ogol:asa,ogol
+2014,f2,América Mineiro,MG,ogol:america-mineiro,ogol
+2014,quartas,América-RN,RN,ogol:america-rn,ogol
+2014,f2,Atlético Goianiense,GO,ogol:atletico-goianiense,ogol
+2014,campeao,Atlético Mineiro,MG,ogol:atletico-mineiro,ogol
+2014,oitavas,Atlético Paranaense,PR,ogol:athletico-paranaense,ogol
+2014,f3,Avaí,SC,ogol:avai,ogol
+2014,f3,Bahia,BA,ogol:bahia,ogol
+2014,f1,Bahia de Feira,BA,ogol:bahia-de-feira,ogol
+2014,f1,Barbalha,CE,ogol:barbalha,ogol
+2014,f1,Boavista-RJ,RJ,ogol:boavista-rj,ogol
+2014,quartas,Botafogo,RJ,ogol:botafogo,ogol
+2014,f2,Botafogo-PB,PB,ogol:botafogo-pb,ogol
+2014,oitavas,Bragantino,SP,ogol:red-bull-bragantino,ogol
+2014,f1,Brasiliense,DF,ogol:brasiliense,ogol
+2014,f1,Brasília,DF,ogol:brasilia,ogol
+2014,f1,CENE,MS,ogol:cene,ogol
+2014,f2,CRB,AL,ogol:crb,ogol
+2014,f1,CSA,AL,ogol:csa,ogol
+2014,f2,Caldense,MG,ogol:caldense,ogol
+2014,oitavas,Ceará,CE,ogol:ceara,ogol
+2014,f2,Chapecoense,SC,ogol:chapecoense,ogol
+2014,quartas,Corinthians,SP,ogol:corinthians,ogol
+2014,oitavas,Coritiba,PR,ogol:coritiba,ogol
+2014,f1,Criciúma,SC,ogol:criciuma,ogol
+2014,vice,Cruzeiro,MG,ogol:cruzeiro,ogol
+2014,f2,Cuiabá,MT,ogol:cuiaba,ogol
+2014,f1,Desportiva Ferroviária,ES,ogol:desportiva-ferroviaria,ogol
+2014,f1,Duque de Caxias,RJ,ogol:duque-de-caxias,ogol
+2014,f2,Figueirense,SC,ogol:figueirense,ogol
+2014,semi,Flamengo,RJ,ogol:flamengo,ogol
+2014,f1,Flamengo-PI,PI,ogol:flamengo-pi,ogol
+2014,f3,Fluminense,RJ,ogol:fluminense,ogol
+2014,f1,Goianésia,GO,ogol:goianesia,ogol
+2014,f1,Goiás,GO,ogol:goias,ogol
+2014,oitavas,Grêmio,RS,ogol:gremio,ogol
+2014,f2,Grêmio Barueri,SP,ogol:gremio-barueri,ogol
+2014,f1,Guarani,SP,ogol:guarani,ogol
+2014,f1,Horizonte,CE,ogol:horizonte,ogol
+2014,f3,Internacional,RS,ogol:internacional,ogol
+2014,f1,Interporto,TO,ogol:interporto,ogol
+2014,f2,JMalucelli,PR,ogol:jmalucelli,ogol
+2014,f1,Joinville,SC,ogol:joinville,ogol
+2014,f1,Juazeiro,BA,ogol:juazeiro,ogol
+2014,f1,Lagarto-SE,SE,ogol:lagarto-se,ogol
+2014,f1,Lajeadense,RS,ogol:lajeadense,ogol
+2014,f3,Londrina,PR,ogol:londrina,ogol
+2014,f1,Maranhão,MA,ogol:maranhao,ogol
+2014,f1,Mixto,MT,ogol:mixto,ogol
+2014,f2,Nacional-AM,AM,ogol:nacional-am,ogol
+2014,f1,Naviraiense,MS,ogol:naviraiense,ogol
+2014,f3,Novo Hamburgo,RS,ogol:novo-hamburgo,ogol
+2014,f2,Náutico,PE,ogol:nautico,ogol
+2014,f1,Náutico-RR,RR,ogol:nautico-rr,ogol
+2014,oitavas,Palmeiras,SP,ogol:palmeiras,ogol
+2014,f1,Paragominas,PA,ogol:paragominas,ogol
+2014,f2,Paraná,PR,ogol:parana,ogol
+2014,f1,Parnahyba,PI,ogol:parnahyba,ogol
+2014,f3,Paysandu,PA,ogol:paysandu,ogol
+2014,f1,Plácido de Castro,AC,ogol:placido-de-castro,ogol
+2014,f3,Ponte Preta,SP,ogol:ponte-preta,ogol
+2014,f1,Portuguesa,SP,ogol:portuguesa,ogol
+2014,f2,Potiguar,RN,ogol:potiguar,ogol
+2014,f2,Princesa,AM,ogol:princesa,ogol
+2014,preliminar,Real Noroeste,ES,ogol:real-noroeste,ogol
+2014,f1,Remo,PA,ogol:remo,ogol
+2014,f1,Resende,RJ,ogol:resende,ogol
+2014,f1,Rio Branco-AC,AC,ogol:rio-branco-ac,ogol
+2014,f1,Rondonópolis,MT,ogol:rondonopolis,ogol
+2014,f2,Sampaio Corrêa,MA,ogol:sampaio-correa,ogol
+2014,f3,Santa Cruz,PE,ogol:santa-cruz,ogol
+2014,oitavas,Santa Rita,AL,ogol:santa-rita,ogol
+2014,semi,Santos,SP,ogol:santos,ogol
+2014,f1,Santos-AP,AP,ogol:santos-ap,ogol
+2014,f1,Sergipe,SE,ogol:sergipe,ogol
+2014,f2,Sport,PE,ogol:sport,ogol
+2014,f1,São Bernardo,SP,ogol:sao-bernardo,ogol
+2014,f1,São Luiz,RS,ogol:sao-luiz,ogol
+2014,f3,São Paulo,SP,ogol:sao-paulo,ogol
+2014,f1,Tombense,MG,ogol:tombense,ogol
+2014,f2,Treze,PB,ogol:treze,ogol
+2014,f2,Tupi,MG,ogol:tupi,ogol
+2014,oitavas,Vasco,RJ,ogol:vasco,ogol
+2014,f1,Vilhena,RO,ogol:vilhena,ogol
+2014,f1,Villa Nova-MG,MG,ogol:villa-nova-mg,ogol
+2014,f1,Vitória,BA,ogol:vitoria,ogol
+2015,f2,ABC,RN,wiki:ABC Futebol Clube,classificacao
+2015,f3,ASA,AL,wiki:Agremiação Sportiva Arapiraquense,classificacao
+2015,f1,Alecrim,RN,wiki:Alecrim Futebol Clube,classificacao
+2015,f1,Amadense,SE,wiki:Amadense Esporte Clube,classificacao
+2015,f2,América Mineiro,MG,wiki:América Futebol Clube (Belo Horizonte),classificacao
+2015,f3,América de Natal,RN,wiki:América Futebol Clube (Rio Grande do Norte),classificacao
+2015,f1,Anapolina,GO,wiki:Associação Atlética Anapolina,classificacao
+2015,preliminar,Atlético Acreano,AC,wiki:Atlético Acreano,classificacao
+2015,f2,Atlético Goianiense,GO,wiki:Atlético Clube Goianiense,classificacao
+2015,oitavas,Atlético Mineiro,MG,wiki:Clube Atlético Mineiro,classificacao
+2015,f2,Atlético Paranaense,PR,wiki:Club Athletico Paranaense,classificacao
+2015,f2,Avaí,SC,wiki:Avaí Futebol Clube,classificacao
+2015,f3,Bahia,BA,wiki:Esporte Clube Bahia,classificacao
+2015,f1,Boa Esporte,MG,wiki:Boa Esporte Clube,classificacao
+2015,f1,Boavista-RJ,RJ,wiki:Boavista Sport Club,classificacao
+2015,f3,Botafogo,RJ,wiki:Botafogo de Futebol e Regatas,classificacao
+2015,f1,Botafogo-PB,PB,wiki:Botafogo Futebol Clube (João Pessoa),classificacao
+2015,f2,Bragantino,SP,wiki:Red Bull Bragantino,classificacao
+2015,f1,Brasil de Pelotas,RS,wiki:Grêmio Esportivo Brasil,classificacao
+2015,f1,Brasília,DF,wiki:Brasília Futebol Clube,classificacao
+2015,f1,CENE,MS,wiki:Clube Esportivo Nova Esperança,classificacao
+2015,f2,CRB,AL,wiki:Clube de Regatas Brasil,classificacao
+2015,f1,Cabofriense,RJ,wiki:Associação Desportiva Cabofriense,classificacao
+2015,f1,Campinense,PB,wiki:Campinense Clube,classificacao
+2015,f2,Capivariano,SP,wiki:Capivariano Futebol Clube,classificacao
+2015,f1,Caxias,RS,wiki:Sociedade Esportiva e Recreativa Caxias do Sul,classificacao
+2015,oitavas,Ceará,CE,wiki:Ceará Sporting Club,classificacao
+2015,f2,Chapecoense,SC,wiki:Associação Chapecoense de Futebol,classificacao
+2015,f1,Confiança,SE,wiki:Associação Desportiva Confiança,classificacao
+2015,oitavas,Corinthians,SP,wiki:Sport Club Corinthians Paulista,classificacao
+2015,oitavas,Coritiba,PR,wiki:Coritiba Foot Ball Club,classificacao
+2015,f1,Coruripe,AL,wiki:Associação Atlética Coruripe,classificacao
+2015,f3,Criciúma,SC,wiki:Criciúma Esporte Clube,classificacao
+2015,oitavas,Cruzeiro,MG,wiki:Cruzeiro Esporte Clube,classificacao
+2015,f2,Cuiabá,MT,wiki:Cuiabá Esporte Clube,classificacao
+2015,f1,Estrela do Norte,ES,wiki:Estrela do Norte Futebol Clube,classificacao
+2015,quartas,Figueirense,SC,wiki:Figueirense Futebol Clube,classificacao
+2015,oitavas,Flamengo,RJ,wiki:Clube de Regatas do Flamengo,classificacao
+2015,semi,Fluminense,RJ,wiki:Fluminense Football Club,classificacao
+2015,f2,Fortaleza,CE,wiki:Fortaleza Esporte Clube,classificacao
+2015,f1,Globo,RN,wiki:Globo Futebol Clube,classificacao
+2015,f3,Goiás,GO,wiki:Goiás Esporte Clube,classificacao
+2015,quartas,Grêmio,RS,wiki:Grêmio Foot-Ball Porto Alegrense,classificacao
+2015,f1,Icasa,CE,wiki:Associação Desportiva Recreativa Cultural Icasa,classificacao
+2015,f2,Independente-PA,PA,wiki:Independente Atlético Clube,classificacao
+2015,quartas,Internacional,RS,wiki:Sport Club Internacional,classificacao
+2015,f1,Interporto,TO,wiki:Interporto Futebol Clube,classificacao
+2015,oitavas,Ituano,SP,wiki:Ituano Futebol Clube,classificacao
+2015,f2,Jacuipense,BA,wiki:Esporte Clube Jacuipense,classificacao
+2015,f1,Joinville,SC,wiki:Joinville Esporte Clube,classificacao
+2015,f1,Lajeadense,RS,wiki:Clube Esportivo Lajeadense,classificacao
+2015,f1,Londrina,PR,wiki:Londrina Esporte Clube,classificacao
+2015,f2,Luverdense,MT,wiki:Luverdense Esporte Clube,classificacao
+2015,f1,Luziânia,GO,wiki:Associação Atlética Luziânia,classificacao
+2015,f1,Madureira,RJ,wiki:Madureira Esporte Clube,classificacao
+2015,f2,Maringá,PR,wiki:Maringá Futebol Clube (2010),classificacao
+2015,f2,Moto Club,MA,wiki:Moto Club,classificacao
+2015,f1,Murici,AL,wiki:Murici Futebol Clube,classificacao
+2015,f1,Nacional,AM,wiki:Nacional Futebol Clube (Amazonas),classificacao
+2015,f3,Náutico,PE,wiki:Clube Náutico Capibaribe,classificacao
+2015,f1,Operário VG,MT,wiki:Clube Esportivo Operário Várzea-Grandense,classificacao
+2015,campeao,Palmeiras,SP,wiki:Sociedade Esportiva Palmeiras,classificacao
+2015,f1,Paraná,PR,wiki:Paraná Clube,classificacao
+2015,oitavas,Paysandu,PA,wiki:Paysandu Sport Club,classificacao
+2015,f1,Piauí,PI,wiki:Piauí Esporte Clube,classificacao
+2015,f3,Ponte Preta,SP,wiki:Associação Atlética Ponte Preta,classificacao
+2015,f2,Portuguesa,SP,wiki:Associação Portuguesa de Desportos,classificacao
+2015,f1,Princesa do Solimões,AM,wiki:Princesa do Solimões Esporte Clube,classificacao
+2015,f1,Real Noroeste,ES,wiki:Real Noroeste Capixaba Futebol Clube,classificacao
+2015,f1,Remo,PA,wiki:Clube do Remo,classificacao
+2015,f1,Rio Branco-AC,AC,wiki:Rio Branco Football Club,classificacao
+2015,f1,River-PI,PI,wiki:River Atlético Clube,classificacao
+2015,f2,Salgueiro,PE,wiki:Salgueiro Atlético Clube,classificacao
+2015,f2,Sampaio Corrêa,MA,wiki:Sampaio Corrêa Futebol Clube,classificacao
+2015,f1,Santo André,SP,wiki:Esporte Clube Santo André,classificacao
+2015,vice,Santos,SP,wiki:Santos Futebol Clube,classificacao
+2015,f1,Santos-AP,AP,wiki:Santos Futebol Clube (Macapá),classificacao
+2015,f3,Sport,PE,wiki:Sport Club do Recife,classificacao
+2015,semi,São Paulo,SP,wiki:São Paulo Futebol Clube,classificacao
+2015,f1,São Raimundo-RR,RR,wiki:São Raimundo Esporte Clube (Roraima),classificacao
+2015,f3,Tupi,MG,wiki:Tupi Football Club,classificacao
+2015,quartas,Vasco da Gama,RJ,wiki:Club de Regatas Vasco da Gama,classificacao
+2015,f1,Vilhena,RO,wiki:Vilhena Esporte Club,classificacao
+2015,f1,Villa Nova,MG,wiki:Villa Nova Atlético Clube,classificacao
+2015,f2,Vitória,BA,wiki:Esporte Clube Vitória,classificacao
+2015,f1,Vitória da Conquista,BA,wiki:Esporte Clube Primeiro Passo Vitória da Conquista,classificacao
+2015,f1,Águia Negra,MS,wiki:Esporte Clube Águia Negra,classificacao
+2016,f2,ABC,RN,wiki:ABC Futebol Clube,classificacao
+2016,f1,ASA,AL,wiki:Agremiação Sportiva Arapiraquense,classificacao
+2016,f3,América Mineiro,MG,wiki:América Futebol Clube (Belo Horizonte),classificacao
+2016,f1,América de Natal,RN,wiki:América Futebol Clube (Rio Grande do Norte),classificacao
+2016,f2,Aparecidense,GO,wiki:Associação Atlética Aparecidense,classificacao
+2016,f1,Atlético Goianiense,GO,wiki:Atlético Clube Goianiense,classificacao
+2016,vice,Atlético Mineiro,MG,wiki:Clube Atlético Mineiro,classificacao
+2016,oitavas,Atlético Paranaense,PR,wiki:Club Athletico Paranaense,classificacao
+2016,f2,Avaí,SC,wiki:Avaí Futebol Clube,classificacao
+2016,f2,Bahia,BA,wiki:Esporte Clube Bahia,classificacao
+2016,oitavas,Botafogo,RJ,wiki:Botafogo de Futebol e Regatas,classificacao
+2016,oitavas,Botafogo-PB,PB,wiki:Botafogo Futebol Clube (João Pessoa),classificacao
+2016,f3,Bragantino,SP,wiki:Red Bull Bragantino,classificacao
+2016,f1,Brasil de Pelotas,RS,wiki:Grêmio Esportivo Brasil,classificacao
+2016,f1,Brasília,DF,wiki:Brasília Futebol Clube,classificacao
+2016,f2,CRB,AL,wiki:Clube de Regatas Brasil,classificacao
+2016,f1,Caldense,MG,wiki:Associação Atlética Caldense,classificacao
+2016,f1,Campinense,PB,wiki:Campinense Clube,classificacao
+2016,f3,Ceará,CE,wiki:Ceará Sporting Club,classificacao
+2016,f3,Chapecoense,SC,wiki:Associação Chapecoense de Futebol,classificacao
+2016,f1,Comercial-MS,MS,wiki:Esporte Clube Comercial,classificacao
+2016,f1,Confiança,SE,wiki:Associação Desportiva Confiança,classificacao
+2016,quartas,Corinthians,SP,wiki:Sport Club Corinthians Paulista,classificacao
+2016,f2,Coritiba,PR,wiki:Coritiba Foot Ball Club,classificacao
+2016,f1,Coruripe,AL,wiki:Associação Atlética Coruripe,classificacao
+2016,f1,Criciúma,SC,wiki:Criciúma Esporte Clube,classificacao
+2016,semi,Cruzeiro,MG,wiki:Cruzeiro Esporte Clube,classificacao
+2016,f1,Cuiabá,MT,wiki:Cuiabá Esporte Clube,classificacao
+2016,f2,Dom Bosco,MT,wiki:Clube Esportivo Dom Bosco,classificacao
+2016,f1,Estanciano,SE,wiki:Estanciano Esporte Clube,classificacao
+2016,f2,Ferroviária,SP,wiki:Associação Ferroviária de Esportes,classificacao
+2016,f3,Figueirense,SC,wiki:Figueirense Futebol Clube,classificacao
+2016,f2,Flamengo,RJ,wiki:Clube de Regatas do Flamengo,classificacao
+2016,oitavas,Fluminense,RJ,wiki:Fluminense Football Club,classificacao
+2016,oitavas,Fortaleza,CE,wiki:Fortaleza Esporte Clube,classificacao
+2016,f2,Galvez,AC,wiki:Galvez Esporte Clube,classificacao
+2016,f3,Gama,DF,wiki:Sociedade Esportiva do Gama,classificacao
+2016,f2,Genus,RO,wiki:Sport Club Genus de Porto Velho,classificacao
+2016,f1,Globo,RN,wiki:Globo Futebol Clube,classificacao
+2016,f1,Goianésia,GO,wiki:Goianésia Esporte Clube,classificacao
+2016,f1,Goiás,GO,wiki:Goiás Esporte Clube,classificacao
+2016,campeao,Grêmio,RS,wiki:Grêmio Foot-Ball Porto Alegrense,classificacao
+2016,f1,Guarany de Sobral,CE,wiki:Guarany Sporting Club,classificacao
+2016,f1,Imperatriz,MA,wiki:Sociedade Imperatriz de Desportos,classificacao
+2016,f1,Independente-PA,PA,wiki:Independente Atlético Clube,classificacao
+2016,f1,Inter de Lages,SC,wiki:Esporte Clube Internacional (Lages),classificacao
+2016,semi,Internacional,RS,wiki:Sport Club Internacional,classificacao
+2016,f1,Ivinhema,MS,wiki:Ivinhema Futebol Clube,classificacao
+2016,f2,Joinville,SC,wiki:Joinville Esporte Clube,classificacao
+2016,f2,Juazeirense,BA,wiki:Sociedade Desportiva Juazeirense,classificacao
+2016,quartas,Juventude,RS,wiki:Esporte Clube Juventude,classificacao
+2016,f1,Lajeadense,RS,wiki:Clube Esportivo Lajeadense,classificacao
+2016,f1,Linense,SP,wiki:Clube Atlético Linense,classificacao
+2016,f2,Londrina,PR,wiki:Londrina Esporte Clube,classificacao
+2016,f1,Nacional,AM,wiki:Nacional Futebol Clube (Amazonas),classificacao
+2016,f1,Náutico,PE,wiki:Clube Náutico Capibaribe,classificacao
+2016,f1,Náutico-RR,RR,wiki:Náutico Futebol Clube,classificacao
+2016,f1,Operário VG,MT,wiki:Clube Esportivo Operário Várzea-Grandense,classificacao
+2016,f2,Operário-PR,PR,wiki:Operário Ferroviário Esporte Clube,classificacao
+2016,quartas,Palmeiras,SP,wiki:Sociedade Esportiva Palmeiras,classificacao
+2016,f2,Paraná,PR,wiki:Paraná Clube,classificacao
+2016,f1,Parauapebas,PA,wiki:Parauapebas Futebol Clube,classificacao
+2016,f1,Parnahyba,PI,wiki:Parnahyba Sport Club,classificacao
+2016,f3,Paysandu,PA,wiki:Paysandu Sport Club,classificacao
+2016,oitavas,Ponte Preta,SP,wiki:Associação Atlética Ponte Preta,classificacao
+2016,f2,Portuguesa,SP,wiki:Associação Portuguesa de Desportos,classificacao
+2016,f1,Princesa do Solimões,AM,wiki:Princesa do Solimões Esporte Clube,classificacao
+2016,f1,Red Bull Brasil,SP,wiki:Red Bull Bragantino II,classificacao
+2016,f1,Remo,PA,wiki:Clube do Remo,classificacao
+2016,f1,Resende,RJ,wiki:Resende Futebol Clube,classificacao
+2016,f1,Rio Branco-AC,AC,wiki:Rio Branco Football Club,classificacao
+2016,f1,Rio Branco-ES,ES,wiki:Rio Branco Atlético Clube,classificacao
+2016,f2,River-PI,PI,wiki:River Atlético Clube,classificacao
+2016,f1,Salgueiro,PE,wiki:Salgueiro Atlético Clube,classificacao
+2016,f2,Sampaio Corrêa,MA,wiki:Sampaio Corrêa Futebol Clube,classificacao
+2016,f3,Santa Cruz,PE,wiki:Santa Cruz Futebol Clube,classificacao
+2016,quartas,Santos,SP,wiki:Santos Futebol Clube,classificacao
+2016,f1,Santos-AP,AP,wiki:Santos Futebol Clube (Macapá),classificacao
+2016,f1,Sport,PE,wiki:Sport Club do Recife,classificacao
+2016,oitavas,São Paulo,SP,wiki:São Paulo Futebol Clube,classificacao
+2016,f1,Tocantinópolis,TO,wiki:Tocantinópolis Esporte Clube,classificacao
+2016,f1,Tombense,MG,wiki:Tombense Futebol Clube,classificacao
+2016,oitavas,Vasco da Gama,RJ,wiki:Club de Regatas Vasco da Gama,classificacao
+2016,f3,Vitória,BA,wiki:Esporte Clube Vitória,classificacao
+2016,f2,Vitória da Conquista,BA,wiki:Esporte Clube Primeiro Passo Vitória da Conquista,classificacao
+2016,f3,Ypiranga de Erechim,RS,wiki:Ypiranga Futebol Clube (Erechim),classificacao
+2017,f3,ABC,RN,wiki:ABC Futebol Clube,classificacao
+2017,f3,ASA,AL,wiki:Agremiação Sportiva Arapiraquense,classificacao
+2017,f2,Altos,PI,wiki:Associação Atlética de Altos,classificacao
+2017,f2,América Mineiro,MG,wiki:América Futebol Clube (Belo Horizonte),classificacao
+2017,f1,América de Natal,RN,wiki:América Futebol Clube (Rio Grande do Norte),classificacao
+2017,f1,Anápolis,GO,wiki:Anápolis Futebol Clube,classificacao
+2017,f1,Atlético Acreano,AC,wiki:Atlético Acreano,classificacao
+2017,oitavas,Atlético Goianiense,GO,wiki:Atlético Clube Goianiense,classificacao
+2017,quartas,Atlético Mineiro,MG,wiki:Clube Atlético Mineiro,classificacao
+2017,quartas,Atlético Paranaense,PR,wiki:Club Athletico Paranaense,classificacao
+2017,f2,Audax,SP,wiki:Grêmio Osasco Audax,classificacao
+2017,f2,Avaí,SC,wiki:Avaí Futebol Clube,classificacao
+2017,f2,Bahia,BA,wiki:Esporte Clube Bahia,classificacao
+2017,f2,Boa Esporte,MG,wiki:Boa Esporte Clube,classificacao
+2017,f3,Boavista-RJ,RJ,wiki:Boavista Sport Club,classificacao
+2017,semi,Botafogo,RJ,wiki:Botafogo de Futebol e Regatas,classificacao
+2017,f1,Botafogo-PB,PB,wiki:Botafogo Futebol Clube (João Pessoa),classificacao
+2017,f2,Bragantino,SP,wiki:Red Bull Bragantino,classificacao
+2017,f2,Brusque,SC,wiki:Brusque Futebol Clube,classificacao
+2017,f1,CRB,AL,wiki:Clube de Regatas Brasil,classificacao
+2017,f1,CSA,AL,wiki:Centro Sportivo Alagoano,classificacao
+2017,f1,Caldense,MG,wiki:Associação Atlética Caldense,classificacao
+2017,f1,Campinense,PB,wiki:Campinense Clube,classificacao
+2017,f1,Ceará,CE,wiki:Ceará Sporting Club,classificacao
+2017,f1,Ceilândia,DF,wiki:Ceilândia Esporte Clube,classificacao
+2017,oitavas,Chapecoense,SC,wiki:Associação Chapecoense de Futebol,classificacao
+2017,f1,Comercial-MS,MS,wiki:Esporte Clube Comercial,classificacao
+2017,f4,Corinthians,SP,wiki:Sport Club Corinthians Paulista,classificacao
+2017,f2,Coritiba,PR,wiki:Coritiba Foot Ball Club,classificacao
+2017,f3,Criciúma,SC,wiki:Criciúma Esporte Clube,classificacao
+2017,campeao,Cruzeiro,MG,wiki:Cruzeiro Esporte Clube,classificacao
+2017,f3,Cuiabá,MT,wiki:Cuiabá Esporte Clube,classificacao
+2017,f1,Desportiva Ferroviária,ES,wiki:Associação Desportiva Ferroviária Vale do Rio Doce,classificacao
+2017,f1,Fast Clube,AM,wiki:Nacional Fast Clube,classificacao
+2017,f1,Ferroviária,SP,wiki:Associação Ferroviária de Esportes,classificacao
+2017,f1,Figueirense,SC,wiki:Figueirense Futebol Clube,classificacao
+2017,vice,Flamengo,RJ,wiki:Clube de Regatas do Flamengo,classificacao
+2017,oitavas,Fluminense,RJ,wiki:Fluminense Football Club,classificacao
+2017,f1,Fortaleza,CE,wiki:Fortaleza Esporte Clube,classificacao
+2017,f1,Friburguense,RJ,wiki:Friburguense Atlético Clube,classificacao
+2017,f1,Globo,RN,wiki:Globo Futebol Clube,classificacao
+2017,f4,Goiás,GO,wiki:Goiás Esporte Clube,classificacao
+2017,semi,Grêmio,RS,wiki:Grêmio Foot-Ball Porto Alegrense,classificacao
+2017,f2,Guarani de Juazeiro,CE,wiki:Guarani Esporte Clube (Ceará),classificacao
+2017,f3,Gurupi,TO,wiki:Gurupi Esporte Clube,classificacao
+2017,oitavas,Internacional,RS,wiki:Sport Club Internacional,classificacao
+2017,f1,Itabaiana,SE,wiki:Associação Olímpica de Itabaiana,classificacao
+2017,f4,Joinville,SC,wiki:Joinville Esporte Clube,classificacao
+2017,f1,Juventude,RS,wiki:Esporte Clube Juventude,classificacao
+2017,f1,Londrina,PR,wiki:Londrina Esporte Clube,classificacao
+2017,f3,Luverdense,MT,wiki:Luverdense Esporte Clube,classificacao
+2017,f1,Luziânia,GO,wiki:Associação Atlética Luziânia,classificacao
+2017,f1,Moto Club,MA,wiki:Moto Club,classificacao
+2017,f3,Murici,AL,wiki:Murici Futebol Clube,classificacao
+2017,f1,Náutico,PE,wiki:Clube Náutico Capibaribe,classificacao
+2017,f2,Oeste,SP,wiki:Osasco Sporting,classificacao
+2017,f2,PSTC,PR,wiki:Paraná Soccer Technical Center,classificacao
+2017,quartas,Palmeiras,SP,wiki:Sociedade Esportiva Palmeiras,classificacao
+2017,oitavas,Paraná,PR,wiki:Paraná Clube,classificacao
+2017,oitavas,Paysandu,PA,wiki:Paysandu Sport Club,classificacao
+2017,f2,Ponte Preta,SP,wiki:Associação Atlética Ponte Preta,classificacao
+2017,f2,Portuguesa,SP,wiki:Associação Portuguesa de Desportos,classificacao
+2017,f1,Princesa do Solimões,AM,wiki:Princesa do Solimões Esporte Clube,classificacao
+2017,f1,Remo,PA,wiki:Clube do Remo,classificacao
+2017,f2,Rio Branco-AC,AC,wiki:Rio Branco Football Club,classificacao
+2017,f1,River-PI,PI,wiki:River Atlético Clube,classificacao
+2017,f1,Rondoniense,RO,wiki:Rondoniense Social Clube,classificacao
+2017,f1,Salgueiro,PE,wiki:Salgueiro Atlético Clube,classificacao
+2017,f3,Sampaio Corrêa,MA,wiki:Sampaio Corrêa Futebol Clube,classificacao
+2017,oitavas,Santa Cruz,PE,wiki:Santa Cruz Futebol Clube,classificacao
+2017,f1,Santo André,SP,wiki:Esporte Clube Santo André,classificacao
+2017,quartas,Santos,SP,wiki:Santos Futebol Clube,classificacao
+2017,f1,Santos-AP,AP,wiki:Santos Futebol Clube (Macapá),classificacao
+2017,f1,Sergipe,SE,wiki:Club Sportivo Sergipe,classificacao
+2017,f2,Sete de Dourados,MS,wiki:Clube Desportivo Sete de Setembro,classificacao
+2017,f2,Sinop,MT,wiki:Sinop Futebol Clube,classificacao
+2017,oitavas,Sport,PE,wiki:Sport Club do Recife,classificacao
+2017,f1,São Bento,SP,wiki:Esporte Clube São Bento,classificacao
+2017,f2,São Francisco-PA,PA,wiki:São Francisco Futebol Clube (Santarém),classificacao
+2017,f1,São José-RS,RS,wiki:Esporte Clube São José,classificacao
+2017,f4,São Paulo,SP,wiki:São Paulo Futebol Clube,classificacao
+2017,f2,São Raimundo-PA,PA,wiki:São Raimundo Esporte Clube (Pará),classificacao
+2017,f1,São Raimundo-RR,RR,wiki:São Raimundo Esporte Clube (Roraima),classificacao
+2017,f1,URT,MG,wiki:União Recreativa dos Trabalhadores,classificacao
+2017,f1,Uniclinic,CE,wiki:Futebol Clube Atlético Cearense,classificacao
+2017,f3,Vasco da Gama,RJ,wiki:Club de Regatas Vasco da Gama,classificacao
+2017,f2,Vila Nova,GO,wiki:Vila Nova Futebol Clube,classificacao
+2017,f4,Vitória,BA,wiki:Esporte Clube Vitória,classificacao
+2017,f1,Vitória da Conquista,BA,wiki:Esporte Clube Primeiro Passo Vitória da Conquista,classificacao
+2017,f1,Volta Redonda,RJ,wiki:Volta Redonda Futebol Clube,classificacao
+2017,f1,Ypiranga de Erechim,RS,wiki:Ypiranga Futebol Clube (Erechim),classificacao
+2018,f1,ABC,RN,wiki:ABC Futebol Clube,classificacao
+2018,f1,ASA,AL,wiki:Agremiação Sportiva Arapiraquense,classificacao
+2018,f1,Aimoré,RS,wiki:Clube Esportivo Aimoré,classificacao
+2018,f2,Altos,PI,wiki:Associação Atlética de Altos,classificacao
+2018,oitavas,América Mineiro,MG,wiki:América Futebol Clube (Belo Horizonte),classificacao
+2018,f1,América de Natal,RN,wiki:América Futebol Clube (Rio Grande do Norte),classificacao
+2018,f2,Aparecidense,GO,wiki:Associação Atlética Aparecidense,classificacao
+2018,f1,Atlético Acreano,AC,wiki:Atlético Acreano,classificacao
+2018,f1,Atlético Goianiense,GO,wiki:Atlético Clube Goianiense,classificacao
+2018,f1,Atlético Itapemirim,ES,wiki:Clube Atlético Itapemirim,classificacao
+2018,oitavas,Atlético Mineiro,MG,wiki:Clube Atlético Mineiro,classificacao
+2018,oitavas,Atlético Paranaense,PR,wiki:Club Athletico Paranaense,classificacao
+2018,f4,Avaí,SC,wiki:Avaí Futebol Clube,classificacao
+2018,quartas,Bahia,BA,wiki:Esporte Clube Bahia,classificacao
+2018,f2,Boa Esporte,MG,wiki:Boa Esporte Clube,classificacao
+2018,f1,Boavista-RJ,RJ,wiki:Boavista Sport Club,classificacao
+2018,f1,Botafogo,RJ,wiki:Botafogo de Futebol e Regatas,classificacao
+2018,f2,Botafogo-PB,PB,wiki:Botafogo Futebol Clube (João Pessoa),classificacao
+2018,f3,Bragantino,SP,wiki:Red Bull Bragantino,classificacao
+2018,f1,Brasiliense,DF,wiki:Brasiliense Futebol Clube,classificacao
+2018,f1,Brusque,SC,wiki:Brusque Futebol Clube,classificacao
+2018,f3,CRB,AL,wiki:Clube de Regatas Brasil,classificacao
+2018,f2,CSA,AL,wiki:Centro Sportivo Alagoano,classificacao
+2018,f1,Caldense,MG,wiki:Associação Atlética Caldense,classificacao
+2018,f1,Caxias,RS,wiki:Sociedade Esportiva e Recreativa Caxias do Sul,classificacao
+2018,f3,Ceará,CE,wiki:Ceará Sporting Club,classificacao
+2018,f1,Ceilândia,DF,wiki:Ceilândia Esporte Clube,classificacao
+2018,quartas,Chapecoense,SC,wiki:Associação Chapecoense de Futebol,classificacao
+2018,f3,Cianorte,PR,wiki:Cianorte Futebol Clube,classificacao
+2018,f1,Confiança,SE,wiki:Associação Desportiva Confiança,classificacao
+2018,f1,Cordino,MA,wiki:Cordino Esporte Clube,classificacao
+2018,vice,Corinthians,SP,wiki:Sport Club Corinthians Paulista,classificacao
+2018,f3,Coritiba,PR,wiki:Coritiba Foot Ball Club,classificacao
+2018,f2,Corumbaense,MS,wiki:Corumbaense Futebol Clube,classificacao
+2018,f2,Criciúma,SC,wiki:Criciúma Esporte Clube,classificacao
+2018,campeao,Cruzeiro,MG,wiki:Cruzeiro Esporte Clube,classificacao
+2018,f3,Cuiabá,MT,wiki:Cuiabá Esporte Clube,classificacao
+2018,f4,Ferroviário,CE,wiki:Ferroviário Atlético Clube (Ceará),classificacao
+2018,f3,Figueirense,SC,wiki:Figueirense Futebol Clube,classificacao
+2018,semi,Flamengo,RJ,wiki:Clube de Regatas do Flamengo,classificacao
+2018,f1,Floresta,CE,wiki:Floresta Esporte Clube,classificacao
+2018,f3,Fluminense,RJ,wiki:Fluminense Football Club,classificacao
+2018,f2,Fluminense de Feira,BA,wiki:Fluminense de Feira Futebol Clube,classificacao
+2018,f1,Globo,RN,wiki:Globo Futebol Clube,classificacao
+2018,oitavas,Goiás,GO,wiki:Goiás Esporte Clube,classificacao
+2018,quartas,Grêmio,RS,wiki:Grêmio Foot-Ball Porto Alegrense,classificacao
+2018,f1,Independente-PA,PA,wiki:Independente Atlético Clube,classificacao
+2018,f2,Inter de Limeira,SP,wiki:Associação Atlética Internacional (Limeira),classificacao
+2018,f4,Internacional,RS,wiki:Sport Club Internacional,classificacao
+2018,f1,Interporto,TO,wiki:Interporto Futebol Clube,classificacao
+2018,f1,Itabaiana,SE,wiki:Associação Olímpica de Itabaiana,classificacao
+2018,f1,Ituano,SP,wiki:Ituano Futebol Clube,classificacao
+2018,f2,Joinville,SC,wiki:Joinville Esporte Clube,classificacao
+2018,f2,Juventude,RS,wiki:Esporte Clube Juventude,classificacao
+2018,f2,Londrina,PR,wiki:Londrina Esporte Clube,classificacao
+2018,oitavas,Luverdense,MT,wiki:Luverdense Esporte Clube,classificacao
+2018,f1,Madureira,RJ,wiki:Madureira Esporte Clube,classificacao
+2018,f1,Manaus,AM,wiki:Manaus Futebol Clube,classificacao
+2018,f1,Nacional,AM,wiki:Nacional Futebol Clube (Amazonas),classificacao
+2018,f1,Nova Iguaçu,RJ,wiki:Nova Iguaçu Futebol Clube,classificacao
+2018,f1,Novo,MS,wiki:Novo Futebol Clube,classificacao
+2018,f2,Novo Hamburgo,RS,wiki:Esporte Clube Novo Hamburgo,classificacao
+2018,f4,Náutico,PE,wiki:Clube Náutico Capibaribe,classificacao
+2018,f2,Oeste,SP,wiki:Osasco Sporting,classificacao
+2018,semi,Palmeiras,SP,wiki:Sociedade Esportiva Palmeiras,classificacao
+2018,f2,Paraná,PR,wiki:Paraná Clube,classificacao
+2018,f1,Parnahyba,PI,wiki:Parnahyba Sport Club,classificacao
+2018,f1,Paysandu,PA,wiki:Paysandu Sport Club,classificacao
+2018,oitavas,Ponte Preta,SP,wiki:Associação Atlética Ponte Preta,classificacao
+2018,f1,Real Ariquemes,RO,wiki:Real Ariquemes Esporte Clube,classificacao
+2018,f2,Remo,PA,wiki:Clube do Remo,classificacao
+2018,f1,Rio Branco-AC,AC,wiki:Rio Branco Football Club,classificacao
+2018,f2,Salgueiro,PE,wiki:Salgueiro Atlético Clube,classificacao
+2018,f3,Sampaio Corrêa,MA,wiki:Sampaio Corrêa Futebol Clube,classificacao
+2018,f1,Santa Cruz,PE,wiki:Santa Cruz Futebol Clube,classificacao
+2018,quartas,Santos,SP,wiki:Santos Futebol Clube,classificacao
+2018,f1,Santos-AP,AP,wiki:Santos Futebol Clube (Macapá),classificacao
+2018,f1,Sinop,MT,wiki:Sinop Futebol Clube,classificacao
+2018,f2,Sport,PE,wiki:Sport Club do Recife,classificacao
+2018,f1,São Caetano,SP,wiki:São Caetano Futebol,classificacao
+2018,f4,São Paulo,SP,wiki:São Paulo Futebol Clube,classificacao
+2018,f1,São Raimundo-RR,RR,wiki:São Raimundo Esporte Clube (Roraima),classificacao
+2018,f1,Treze,PB,wiki:Treze Futebol Clube,classificacao
+2018,f2,Tubarão,SC,wiki:Clube Atlético Tubarão,classificacao
+2018,f1,URT,MG,wiki:União Recreativa dos Trabalhadores,classificacao
+2018,f2,Uberlândia,MG,wiki:Uberlândia Esporte Clube,classificacao
+2018,f1,União Rondonópolis,MT,wiki:União Esporte Clube,classificacao
+2018,oitavas,Vasco da Gama,RJ,wiki:Club de Regatas Vasco da Gama,classificacao
+2018,f3,Vila Nova,GO,wiki:Vila Nova Futebol Clube,classificacao
+2018,oitavas,Vitória,BA,wiki:Esporte Clube Vitória,classificacao
+2018,f1,Vitória da Conquista,BA,wiki:Esporte Clube Primeiro Passo Vitória da Conquista,classificacao
+2019,f3,ABC,RN,wiki:ABC Futebol Clube,classificacao
+2019,f1,ASA,AL,wiki:Agremiação Sportiva Arapiraquense,classificacao
+2019,f1,Altos,PI,wiki:Associação Atlética de Altos,classificacao
+2019,f1,Americano,RJ,wiki:Americano Futebol Clube,classificacao
+2019,f2,América Mineiro,MG,wiki:América Futebol Clube (Belo Horizonte),classificacao
+2019,f2,América de Natal,RN,wiki:América Futebol Clube (Rio Grande do Norte),classificacao
+2019,f2,Aparecidense,GO,wiki:Associação Atlética Aparecidense,classificacao
+2019,campeao,Athletico Paranaense,PR,wiki:Club Athletico Paranaense,classificacao
+2019,f2,Atlético Cearense,CE,wiki:Futebol Clube Atlético Cearense,classificacao
+2019,f3,Atlético Goianiense,GO,wiki:Atlético Clube Goianiense,classificacao
+2019,quartas,Atlético Mineiro,MG,wiki:Clube Atlético Mineiro,classificacao
+2019,f3,Avaí,SC,wiki:Avaí Futebol Clube,classificacao
+2019,f2,Avenida,RS,wiki:Esporte Clube Avenida,classificacao
+2019,quartas,Bahia,BA,wiki:Esporte Clube Bahia,classificacao
+2019,f1,Boa Esporte,MG,wiki:Boa Esporte Clube,classificacao
+2019,f1,Boavista-RJ,RJ,wiki:Boavista Sport Club,classificacao
+2019,f3,Botafogo,RJ,wiki:Botafogo de Futebol e Regatas,classificacao
+2019,f3,Botafogo-PB,PB,wiki:Botafogo Futebol Clube (João Pessoa),classificacao
+2019,f3,Bragantino-PA,PA,wiki:Bragantino Clube do Pará,classificacao
+2019,f2,Brasil de Pelotas,RS,wiki:Grêmio Esportivo Brasil,classificacao
+2019,f1,Brasiliense,DF,wiki:Brasiliense Futebol Clube,classificacao
+2019,f1,Brusque,SC,wiki:Brusque Futebol Clube,classificacao
+2019,f3,CRB,AL,wiki:Clube de Regatas Brasil,classificacao
+2019,f1,CSA,AL,wiki:Centro Sportivo Alagoano,classificacao
+2019,f1,Campinense,PB,wiki:Campinense Clube,classificacao
+2019,f3,Ceará,CE,wiki:Ceará Sporting Club,classificacao
+2019,f1,Central,PE,wiki:Central Sport Club,classificacao
+2019,f4,Chapecoense,SC,wiki:Associação Chapecoense de Futebol,classificacao
+2019,oitavas,Corinthians,SP,wiki:Sport Club Corinthians Paulista,classificacao
+2019,f1,Coritiba,PR,wiki:Coritiba Foot Ball Club,classificacao
+2019,f1,Corumbaense,MS,wiki:Corumbaense Futebol Clube,classificacao
+2019,f3,Criciúma,SC,wiki:Criciúma Esporte Clube,classificacao
+2019,semi,Cruzeiro,MG,wiki:Cruzeiro Esporte Clube,classificacao
+2019,f2,Cuiabá,MT,wiki:Cuiabá Esporte Clube,classificacao
+2019,f1,Fast Clube,AM,wiki:Nacional Fast Clube,classificacao
+2019,f1,Ferroviário,CE,wiki:Ferroviário Atlético Clube (Ceará),classificacao
+2019,f2,Figueirense,SC,wiki:Figueirense Futebol Clube,classificacao
+2019,quartas,Flamengo,RJ,wiki:Clube de Regatas do Flamengo,classificacao
+2019,oitavas,Fluminense,RJ,wiki:Fluminense Football Club,classificacao
+2019,oitavas,Fortaleza,CE,wiki:Fortaleza Esporte Clube,classificacao
+2019,f2,Foz do Iguaçu,PR,wiki:Foz do Iguaçu Futebol Clube,classificacao
+2019,f1,Galvez,AC,wiki:Galvez Esporte Clube,classificacao
+2019,f2,Goiás,GO,wiki:Goiás Esporte Clube,classificacao
+2019,semi,Grêmio,RS,wiki:Grêmio Foot-Ball Porto Alegrense,classificacao
+2019,f1,Guarani,SP,wiki:Guarani Futebol Clube,classificacao
+2019,f1,Imperatriz,MA,wiki:Sociedade Imperatriz de Desportos,classificacao
+2019,vice,Internacional,RS,wiki:Sport Club Internacional,classificacao
+2019,f1,Itabaiana,SE,wiki:Associação Olímpica de Itabaiana,classificacao
+2019,f1,Joinville,SC,wiki:Joinville Esporte Clube,classificacao
+2019,f1,Juazeirense,BA,wiki:Sociedade Desportiva Juazeirense,classificacao
+2019,oitavas,Juventude,RS,wiki:Esporte Clube Juventude,classificacao
+2019,f4,Londrina,PR,wiki:Londrina Esporte Clube,classificacao
+2019,f3,Luverdense,MT,wiki:Luverdense Esporte Clube,classificacao
+2019,f1,Manaus,AM,wiki:Manaus Futebol Clube,classificacao
+2019,f2,Mixto,MT,wiki:Mixto Esporte Clube,classificacao
+2019,f2,Moto Club,MA,wiki:Moto Club,classificacao
+2019,f2,Náutico,PE,wiki:Clube Náutico Capibaribe,classificacao
+2019,f2,Oeste,SP,wiki:Osasco Sporting,classificacao
+2019,f1,Operário-MS,MS,wiki:Operário Futebol Clube,classificacao
+2019,f1,Palmas,TO,wiki:Palmas Futebol e Regatas,classificacao
+2019,quartas,Palmeiras,SP,wiki:Sociedade Esportiva Palmeiras,classificacao
+2019,f2,Paraná,PR,wiki:Paraná Clube,classificacao
+2019,oitavas,Paysandu,PA,wiki:Paysandu Sport Club,classificacao
+2019,f1,Ponte Preta,SP,wiki:Associação Atlética Ponte Preta,classificacao
+2019,f1,Real Ariquemes,RO,wiki:Real Ariquemes Esporte Clube,classificacao
+2019,f1,Remo,PA,wiki:Clube do Remo,classificacao
+2019,f1,Rio Branco-AC,AC,wiki:Rio Branco Football Club,classificacao
+2019,f1,River-PI,PI,wiki:River Atlético Clube,classificacao
+2019,oitavas,Sampaio Corrêa,MA,wiki:Sampaio Corrêa Futebol Clube,classificacao
+2019,f4,Santa Cruz,PE,wiki:Santa Cruz Futebol Clube,classificacao
+2019,f2,Santa Cruz de Natal,RN,wiki:Santa Cruz Futebol Clube (Natal),classificacao
+2019,oitavas,Santos,SP,wiki:Santos Futebol Clube,classificacao
+2019,f1,Sergipe,SE,wiki:Club Sportivo Sergipe,classificacao
+2019,f2,Serra,ES,wiki:Serra Futebol Clube,classificacao
+2019,f1,Sinop,MT,wiki:Sinop Futebol Clube,classificacao
+2019,f1,Sobradinho,DF,wiki:Sobradinho Esporte Clube,classificacao
+2019,f1,Sport,PE,wiki:Sport Club do Recife,classificacao
+2019,f1,São José-RS,RS,wiki:Esporte Clube São José,classificacao
+2019,oitavas,São Paulo,SP,wiki:São Paulo Futebol Clube,classificacao
+2019,f1,São Raimundo-PA,PA,wiki:São Raimundo Esporte Clube (Pará),classificacao
+2019,f1,São Raimundo-RR,RR,wiki:São Raimundo Esporte Clube (Roraima),classificacao
+2019,f2,Tombense,MG,wiki:Tombense Futebol Clube,classificacao
+2019,f1,Tubarão,SC,wiki:Clube Atlético Tubarão,classificacao
+2019,f1,Tupi,MG,wiki:Tupi Football Club,classificacao
+2019,f2,URT,MG,wiki:União Recreativa dos Trabalhadores,classificacao
+2019,f4,Vasco da Gama,RJ,wiki:Club de Regatas Vasco da Gama,classificacao
+2019,f4,Vila Nova,GO,wiki:Vila Nova Futebol Clube,classificacao
+2019,f1,Vitória,BA,wiki:Esporte Clube Vitória,classificacao
+2019,f1,Votuporanguense,SP,wiki:Clube Atlético Votuporanguense,classificacao
+2019,f2,Ypiranga de Erechim,RS,wiki:Ypiranga Futebol Clube (Erechim),classificacao
+2019,f1,Ypiranga-AP,AP,wiki:Ypiranga Clube,classificacao
+2020,f2,ABC,RN,wiki:ABC Futebol Clube,classificacao
+2020,f3,Afogados,PE,wiki:Afogados da Ingazeira Futebol Clube,classificacao
+2020,f1,Altos,PI,wiki:Associação Atlética de Altos,classificacao
+2020,semi,América Mineiro,MG,wiki:América Futebol Clube (Belo Horizonte),classificacao
+2020,f3,América de Natal,RN,wiki:América Futebol Clube (Rio Grande do Norte),classificacao
+2020,f1,Aquidauanense,MS,wiki:Aquidauanense Futebol Clube,classificacao
+2020,oitavas,Athletico Paranaense,PR,wiki:Club Athletico Paranaense,classificacao
+2020,f1,Atlético Acreano,AC,wiki:Atlético Acreano,classificacao
+2020,oitavas,Atlético Goianiense,GO,wiki:Atlético Clube Goianiense,classificacao
+2020,f2,Atlético Mineiro,MG,wiki:Clube Atlético Mineiro,classificacao
+2020,f1,Atlético de Alagoinhas,BA,wiki:Alagoinhas Atlético Clube,classificacao
+2020,f1,Avaí,SC,wiki:Avaí Futebol Clube,classificacao
+2020,f1,Bahia,BA,wiki:Esporte Clube Bahia,classificacao
+2020,f2,Bahia de Feira,BA,wiki:Associação Desportiva Bahia de Feira,classificacao
+2020,f1,Bangu,RJ,wiki:Bangu Atlético Clube,classificacao
+2020,f1,Barbalha,CE,wiki:Barbalha Futebol Clube,classificacao
+2020,f2,Boa Esporte,MG,wiki:Boa Esporte Clube,classificacao
+2020,f1,Boavista-RJ,RJ,wiki:Boavista Sport Club,classificacao
+2020,oitavas,Botafogo,RJ,wiki:Botafogo de Futebol e Regatas,classificacao
+2020,f2,Botafogo-PB,PB,wiki:Botafogo Futebol Clube (João Pessoa),classificacao
+2020,f1,Bragantino-PA,PA,wiki:Bragantino Clube do Pará,classificacao
+2020,f3,Brasil de Pelotas,RS,wiki:Grêmio Esportivo Brasil,classificacao
+2020,f1,Brasiliense,DF,wiki:Brasiliense Futebol Clube,classificacao
+2020,f4,Brusque,SC,wiki:Brusque Futebol Clube,classificacao
+2020,f4,CRB,AL,wiki:Clube de Regatas Brasil,classificacao
+2020,f1,CSA,AL,wiki:Centro Sportivo Alagoano,classificacao
+2020,f1,Campinense,PB,wiki:Campinense Clube,classificacao
+2020,f1,Caucaia,CE,wiki:Caucaia Esporte Clube,classificacao
+2020,f1,Caxias,RS,wiki:Sociedade Esportiva e Recreativa Caxias do Sul,classificacao
+2020,quartas,Ceará,CE,wiki:Ceará Sporting Club,classificacao
+2020,f2,Chapecoense,SC,wiki:Associação Chapecoense de Futebol,classificacao
+2020,oitavas,Corinthians,SP,wiki:Sport Club Corinthians Paulista,classificacao
+2020,f1,Coritiba,PR,wiki:Coritiba Foot Ball Club,classificacao
+2020,f1,Coruripe,AL,wiki:Associação Atlética Coruripe,classificacao
+2020,f1,Criciúma,SC,wiki:Criciúma Esporte Clube,classificacao
+2020,f3,Cruzeiro,MG,wiki:Cruzeiro Esporte Clube,classificacao
+2020,quartas,Cuiabá,MT,wiki:Cuiabá Esporte Clube,classificacao
+2020,f1,Fast Clube,AM,wiki:Nacional Fast Clube,classificacao
+2020,f3,Ferroviária,SP,wiki:Associação Ferroviária de Esportes,classificacao
+2020,f3,Figueirense,SC,wiki:Figueirense Futebol Clube,classificacao
+2020,quartas,Flamengo,RJ,wiki:Clube de Regatas do Flamengo,classificacao
+2020,f4,Fluminense,RJ,wiki:Fluminense Football Club,classificacao
+2020,oitavas,Fortaleza,CE,wiki:Fortaleza Esporte Clube,classificacao
+2020,f1,Freipaulistano,SE,wiki:Associação Desportiva Freipaulistano,classificacao
+2020,f1,Galvez,AC,wiki:Galvez Esporte Clube,classificacao
+2020,f1,Gama,DF,wiki:Sociedade Esportiva do Gama,classificacao
+2020,f3,Goiás,GO,wiki:Goiás Esporte Clube,classificacao
+2020,vice,Grêmio,RS,wiki:Grêmio Foot-Ball Porto Alegrense,classificacao
+2020,f1,Imperatriz,MA,wiki:Sociedade Imperatriz de Desportos,classificacao
+2020,f1,Independente-PA,PA,wiki:Independente Atlético Clube,classificacao
+2020,quartas,Internacional,RS,wiki:Sport Club Internacional,classificacao
+2020,oitavas,Juventude,RS,wiki:Esporte Clube Juventude,classificacao
+2020,f2,Lagarto,SE,wiki:Lagarto Futebol Clube,classificacao
+2020,f1,Londrina,PR,wiki:Londrina Esporte Clube,classificacao
+2020,f1,Luverdense,MT,wiki:Luverdense Esporte Clube,classificacao
+2020,f2,Manaus,AM,wiki:Manaus Futebol Clube,classificacao
+2020,f1,Moto Club,MA,wiki:Moto Club,classificacao
+2020,f1,Novo Hamburgo,RS,wiki:Esporte Clube Novo Hamburgo,classificacao
+2020,f1,Novorizontino,SP,wiki:Grêmio Novorizontino,classificacao
+2020,f2,Náutico,PE,wiki:Clube Náutico Capibaribe,classificacao
+2020,f2,Oeste,SP,wiki:Osasco Sporting,classificacao
+2020,f1,Operário VG,MT,wiki:Clube Esportivo Operário Várzea-Grandense,classificacao
+2020,f2,Operário-PR,PR,wiki:Operário Ferroviário Esporte Clube,classificacao
+2020,f1,Palmas,TO,wiki:Palmas Futebol e Regatas,classificacao
+2020,campeao,Palmeiras,SP,wiki:Sociedade Esportiva Palmeiras,classificacao
+2020,f3,Paraná,PR,wiki:Paraná Clube,classificacao
+2020,f2,Paysandu,PA,wiki:Paysandu Sport Club,classificacao
+2020,f4,Ponte Preta,SP,wiki:Associação Atlética Ponte Preta,classificacao
+2020,oitavas,Red Bull Bragantino,SP,wiki:Red Bull Bragantino,classificacao
+2020,f2,Remo,PA,wiki:Clube do Remo,classificacao
+2020,f2,River-PI,PI,wiki:River Atlético Clube,classificacao
+2020,f1,Sampaio Corrêa,MA,wiki:Sampaio Corrêa Futebol Clube,classificacao
+2020,f2,Santa Cruz,PE,wiki:Santa Cruz Futebol Clube,classificacao
+2020,f2,Santo André,SP,wiki:Esporte Clube Santo André,classificacao
+2020,oitavas,Santos,SP,wiki:Santos Futebol Clube,classificacao
+2020,f1,Santos-AP,AP,wiki:Santos Futebol Clube (Macapá),classificacao
+2020,f1,Sport,PE,wiki:Sport Club do Recife,classificacao
+2020,f3,São José-RS,RS,wiki:Esporte Clube São José,classificacao
+2020,f1,São Luiz,RS,wiki:Esporte Clube São Luiz,classificacao
+2020,semi,São Paulo,SP,wiki:São Paulo Futebol Clube,classificacao
+2020,f1,São Raimundo-RR,RR,wiki:São Raimundo Esporte Clube (Roraima),classificacao
+2020,f1,Toledo,PR,wiki:Toledo Esporte Clube,classificacao
+2020,f1,União Rondonópolis,MT,wiki:União Esporte Clube,classificacao
+2020,f4,Vasco da Gama,RJ,wiki:Club de Regatas Vasco da Gama,classificacao
+2020,f2,Vila Nova,GO,wiki:Vila Nova Futebol Clube,classificacao
+2020,f1,Vilhenense,RO,wiki:Vilhenense Esportivo Clube,classificacao
+2020,f3,Vitória,BA,wiki:Esporte Clube Vitória,classificacao
+2020,f2,Vitória-ES,ES,wiki:Vitória Futebol Clube (Brasil),classificacao
+2020,f1,Volta Redonda,RJ,wiki:Volta Redonda Futebol Clube,classificacao
+2020,f2,XV de Piracicaba,SP,wiki:Esporte Clube XV de Novembro (Piracicaba),classificacao
+2020,f2,Águia Negra,MS,wiki:Esporte Clube Águia Negra,classificacao
+2021,f3,4 de Julho,PI,wiki:4 de Julho Esporte Clube,classificacao
+2021,oitavas,ABC,RN,wiki:ABC Futebol Clube,classificacao
+2021,f3,América Mineiro,MG,wiki:América Futebol Clube (Belo Horizonte),classificacao
+2021,f2,América de Natal,RN,wiki:América Futebol Clube (Rio Grande do Norte),classificacao
+2021,vice,Athletico Paranaense,PR,wiki:Club Athletico Paranaense,classificacao
+2021,f1,Atlético Acreano,AC,wiki:Atlético Acreano,classificacao
+2021,oitavas,Atlético Goianiense,GO,wiki:Atlético Clube Goianiense,classificacao
+2021,campeao,Atlético Mineiro,MG,wiki:Clube Atlético Mineiro,classificacao
+2021,f1,Atlético de Alagoinhas,BA,wiki:Alagoinhas Atlético Clube,classificacao
+2021,f3,Avaí,SC,wiki:Avaí Futebol Clube,classificacao
+2021,oitavas,Bahia,BA,wiki:Esporte Clube Bahia,classificacao
+2021,f3,Boavista-RJ,RJ,wiki:Boavista Sport Club,classificacao
+2021,f2,Botafogo,RJ,wiki:Botafogo de Futebol e Regatas,classificacao
+2021,f3,Brasiliense,DF,wiki:Brasiliense Futebol Clube,classificacao
+2021,f1,Brusque,SC,wiki:Brusque Futebol Clube,classificacao
+2021,oitavas,CRB,AL,wiki:Clube de Regatas Brasil,classificacao
+2021,f2,CSA,AL,wiki:Centro Sportivo Alagoano,classificacao
+2021,f1,Caldense,MG,wiki:Associação Atlética Caldense,classificacao
+2021,f1,Campinense,PB,wiki:Campinense Clube,classificacao
+2021,f1,Castanhal,PA,wiki:Castanhal Esporte Clube,classificacao
+2021,f1,Caxias,RS,wiki:Sociedade Esportiva e Recreativa Caxias do Sul,classificacao
+2021,f3,Ceará,CE,wiki:Ceará Sporting Club,classificacao
+2021,f3,Chapecoense,SC,wiki:Associação Chapecoense de Futebol,classificacao
+2021,f3,Cianorte,PR,wiki:Cianorte Futebol Clube,classificacao
+2021,f1,Confiança,SE,wiki:Associação Desportiva Confiança,classificacao
+2021,f3,Corinthians,SP,wiki:Sport Club Corinthians Paulista,classificacao
+2021,f3,Coritiba,PR,wiki:Coritiba Foot Ball Club,classificacao
+2021,oitavas,Criciúma,SC,wiki:Criciúma Esporte Clube,classificacao
+2021,f3,Cruzeiro,MG,wiki:Cruzeiro Esporte Clube,classificacao
+2021,f2,Cuiabá,MT,wiki:Cuiabá Esporte Clube,classificacao
+2021,f1,Esportivo,RS,wiki:Clube Esportivo Bento Gonçalves,classificacao
+2021,f2,FC Cascavel,PR,wiki:Futebol Clube Cascavel,classificacao
+2021,f2,Ferroviário,CE,wiki:Ferroviário Atlético Clube (Ceará),classificacao
+2021,f1,Figueirense,SC,wiki:Figueirense Futebol Clube,classificacao
+2021,semi,Flamengo,RJ,wiki:Clube de Regatas do Flamengo,classificacao
+2021,quartas,Fluminense,RJ,wiki:Fluminense Football Club,classificacao
+2021,semi,Fortaleza,CE,wiki:Fortaleza Esporte Clube,classificacao
+2021,f1,Galvez,AC,wiki:Galvez Esporte Clube,classificacao
+2021,f1,Gama,DF,wiki:Sociedade Esportiva do Gama,classificacao
+2021,f1,Goianésia,GO,wiki:Goianésia Esporte Clube,classificacao
+2021,f1,Goiás,GO,wiki:Goiás Esporte Clube,classificacao
+2021,quartas,Grêmio,RS,wiki:Grêmio Foot-Ball Porto Alegrense,classificacao
+2021,f1,Guarany de Sobral,CE,wiki:Guarany Sporting Club,classificacao
+2021,f3,Internacional,RS,wiki:Sport Club Internacional,classificacao
+2021,f1,Jaraguá,GO,wiki:Jaraguá Esporte Clube,classificacao
+2021,f2,Joinville,SC,wiki:Joinville Esporte Clube,classificacao
+2021,oitavas,Juazeirense,BA,wiki:Sociedade Desportiva Juazeirense,classificacao
+2021,f2,Juventude,RS,wiki:Esporte Clube Juventude,classificacao
+2021,f1,Juventude Samas,MA,wiki:Sociedade Esportiva Juventude,classificacao
+2021,f2,Luverdense,MT,wiki:Luverdense Esporte Clube,classificacao
+2021,f1,Madureira,RJ,wiki:Madureira Esporte Clube,classificacao
+2021,f2,Manaus,AM,wiki:Manaus Futebol Clube,classificacao
+2021,f1,Marília,SP,wiki:Marília Atlético Clube,classificacao
+2021,f1,Mirassol,SP,wiki:Mirassol Futebol Clube,classificacao
+2021,f1,Moto Club,MA,wiki:Moto Club,classificacao
+2021,f1,Murici,AL,wiki:Murici Futebol Clube,classificacao
+2021,f1,Nova Mutum,MT,wiki:Nova Mutum Esporte Clube,classificacao
+2021,f2,Operário-PR,PR,wiki:Operário Ferroviário Esporte Clube,classificacao
+2021,f1,Palmas,TO,wiki:Palmas Futebol e Regatas,classificacao
+2021,f3,Palmeiras,SP,wiki:Sociedade Esportiva Palmeiras,classificacao
+2021,f1,Paraná,PR,wiki:Paraná Clube,classificacao
+2021,f2,Paysandu,PA,wiki:Paysandu Sport Club,classificacao
+2021,f1,Penarol,AM,wiki:Penarol Atlético Clube,classificacao
+2021,f2,Picos,PI,wiki:Sociedade Esportiva de Picos,classificacao
+2021,f2,Ponte Preta,SP,wiki:Associação Atlética Ponte Preta,classificacao
+2021,f1,Porto Velho,RO,wiki:Porto Velho Esporte Clube,classificacao
+2021,f1,Real Brasília,DF,wiki:Real Brasília Futebol Clube,classificacao
+2021,f3,Red Bull Bragantino,SP,wiki:Red Bull Bragantino,classificacao
+2021,f3,Remo,PA,wiki:Clube do Remo,classificacao
+2021,f2,Retrô,PE,wiki:Retrô Futebol Clube Brasil,classificacao
+2021,f1,Rio Branco VN,ES,wiki:Rio Branco Futebol Clube,classificacao
+2021,f2,Rio Branco-ES,ES,wiki:Rio Branco Atlético Clube,classificacao
+2021,f1,Salgueiro,PE,wiki:Salgueiro Atlético Clube,classificacao
+2021,f1,Sampaio Corrêa,MA,wiki:Sampaio Corrêa Futebol Clube,classificacao
+2021,f2,Santa Cruz,PE,wiki:Santa Cruz Futebol Clube,classificacao
+2021,f1,Santa Cruz-RS,RS,wiki:Futebol Clube Santa Cruz,classificacao
+2021,quartas,Santos,SP,wiki:Santos Futebol Clube,classificacao
+2021,f1,Sergipe,SE,wiki:Club Sportivo Sergipe,classificacao
+2021,f1,Sport,PE,wiki:Sport Club do Recife,classificacao
+2021,quartas,São Paulo,SP,wiki:São Paulo Futebol Clube,classificacao
+2021,f1,São Raimundo-RR,RR,wiki:São Raimundo Esporte Clube (Roraima),classificacao
+2021,f2,Tombense,MG,wiki:Tombense Futebol Clube,classificacao
+2021,f1,Treze,PB,wiki:Treze Futebol Clube,classificacao
+2021,f1,Uberlândia,MG,wiki:Uberlândia Esporte Clube,classificacao
+2021,f1,União Rondonópolis,MT,wiki:União Esporte Clube,classificacao
+2021,oitavas,Vasco da Gama,RJ,wiki:Club de Regatas Vasco da Gama,classificacao
+2021,f3,Vila Nova,GO,wiki:Vila Nova Futebol Clube,classificacao
+2021,oitavas,Vitória,BA,wiki:Esporte Clube Vitória,classificacao
+2021,f2,Volta Redonda,RJ,wiki:Volta Redonda Futebol Clube,classificacao
+2021,f2,Ypiranga de Erechim,RS,wiki:Ypiranga Futebol Clube (Erechim),classificacao
+2021,f1,Ypiranga-AP,AP,wiki:Ypiranga Clube,classificacao
+2021,f1,Águia Negra,MS,wiki:Esporte Clube Águia Negra,classificacao
+2022,f2,ABC,RN,wiki:ABC Futebol Clube,classificacao
+2022,f1,ASA,AL,wiki:Agremiação Sportiva Arapiraquense,classificacao
+2022,f3,Altos,PI,wiki:Associação Atlética de Altos,classificacao
+2022,quartas,América Mineiro,MG,wiki:América Futebol Clube (Belo Horizonte),classificacao
+2022,quartas,Athletico Paranaense,PR,wiki:Club Athletico Paranaense,classificacao
+2022,quartas,Atlético Goianiense,GO,wiki:Atlético Clube Goianiense,classificacao
+2022,oitavas,Atlético Mineiro,MG,wiki:Clube Atlético Mineiro,classificacao
+2022,f1,Atlético de Alagoinhas,BA,wiki:Alagoinhas Atlético Clube,classificacao
+2022,f2,Avaí,SC,wiki:Avaí Futebol Clube,classificacao
+2022,f3,Azuriz,PR,wiki:Azuriz Futebol Clube,classificacao
+2022,oitavas,Bahia,BA,wiki:Esporte Clube Bahia,classificacao
+2022,f1,Bahia de Feira,BA,wiki:Associação Desportiva Bahia de Feira,classificacao
+2022,oitavas,Botafogo,RJ,wiki:Botafogo de Futebol e Regatas,classificacao
+2022,f1,Botafogo-SP,SP,wiki:Botafogo Futebol Clube (Ribeirão Preto),classificacao
+2022,f1,Brasil de Pelotas,RS,wiki:Grêmio Esportivo Brasil,classificacao
+2022,f3,Brasiliense,DF,wiki:Brasiliense Futebol Clube,classificacao
+2022,f1,CRB,AL,wiki:Clube de Regatas Brasil,classificacao
+2022,f3,CSA,AL,wiki:Centro Sportivo Alagoano,classificacao
+2022,f1,Campinense,PB,wiki:Campinense Clube,classificacao
+2022,f1,Castanhal,PA,wiki:Castanhal Esporte Clube,classificacao
+2022,oitavas,Ceará,CE,wiki:Ceará Sporting Club,classificacao
+2022,f3,Ceilândia,DF,wiki:Ceilândia Esporte Clube,classificacao
+2022,f1,Chapecoense,SC,wiki:Associação Chapecoense de Futebol,classificacao
+2022,vice,Corinthians,SP,wiki:Sport Club Corinthians Paulista,classificacao
+2022,f3,Coritiba,PR,wiki:Coritiba Foot Ball Club,classificacao
+2022,f1,Costa Rica,MS,wiki:Costa Rica Esporte Clube,classificacao
+2022,f2,Criciúma,SC,wiki:Criciúma Esporte Clube,classificacao
+2022,oitavas,Cruzeiro,MG,wiki:Cruzeiro Esporte Clube,classificacao
+2022,f3,Cuiabá,MT,wiki:Cuiabá Esporte Clube,classificacao
+2022,f2,FC Cascavel,PR,wiki:Futebol Clube Cascavel,classificacao
+2022,f1,Ferroviária,SP,wiki:Associação Ferroviária de Esportes,classificacao
+2022,f1,Ferroviário,CE,wiki:Ferroviário Atlético Clube (Ceará),classificacao
+2022,f2,Figueirense,SC,wiki:Figueirense Futebol Clube,classificacao
+2022,campeao,Flamengo,RJ,wiki:Clube de Regatas do Flamengo,classificacao
+2022,semi,Fluminense,RJ,wiki:Fluminense Football Club,classificacao
+2022,f2,Fluminense-PI,PI,wiki:Fluminense Esporte Clube,classificacao
+2022,quartas,Fortaleza,CE,wiki:Fortaleza Esporte Clube,classificacao
+2022,f2,Globo,RN,wiki:Globo Futebol Clube,classificacao
+2022,f2,Glória,RS,wiki:Grêmio Esportivo Glória,classificacao
+2022,oitavas,Goiás,GO,wiki:Goiás Esporte Clube,classificacao
+2022,f1,Grêmio,RS,wiki:Grêmio Foot-Ball Porto Alegrense,classificacao
+2022,f1,Grêmio Anápolis,GO,wiki:Grêmio Esportivo Anápolis,classificacao
+2022,f2,Guarani,SP,wiki:Guarani Futebol Clube,classificacao
+2022,f1,Humaitá,AC,wiki:Sport Clube Humaitá,classificacao
+2022,f1,Icasa,CE,wiki:Associação Desportiva Recreativa Cultural Icasa,classificacao
+2022,f1,Internacional,RS,wiki:Sport Club Internacional,classificacao
+2022,f3,Juazeirense,BA,wiki:Sociedade Desportiva Juazeirense,classificacao
+2022,f3,Juventude,RS,wiki:Esporte Clube Juventude,classificacao
+2022,f1,Lagarto,SE,wiki:Lagarto Futebol Clube,classificacao
+2022,f1,Londrina,PR,wiki:Londrina Esporte Clube,classificacao
+2022,f2,Manaus,AM,wiki:Manaus Futebol Clube,classificacao
+2022,f1,Maricá,RJ,wiki:Maricá Futebol Clube,classificacao
+2022,f2,Mirassol,SP,wiki:Mirassol Futebol Clube,classificacao
+2022,f2,Moto Club,MA,wiki:Moto Club,classificacao
+2022,f1,Nova Iguaçu,RJ,wiki:Nova Iguaçu Futebol Clube,classificacao
+2022,f2,Nova Venécia,ES,wiki:Nova Venécia Futebol Clube,classificacao
+2022,f1,Novorizontino,SP,wiki:Grêmio Novorizontino,classificacao
+2022,f1,Náutico,PE,wiki:Clube Náutico Capibaribe,classificacao
+2022,f1,Oeste,SP,wiki:Osasco Sporting,classificacao
+2022,f1,Operário VG,MT,wiki:Clube Esportivo Operário Várzea-Grandense,classificacao
+2022,f1,Operário-PR,PR,wiki:Operário Ferroviário Esporte Clube,classificacao
+2022,oitavas,Palmeiras,SP,wiki:Sociedade Esportiva Palmeiras,classificacao
+2022,f1,Paraná,PR,wiki:Paraná Clube,classificacao
+2022,f2,Paysandu,PA,wiki:Paysandu Sport Club,classificacao
+2022,f1,Ponte Preta,SP,wiki:Associação Atlética Ponte Preta,classificacao
+2022,f1,Porto Velho,RO,wiki:Porto Velho Esporte Clube,classificacao
+2022,f3,Portuguesa-RJ,RJ,wiki:Associação Atlética Portuguesa (Rio de Janeiro),classificacao
+2022,f2,Pouso Alegre,MG,wiki:Pouso Alegre Futebol Clube,classificacao
+2022,f2,Real Noroeste,ES,wiki:Real Noroeste Capixaba Futebol Clube,classificacao
+2022,f3,Red Bull Bragantino,SP,wiki:Red Bull Bragantino,classificacao
+2022,f3,Remo,PA,wiki:Clube do Remo,classificacao
+2022,f1,Rio Branco-AC,AC,wiki:Rio Branco Football Club,classificacao
+2022,f1,Salgueiro,PE,wiki:Salgueiro Atlético Clube,classificacao
+2022,f2,Sampaio Corrêa,MA,wiki:Sampaio Corrêa Futebol Clube,classificacao
+2022,oitavas,Santos,SP,wiki:Santos Futebol Clube,classificacao
+2022,f1,Sergipe,SE,wiki:Club Sportivo Sergipe,classificacao
+2022,f1,Sousa,PB,wiki:Sousa Esporte Clube,classificacao
+2022,f1,Sport,PE,wiki:Sport Club do Recife,classificacao
+2022,semi,São Paulo,SP,wiki:São Paulo Futebol Clube,classificacao
+2022,f1,São Raimundo-AM,AM,wiki:São Raimundo Esporte Clube (Amazonas),classificacao
+2022,f1,São Raimundo-RR,RR,wiki:São Raimundo Esporte Clube (Roraima),classificacao
+2022,f3,Tocantinópolis,TO,wiki:Tocantinópolis Esporte Clube,classificacao
+2022,f3,Tombense,MG,wiki:Tombense Futebol Clube,classificacao
+2022,f1,Trem,AP,wiki:Trem Desportivo Clube,classificacao
+2022,f2,Tuna Luso,PA,wiki:Tuna Luso Brasileira,classificacao
+2022,f2,Tuntum,MA,wiki:Tuntum Esporte Clube,classificacao
+2022,f1,URT,MG,wiki:União Recreativa dos Trabalhadores,classificacao
+2022,f1,União Rondonópolis,MT,wiki:União Esporte Clube,classificacao
+2022,f2,Vasco da Gama,RJ,wiki:Club de Regatas Vasco da Gama,classificacao
+2022,f3,Vila Nova,GO,wiki:Vila Nova Futebol Clube,classificacao
+2022,f3,Vitória,BA,wiki:Esporte Clube Vitória,classificacao
+2022,f1,Volta Redonda,RJ,wiki:Volta Redonda Futebol Clube,classificacao
+2023,f3,ABC,RN,wiki:ABC Futebol Clube,classificacao
+2023,f1,ASA,AL,wiki:Agremiação Sportiva Arapiraquense,classificacao
+2023,quartas,América Mineiro,MG,wiki:América Futebol Clube (Belo Horizonte),classificacao
+2023,f1,América de Natal,RN,wiki:América Futebol Clube (Rio Grande do Norte),classificacao
+2023,f1,Athletic,MG,wiki:Athletic Club (Minas Gerais),classificacao
+2023,quartas,Athletico Paranaense,PR,wiki:Club Athletico Paranaense,classificacao
+2023,f2,Atlético Goianiense,GO,wiki:Atlético Clube Goianiense,classificacao
+2023,oitavas,Atlético Mineiro,MG,wiki:Clube Atlético Mineiro,classificacao
+2023,f1,Atlético de Alagoinhas,BA,wiki:Alagoinhas Atlético Clube,classificacao
+2023,f1,Avaí,SC,wiki:Avaí Futebol Clube,classificacao
+2023,quartas,Bahia,BA,wiki:Esporte Clube Bahia,classificacao
+2023,f1,Bahia de Feira,BA,wiki:Associação Desportiva Bahia de Feira,classificacao
+2023,oitavas,Botafogo,RJ,wiki:Botafogo de Futebol e Regatas,classificacao
+2023,f1,Botafogo-PB,PB,wiki:Botafogo Futebol Clube (João Pessoa),classificacao
+2023,f3,Botafogo-SP,SP,wiki:Botafogo Futebol Clube (Ribeirão Preto),classificacao
+2023,f3,Brasil de Pelotas,RS,wiki:Grêmio Esportivo Brasil,classificacao
+2023,f2,Brasiliense,DF,wiki:Brasiliense Futebol Clube,classificacao
+2023,f2,Brusque,SC,wiki:Brusque Futebol Clube,classificacao
+2023,f3,CRB,AL,wiki:Clube de Regatas Brasil,classificacao
+2023,f3,CSA,AL,wiki:Centro Sportivo Alagoano,classificacao
+2023,f1,Caldense,MG,wiki:Associação Atlética Caldense,classificacao
+2023,f2,Camboriú,SC,wiki:Camboriú Futebol Clube,classificacao
+2023,f1,Campinense,PB,wiki:Campinense Clube,classificacao
+2023,f1,Caucaia,CE,wiki:Caucaia Esporte Clube,classificacao
+2023,f2,Ceará,CE,wiki:Ceará Sporting Club,classificacao
+2023,f1,Ceilândia,DF,wiki:Ceilândia Esporte Clube,classificacao
+2023,f1,Chapecoense,SC,wiki:Associação Chapecoense de Futebol,classificacao
+2023,f1,Cordino,MA,wiki:Cordino Esporte Clube,classificacao
+2023,semi,Corinthians,SP,wiki:Sport Club Corinthians Paulista,classificacao
+2023,f3,Coritiba,PR,wiki:Coritiba Foot Ball Club,classificacao
+2023,f2,Criciúma,SC,wiki:Criciúma Esporte Clube,classificacao
+2023,oitavas,Cruzeiro,MG,wiki:Cruzeiro Esporte Clube,classificacao
+2023,f1,Cuiabá,MT,wiki:Cuiabá Esporte Clube,classificacao
+2023,f1,Democrata GV,MG,wiki:Esporte Clube Democrata,classificacao
+2023,f1,Falcon,SE,wiki:Falcon Futebol Clube,classificacao
+2023,f2,Ferroviário,CE,wiki:Ferroviário Atlético Clube (Ceará),classificacao
+2023,vice,Flamengo,RJ,wiki:Clube de Regatas do Flamengo,classificacao
+2023,oitavas,Fluminense,RJ,wiki:Fluminense Football Club,classificacao
+2023,f1,Fluminense-PI,PI,wiki:Fluminense Esporte Clube,classificacao
+2023,oitavas,Fortaleza,CE,wiki:Fortaleza Esporte Clube,classificacao
+2023,f2,Goiás,GO,wiki:Goiás Esporte Clube,classificacao
+2023,semi,Grêmio,RS,wiki:Grêmio Foot-Ball Porto Alegrense,classificacao
+2023,f1,Humaitá,AC,wiki:Sport Clube Humaitá,classificacao
+2023,f2,Iguatu,CE,wiki:Associação Desportiva Iguatu,classificacao
+2023,oitavas,Internacional,RS,wiki:Sport Club Internacional,classificacao
+2023,f3,Ituano,SP,wiki:Ituano Futebol Clube,classificacao
+2023,f1,Jacuipense,BA,wiki:Esporte Clube Jacuipense,classificacao
+2023,f1,Juventude,RS,wiki:Esporte Clube Juventude,classificacao
+2023,f1,Londrina,PR,wiki:Londrina Esporte Clube,classificacao
+2023,f1,Manaus,AM,wiki:Manaus Futebol Clube,classificacao
+2023,f2,Marcílio Dias,SC,wiki:Clube Náutico Marcílio Dias,classificacao
+2023,f3,Maringá,PR,wiki:Maringá Futebol Clube (2010),classificacao
+2023,f1,Marília,SP,wiki:Marília Atlético Clube,classificacao
+2023,f3,Nova Iguaçu,RJ,wiki:Nova Iguaçu Futebol Clube,classificacao
+2023,f2,Nova Mutum,MT,wiki:Nova Mutum Esporte Clube,classificacao
+2023,f3,Náutico,PE,wiki:Clube Náutico Capibaribe,classificacao
+2023,f2,Operário-MS,MS,wiki:Operário Futebol Clube,classificacao
+2023,f1,Operário-PR,PR,wiki:Operário Ferroviário Esporte Clube,classificacao
+2023,quartas,Palmeiras,SP,wiki:Sociedade Esportiva Palmeiras,classificacao
+2023,f1,Parnahyba,PI,wiki:Parnahyba Sport Club,classificacao
+2023,f3,Paysandu,PA,wiki:Paysandu Sport Club,classificacao
+2023,f2,Ponte Preta,SP,wiki:Associação Atlética Ponte Preta,classificacao
+2023,f1,Princesa do Solimões,AM,wiki:Princesa do Solimões Esporte Clube,classificacao
+2023,f1,Real Ariquemes,RO,wiki:Real Ariquemes Esporte Clube,classificacao
+2023,f1,Real Noroeste,ES,wiki:Real Noroeste Capixaba Futebol Clube,classificacao
+2023,f2,Red Bull Bragantino,SP,wiki:Red Bull Bragantino,classificacao
+2023,f3,Remo,PA,wiki:Clube do Remo,classificacao
+2023,f1,Resende,RJ,wiki:Resende Futebol Clube,classificacao
+2023,f2,Retrô,PE,wiki:Retrô Futebol Clube Brasil,classificacao
+2023,f1,Sampaio Corrêa,MA,wiki:Sampaio Corrêa Futebol Clube,classificacao
+2023,f2,Santa Cruz,PE,wiki:Santa Cruz Futebol Clube,classificacao
+2023,oitavas,Santos,SP,wiki:Santos Futebol Clube,classificacao
+2023,f1,Sergipe,SE,wiki:Club Sportivo Sergipe,classificacao
+2023,oitavas,Sport,PE,wiki:Sport Club do Recife,classificacao
+2023,f1,São Bernardo,SP,wiki:São Bernardo Futebol Clube,classificacao
+2023,f1,São Francisco-AC,AC,wiki:São Francisco Futebol Clube (Acre),classificacao
+2023,f2,São Luiz,RS,wiki:Esporte Clube São Luiz,classificacao
+2023,campeao,São Paulo,SP,wiki:São Paulo Futebol Clube,classificacao
+2023,f2,São Raimundo-RR,RR,wiki:São Raimundo Esporte Clube (Roraima),classificacao
+2023,f1,Tocantinópolis,TO,wiki:Tocantinópolis Esporte Clube,classificacao
+2023,f3,Tombense,MG,wiki:Tombense Futebol Clube,classificacao
+2023,f1,Trem,AP,wiki:Trem Desportivo Clube,classificacao
+2023,f1,Tuna Luso,PA,wiki:Tuna Luso Brasileira,classificacao
+2023,f1,Tuntum,MA,wiki:Tuntum Esporte Clube,classificacao
+2023,f1,União Rondonópolis,MT,wiki:União Esporte Clube,classificacao
+2023,f2,Vasco da Gama,RJ,wiki:Club de Regatas Vasco da Gama,classificacao
+2023,f2,Vila Nova,GO,wiki:Vila Nova Futebol Clube,classificacao
+2023,f1,Vitória,BA,wiki:Esporte Clube Vitória,classificacao
+2023,f1,Vitória-ES,ES,wiki:Vitória Futebol Clube (Brasil),classificacao
+2023,f3,Volta Redonda,RJ,wiki:Volta Redonda Futebol Clube,classificacao
+2023,f3,Ypiranga de Erechim,RS,wiki:Ypiranga Futebol Clube (Erechim),classificacao
+2023,f3,Águia de Marabá,PA,wiki:Águia de Marabá Futebol Clube,classificacao
+2024,f2,ABC,RN,wiki:ABC Futebol Clube,classificacao
+2024,f1,ASA,AL,wiki:Agremiação Sportiva Arapiraquense,classificacao
+2024,f3,Amazonas,AM,wiki:Amazonas Futebol Clube,classificacao
+2024,f1,América Mineiro,MG,wiki:América Futebol Clube (Belo Horizonte),classificacao
+2024,f3,América de Natal,RN,wiki:América Futebol Clube (Rio Grande do Norte),classificacao
+2024,f2,Anápolis,GO,wiki:Anápolis Futebol Clube,classificacao
+2024,f1,Aparecidense,GO,wiki:Associação Atlética Aparecidense,classificacao
+2024,f2,Athletic,MG,wiki:Athletic Club (Minas Gerais),classificacao
+2024,quartas,Athletico Paranaense,PR,wiki:Club Athletico Paranaense,classificacao
+2024,oitavas,Atlético Goianiense,GO,wiki:Atlético Clube Goianiense,classificacao
+2024,vice,Atlético Mineiro,MG,wiki:Clube Atlético Mineiro,classificacao
+2024,f1,Audax Rio,RJ,wiki:Audax Rio de Janeiro Esporte Clube,classificacao
+2024,quartas,Bahia,BA,wiki:Esporte Clube Bahia,classificacao
+2024,oitavas,Botafogo,RJ,wiki:Botafogo de Futebol e Regatas,classificacao
+2024,f3,Botafogo-SP,SP,wiki:Botafogo Futebol Clube (Ribeirão Preto),classificacao
+2024,f2,Brasiliense,DF,wiki:Brasiliense Futebol Clube,classificacao
+2024,f3,Brusque,SC,wiki:Brusque Futebol Clube,classificacao
+2024,oitavas,CRB,AL,wiki:Clube de Regatas Brasil,classificacao
+2024,f2,Capital-TO,TO,wiki:Capital Futebol Clube,classificacao
+2024,f2,Caxias,RS,wiki:Sociedade Esportiva e Recreativa Caxias do Sul,classificacao
+2024,f3,Ceará,CE,wiki:Ceará Sporting Club,classificacao
+2024,f1,Cianorte,PR,wiki:Cianorte Futebol Clube,classificacao
+2024,f1,Confiança,SE,wiki:Associação Desportiva Confiança,classificacao
+2024,semi,Corinthians,SP,wiki:Sport Club Corinthians Paulista,classificacao
+2024,f1,Coritiba,PR,wiki:Coritiba Foot Ball Club,classificacao
+2024,f1,Costa Rica,MS,wiki:Costa Rica Esporte Clube,classificacao
+2024,f3,Criciúma,SC,wiki:Criciúma Esporte Clube,classificacao
+2024,f1,Cruzeiro,MG,wiki:Cruzeiro Esporte Clube,classificacao
+2024,f3,Cuiabá,MT,wiki:Cuiabá Esporte Clube,classificacao
+2024,f1,FC Cascavel,PR,wiki:Futebol Clube Cascavel,classificacao
+2024,f2,Ferroviário,CE,wiki:Ferroviário Atlético Clube (Ceará),classificacao
+2024,campeao,Flamengo,RJ,wiki:Clube de Regatas do Flamengo,classificacao
+2024,oitavas,Fluminense,RJ,wiki:Fluminense Football Club,classificacao
+2024,f1,Fluminense-PI,PI,wiki:Fluminense Esporte Clube,classificacao
+2024,f3,Fortaleza,CE,wiki:Fortaleza Esporte Clube,classificacao
+2024,f1,GAS,RR,wiki:Grêmio Atlético Sampaio,classificacao
+2024,oitavas,Goiás,GO,wiki:Goiás Esporte Clube,classificacao
+2024,oitavas,Grêmio,RS,wiki:Grêmio Foot-Ball Porto Alegrense,classificacao
+2024,f1,Humaitá,AC,wiki:Sport Clube Humaitá,classificacao
+2024,f1,Iguatu,CE,wiki:Associação Desportiva Iguatu,classificacao
+2024,f1,Independente-AP,AP,wiki:Independente Esporte Clube,classificacao
+2024,f3,Internacional,RS,wiki:Sport Club Internacional,classificacao
+2024,f1,Itabaiana,SE,wiki:Associação Olímpica de Itabaiana,classificacao
+2024,f1,Itabuna,BA,wiki:Itabuna Esporte Clube,classificacao
+2024,f1,Ituano,SP,wiki:Ituano Futebol Clube,classificacao
+2024,f1,Jacuipense,BA,wiki:Esporte Clube Jacuipense,classificacao
+2024,f1,Ji-Paraná,RO,wiki:Ji-Paraná Futebol Clube,classificacao
+2024,quartas,Juventude,RS,wiki:Esporte Clube Juventude,classificacao
+2024,f1,Manauara,AM,wiki:Manauara Esporte Clube,classificacao
+2024,f1,Maranhão,MA,wiki:Maranhão Atlético Clube,classificacao
+2024,f1,Marcílio Dias,SC,wiki:Clube Náutico Marcílio Dias,classificacao
+2024,f2,Maringá,PR,wiki:Maringá Futebol Clube (2010),classificacao
+2024,f1,Moto Club,MA,wiki:Moto Club,classificacao
+2024,f2,Murici,AL,wiki:Murici Futebol Clube,classificacao
+2024,f2,Nova Iguaçu,RJ,wiki:Nova Iguaçu Futebol Clube,classificacao
+2024,f1,Nova Venécia,ES,wiki:Nova Venécia Futebol Clube,classificacao
+2024,f1,Olaria,RJ,wiki:Olaria Atlético Clube,classificacao
+2024,f1,Operário VG,MT,wiki:Clube Esportivo Operário Várzea-Grandense,classificacao
+2024,f1,Operário-MS,MS,wiki:Operário Futebol Clube,classificacao
+2024,f3,Operário-PR,PR,wiki:Operário Ferroviário Esporte Clube,classificacao
+2024,oitavas,Palmeiras,SP,wiki:Sociedade Esportiva Palmeiras,classificacao
+2024,f2,Paysandu,PA,wiki:Paysandu Sport Club,classificacao
+2024,f2,Petrolina,PE,wiki:Petrolina Social Futebol Clube,classificacao
+2024,f2,Porto Velho,RO,wiki:Porto Velho Esporte Clube,classificacao
+2024,f1,Portuguesa Santista,SP,wiki:Associação Atlética Portuguesa,classificacao
+2024,f2,Portuguesa-RJ,RJ,wiki:Associação Atlética Portuguesa (Rio de Janeiro),classificacao
+2024,f2,Real Brasília,DF,wiki:Real Brasília Futebol Clube,classificacao
+2024,f1,Real Noroeste,ES,wiki:Real Noroeste Capixaba Futebol Clube,classificacao
+2024,oitavas,Red Bull Bragantino,SP,wiki:Red Bull Bragantino,classificacao
+2024,f1,Remo,PA,wiki:Clube do Remo,classificacao
+2024,f2,Retrô,PE,wiki:Retrô Futebol Clube Brasil,classificacao
+2024,f1,Rio Branco-AC,AC,wiki:Rio Branco Football Club,classificacao
+2024,f1,River-PI,PI,wiki:River Atlético Clube,classificacao
+2024,f3,Sampaio Corrêa,MA,wiki:Sampaio Corrêa Futebol Clube,classificacao
+2024,f3,Sousa,PB,wiki:Sousa Esporte Clube,classificacao
+2024,f3,Sport,PE,wiki:Sport Club do Recife,classificacao
+2024,f2,São Bernardo,SP,wiki:São Bernardo Futebol Clube,classificacao
+2024,f2,São Luiz,RS,wiki:Esporte Clube São Luiz,classificacao
+2024,quartas,São Paulo,SP,wiki:São Paulo Futebol Clube,classificacao
+2024,f1,São Raimundo-RR,RR,wiki:São Raimundo Esporte Clube (Roraima),classificacao
+2024,f1,Tocantinópolis,TO,wiki:Tocantinópolis Esporte Clube,classificacao
+2024,f1,Tombense,MG,wiki:Tombense Futebol Clube,classificacao
+2024,f1,Trem,AP,wiki:Trem Desportivo Clube,classificacao
+2024,f1,Treze,PB,wiki:Treze Futebol Clube,classificacao
+2024,f1,União Rondonópolis,MT,wiki:União Esporte Clube,classificacao
+2024,semi,Vasco da Gama,RJ,wiki:Club de Regatas Vasco da Gama,classificacao
+2024,f2,Villa Nova,MG,wiki:Villa Nova Atlético Clube,classificacao
+2024,f3,Vitória,BA,wiki:Esporte Clube Vitória,classificacao
+2024,f1,Volta Redonda,RJ,wiki:Volta Redonda Futebol Clube,classificacao
+2024,f3,Ypiranga de Erechim,RS,wiki:Ypiranga Futebol Clube (Erechim),classificacao
+2024,f2,Água Santa,SP,wiki:Esporte Clube Água Santa,classificacao
+2024,f3,Águia de Marabá,PA,wiki:Águia de Marabá Futebol Clube,classificacao
+2025,f1,ABC,RN,wiki:ABC Futebol Clube,classificacao
+2025,f1,ASA,AL,wiki:Agremiação Sportiva Arapiraquense,classificacao
+2025,f1,Altos,PI,wiki:Associação Atlética de Altos,classificacao
+2025,f1,Amazonas,AM,wiki:Amazonas Futebol Clube,classificacao
+2025,f1,América Mineiro,MG,wiki:América Futebol Clube (Belo Horizonte),classificacao
+2025,f1,América de Natal,RN,wiki:América Futebol Clube (Rio Grande do Norte),classificacao
+2025,f3,Aparecidense,GO,wiki:Associação Atlética Aparecidense,classificacao
+2025,f2,Athletic,MG,wiki:Athletic Club (Minas Gerais),classificacao
+2025,quartas,Athletico Paranaense,PR,wiki:Club Athletico Paranaense,classificacao
+2025,f2,Atlético Goianiense,GO,wiki:Atlético Clube Goianiense,classificacao
+2025,quartas,Atlético Mineiro,MG,wiki:Clube Atlético Mineiro,classificacao
+2025,quartas,Bahia,BA,wiki:Esporte Clube Bahia,classificacao
+2025,f1,Barcelona de Ilhéus,BA,wiki:Barcelona Futebol Clube,classificacao
+2025,f1,Barcelona-RO,RO,wiki:Barcelona Futebol Clube (Rondônia),classificacao
+2025,f1,Boavista-RJ,RJ,wiki:Boavista Sport Club,classificacao
+2025,quartas,Botafogo,RJ,wiki:Botafogo de Futebol e Regatas,classificacao
+2025,f3,Botafogo-PB,PB,wiki:Botafogo Futebol Clube (João Pessoa),classificacao
+2025,f3,Brusque,SC,wiki:Brusque Futebol Clube,classificacao
+2025,oitavas,CRB,AL,wiki:Clube de Regatas Brasil,classificacao
+2025,oitavas,CSA,AL,wiki:Centro Sportivo Alagoano,classificacao
+2025,f1,CSE,AL,wiki:Clube Sociedade Esportiva,classificacao
+2025,f3,Capital-DF,DF,wiki:Capital Clube de Futebol,classificacao
+2025,f2,Caxias,RS,wiki:Sociedade Esportiva e Recreativa Caxias do Sul,classificacao
+2025,f3,Ceará,CE,wiki:Ceará Sporting Club,classificacao
+2025,f2,Ceilândia,DF,wiki:Ceilândia Esporte Clube,classificacao
+2025,f2,Concórdia,SC,wiki:Concórdia Atlético Clube,classificacao
+2025,f2,Confiança,SE,wiki:Associação Desportiva Confiança,classificacao
+2025,campeao,Corinthians,SP,wiki:Sport Club Corinthians Paulista,classificacao
+2025,f1,Coritiba,PR,wiki:Coritiba Foot Ball Club,classificacao
+2025,f3,Criciúma,SC,wiki:Criciúma Esporte Clube,classificacao
+2025,semi,Cruzeiro,MG,wiki:Cruzeiro Esporte Clube,classificacao
+2025,f1,Cuiabá,MT,wiki:Cuiabá Esporte Clube,classificacao
+2025,f1,Dourados,MS,wiki:Dourados Atlético Clube,classificacao
+2025,f2,FC Cascavel,PR,wiki:Futebol Clube Cascavel,classificacao
+2025,f1,Ferroviário,CE,wiki:Ferroviário Atlético Clube (Ceará),classificacao
+2025,oitavas,Flamengo,RJ,wiki:Clube de Regatas do Flamengo,classificacao
+2025,semi,Fluminense,RJ,wiki:Fluminense Football Club,classificacao
+2025,f3,Fortaleza,CE,wiki:Fortaleza Esporte Clube,classificacao
+2025,f1,GAS,RR,wiki:Grêmio Atlético Sampaio,classificacao
+2025,f2,Gazin Porto Velho,RO,wiki:Porto Velho Esporte Clube,classificacao
+2025,f3,Grêmio,RS,wiki:Grêmio Foot-Ball Porto Alegrense,classificacao
+2025,f2,Guarany de Bagé,RS,wiki:Guarany Futebol Clube,classificacao
+2025,f1,Humaitá,AC,wiki:Sport Clube Humaitá,classificacao
+2025,f1,Independência,AC,wiki:Independência Futebol Clube,classificacao
+2025,f1,Inter de Limeira,SP,wiki:Associação Atlética Internacional (Limeira),classificacao
+2025,oitavas,Internacional,RS,wiki:Sport Club Internacional,classificacao
+2025,f1,Jequié,BA,wiki:Associação Desportiva Jequié,classificacao
+2025,f1,Juventude,RS,wiki:Esporte Clube Juventude,classificacao
+2025,f2,Manaus,AM,wiki:Manaus Futebol Clube,classificacao
+2025,f3,Maracanã-CE,CE,wiki:Maracanã Esporte Clube,classificacao
+2025,f1,Maranhão,MA,wiki:Maranhão Atlético Clube,classificacao
+2025,f3,Maringá,PR,wiki:Maringá Futebol Clube (2010),classificacao
+2025,f2,Nova Iguaçu,RJ,wiki:Nova Iguaçu Futebol Clube,classificacao
+2025,f3,Novorizontino,SP,wiki:Grêmio Novorizontino,classificacao
+2025,f3,Náutico,PE,wiki:Clube Náutico Capibaribe,classificacao
+2025,f2,Olaria,RJ,wiki:Olaria Atlético Clube,classificacao
+2025,f2,Operário VG,MT,wiki:Clube Esportivo Operário Várzea-Grandense,classificacao
+2025,f1,Operário-MS,MS,wiki:Operário Futebol Clube,classificacao
+2025,f3,Operário-PR,PR,wiki:Operário Ferroviário Esporte Clube,classificacao
+2025,f1,Oratório,AP,wiki:Oratório Recreativo Clube,classificacao
+2025,oitavas,Palmeiras,SP,wiki:Sociedade Esportiva Palmeiras,classificacao
+2025,f1,Parnahyba,PI,wiki:Parnahyba Sport Club,classificacao
+2025,f3,Paysandu,PA,wiki:Paysandu Sport Club,classificacao
+2025,f1,Ponte Preta,SP,wiki:Associação Atlética Ponte Preta,classificacao
+2025,f1,Portuguesa,SP,wiki:Associação Portuguesa de Desportos,classificacao
+2025,f1,Portuguesa-RJ,RJ,wiki:Associação Atlética Portuguesa (Rio de Janeiro),classificacao
+2025,f1,Pouso Alegre,MG,wiki:Pouso Alegre Futebol Clube,classificacao
+2025,oitavas,Red Bull Bragantino,SP,wiki:Red Bull Bragantino,classificacao
+2025,f2,Remo,PA,wiki:Clube do Remo,classificacao
+2025,oitavas,Retrô,PE,wiki:Retrô Futebol Clube Brasil,classificacao
+2025,f2,Rio Branco VN,ES,wiki:Rio Branco Futebol Clube,classificacao
+2025,f1,Rio Branco-ES,ES,wiki:Rio Branco Atlético Clube,classificacao
+2025,f1,Sampaio Corrêa,MA,wiki:Sampaio Corrêa Futebol Clube,classificacao
+2025,f1,Santa Cruz de Natal,RN,wiki:Santa Cruz Futebol Clube (Natal),classificacao
+2025,f3,Santos,SP,wiki:Santos Futebol Clube,classificacao
+2025,f1,Sergipe,SE,wiki:Club Sportivo Sergipe,classificacao
+2025,f1,Sousa,PB,wiki:Sousa Esporte Clube,classificacao
+2025,f1,Sport,PE,wiki:Sport Club do Recife,classificacao
+2025,f2,São José-RS,RS,wiki:Esporte Clube São José,classificacao
+2025,oitavas,São Paulo,SP,wiki:São Paulo Futebol Clube,classificacao
+2025,f1,São Raimundo-RR,RR,wiki:São Raimundo Esporte Clube (Roraima),classificacao
+2025,f1,Tocantinópolis,TO,wiki:Tocantinópolis Esporte Clube,classificacao
+2025,f2,Tombense,MG,wiki:Tombense Futebol Clube,classificacao
+2025,f1,Trem,AP,wiki:Trem Desportivo Clube,classificacao
+2025,f2,Tuna Luso,PA,wiki:Tuna Luso Brasileira,classificacao
+2025,f1,União Rondonópolis,MT,wiki:União Esporte Clube,classificacao
+2025,f2,União-TO,TO,wiki:União Atlético Clube (Tocantins),classificacao
+2025,vice,Vasco da Gama,RJ,wiki:Club de Regatas Vasco da Gama,classificacao
+2025,f3,Vila Nova,GO,wiki:Vila Nova Futebol Clube,classificacao
+2025,f2,Vitória,BA,wiki:Esporte Clube Vitória,classificacao
+2025,f1,Votuporanguense,SP,wiki:Clube Atlético Votuporanguense,classificacao
+2025,f1,Águia de Marabá,PA,wiki:Águia de Marabá Futebol Clube,classificacao
+2026,f2,ABC,RN,wiki:ABC Futebol Clube,classificacao
+2026,f2,ASA,AL,wiki:Agremiação Sportiva Arapiraquense,classificacao
+2026,f2,Altos,PI,wiki:Associação Atlética de Altos,classificacao
+2026,f3,Amazonas,AM,wiki:Amazonas Futebol Clube,classificacao
+2026,f3,América Mineiro,MG,wiki:América Futebol Clube (Belo Horizonte),classificacao
+2026,f3,América de Natal,RN,wiki:América Futebol Clube (Rio Grande do Norte),classificacao
+2026,f1,América de Propriá,SE,wiki:América Futebol Clube (Sergipe),classificacao
+2026,f3,Anápolis,GO,wiki:Anápolis Futebol Clube,classificacao
+2026,f1,Araguaína,TO,wiki:Araguaína Futebol e Regatas,classificacao
+2026,f5,Athletic,MG,wiki:Athletic Club (Minas Gerais),classificacao
+2026,oitavas,Athletico Paranaense,PR,wiki:Club Athletico Paranaense,classificacao
+2026,f5,Atlético Goianiense,GO,wiki:Atlético Clube Goianiense,classificacao
+2026,semi,Atlético Mineiro,MG,wiki:Clube Atlético Mineiro,classificacao
+2026,f2,Atlético de Alagoinhas,BA,wiki:Alagoinhas Atlético Clube,classificacao
+2026,f3,Avaí,SC,wiki:Avaí Futebol Clube,classificacao
+2026,f2,Azuriz,PR,wiki:Azuriz Futebol Clube,classificacao
+2026,f5,Bahia,BA,wiki:Esporte Clube Bahia,classificacao
+2026,f5,Barra-SC,SC,wiki:Barra Futebol Clube (Santa Catarina),classificacao
+2026,f1,Baré,RR,wiki:Baré Esporte Clube,classificacao
+2026,f2,Betim Futebol,MG,wiki:Betim Futebol,classificacao
+2026,f2,Boavista-RJ,RJ,wiki:Boavista Sport Club,classificacao
+2026,f5,Botafogo,RJ,wiki:Botafogo de Futebol e Regatas,classificacao
+2026,f2,Botafogo-PB,PB,wiki:Botafogo Futebol Clube (João Pessoa),classificacao
+2026,f1,Bragantino-PA,PA,wiki:Bragantino Clube do Pará,classificacao
+2026,f5,CRB,AL,wiki:Clube de Regatas Brasil,classificacao
+2026,f2,CSA,AL,wiki:Centro Sportivo Alagoano,classificacao
+2026,f3,Capital-DF,DF,wiki:Capital Clube de Futebol,classificacao
+2026,f2,Capital-TO,TO,wiki:Capital Futebol Clube,classificacao
+2026,f3,Castanhal,PA,wiki:Castanhal Esporte Clube,classificacao
+2026,f2,Caxias,RS,wiki:Sociedade Esportiva e Recreativa Caxias do Sul,classificacao
+2026,f5,Ceará,CE,wiki:Ceará Sporting Club,classificacao
+2026,f2,Ceilândia,DF,wiki:Ceilândia Esporte Clube,classificacao
+2026,oitavas,Chapecoense,SC,wiki:Associação Chapecoense de Futebol,classificacao
+2026,f2,Cianorte,PR,wiki:Cianorte Futebol Clube,classificacao
+2026,f5,Confiança,SE,wiki:Associação Desportiva Confiança,classificacao
+2026,oitavas,Corinthians,SP,wiki:Sport Club Corinthians Paulista,classificacao
+2026,f5,Coritiba,PR,wiki:Coritiba Foot Ball Club,classificacao
+2026,quartas,Cruzeiro,MG,wiki:Cruzeiro Esporte Clube,classificacao
+2026,f2,Cuiabá,MT,wiki:Cuiabá Esporte Clube,classificacao
+2026,f2,Desportiva Ferroviária,ES,wiki:Associação Desportiva Ferroviária Vale do Rio Doce,classificacao
+2026,f1,FC Pantanal,MS,wiki:Futebol Clube Pantanal,classificacao
+2026,f4,Figueirense,SC,wiki:Figueirense Futebol Clube,classificacao
+2026,f5,Flamengo,RJ,wiki:Clube de Regatas do Flamengo,classificacao
+2026,oitavas,Fluminense,RJ,wiki:Fluminense Football Club,classificacao
+2026,f3,Fluminense-PI,PI,wiki:Fluminense Esporte Clube,classificacao
+2026,oitavas,Fortaleza,CE,wiki:Fortaleza Esporte Clube,classificacao
+2026,f2,GAS,RR,wiki:Grêmio Atlético Sampaio,classificacao
+2026,f1,Galvez,AC,wiki:Galvez Esporte Clube,classificacao
+2026,f2,Gama,DF,wiki:Sociedade Esportiva do Gama,classificacao
+2026,f3,Gazin Porto Velho,RO,wiki:Porto Velho Esporte Clube,classificacao
+2026,f5,Goiás,GO,wiki:Goiás Esporte Clube,classificacao
+2026,vice,Grêmio,RS,wiki:Grêmio Foot-Ball Porto Alegrense,classificacao
+2026,f2,Guaporé,RO,wiki:Guaporé Futebol Clube,classificacao
+2026,f2,Guarani,SP,wiki:Guarani Futebol Clube,classificacao
+2026,f3,Guarany de Bagé,RS,wiki:Guarany Futebol Clube,classificacao
+2026,f1,IAPE,MA,wiki:Instituto de Administração de Projetos Educacionais Futebol Clube,classificacao
+2026,f2,Imperatriz,MA,wiki:Sociedade Imperatriz de Desportos,classificacao
+2026,f1,Independente-AP,AP,wiki:Independente Esporte Clube,classificacao
+2026,f2,Independência,AC,wiki:Independência Futebol Clube,classificacao
+2026,quartas,Internacional,RS,wiki:Sport Club Internacional,classificacao
+2026,f2,Itabaiana,SE,wiki:Associação Olímpica de Itabaiana,classificacao
+2026,f2,Ivinhema,MS,wiki:Ivinhema Futebol Clube,classificacao
+2026,f5,Jacuipense,BA,wiki:Esporte Clube Jacuipense,classificacao
+2026,f2,Ji-Paraná,RO,wiki:Ji-Paraná Futebol Clube,classificacao
+2026,f3,Joinville,SC,wiki:Joinville Esporte Clube,classificacao
+2026,f2,Juazeirense,BA,wiki:Sociedade Desportiva Juazeirense,classificacao
+2026,oitavas,Juventude,RS,wiki:Esporte Clube Juventude,classificacao
+2026,f2,Lagarto,SE,wiki:Lagarto Futebol Clube,classificacao
+2026,f1,Laguna,RN,wiki:Clube Laguna SAF,classificacao
+2026,f4,Londrina,PR,wiki:Londrina Esporte Clube,classificacao
+2026,f3,Madureira,RJ,wiki:Madureira Esporte Clube,classificacao
+2026,f2,Maguary,PE,wiki:Associação Atlética Maguary,classificacao
+2026,f3,Manauara,AM,wiki:Manauara Esporte Clube,classificacao
+2026,f3,Manaus,AM,wiki:Manaus Futebol Clube,classificacao
+2026,f2,Maracanã-CE,CE,wiki:Maracanã Esporte Clube,classificacao
+2026,f3,Maranhão,MA,wiki:Maranhão Atlético Clube,classificacao
+2026,f4,Maringá,PR,wiki:Maringá Futebol Clube (2010),classificacao
+2026,oitavas,Mirassol,SP,wiki:Mirassol Futebol Clube,classificacao
+2026,f3,Mixto,MT,wiki:Mixto Esporte Clube,classificacao
+2026,f1,Monte Roraima,RR,wiki:Monte Roraima Futebol Clube,classificacao
+2026,f2,Nacional,AM,wiki:Nacional Futebol Clube (Amazonas),classificacao
+2026,f4,Nova Iguaçu,RJ,wiki:Nova Iguaçu Futebol Clube,classificacao
+2026,f4,Novorizontino,SP,wiki:Grêmio Novorizontino,classificacao
+2026,f2,Operário VG,MT,wiki:Clube Esportivo Operário Várzea-Grandense,classificacao
+2026,f3,Operário-MS,MS,wiki:Operário Futebol Clube,classificacao
+2026,f5,Operário-PR,PR,wiki:Operário Ferroviário Esporte Clube,classificacao
+2026,f2,Oratório,AP,wiki:Oratório Recreativo Clube,classificacao
+2026,campeao,Palmeiras,SP,wiki:Sociedade Esportiva Palmeiras,classificacao
+2026,f5,Paysandu,PA,wiki:Paysandu Sport Club,classificacao
+2026,f2,Penedense,AL,wiki:Sport Club Penedense,classificacao
+2026,f1,Piauí,PI,wiki:Piauí Esporte Clube,classificacao
+2026,f4,Ponte Preta,SP,wiki:Associação Atlética Ponte Preta,classificacao
+2026,f2,Porto Vitória,ES,wiki:Porto Vitória Futebol Clube,classificacao
+2026,f2,Porto-BA,BA,wiki:Porto Sport Club,classificacao
+2026,f4,Portuguesa,SP,wiki:Associação Portuguesa de Desportos,classificacao
+2026,f3,Portuguesa-RJ,RJ,wiki:Associação Atlética Portuguesa (Rio de Janeiro),classificacao
+2026,f2,Primavera,SP,wiki:Esporte Clube Primavera,classificacao
+2026,f2,Primavera-MT,MT,wiki:Primavera Atlético Clube,classificacao
+2026,f5,Red Bull Bragantino,SP,wiki:Red Bull Bragantino,classificacao
+2026,oitavas,Remo,PA,wiki:Clube do Remo,classificacao
+2026,f2,Retrô,PE,wiki:Retrô Futebol Clube Brasil,classificacao
+2026,f2,Rio Branco-ES,ES,wiki:Rio Branco Atlético Clube,classificacao
+2026,f1,Sampaio Corrêa-RJ,RJ,wiki:Sampaio Corrêa Futebol e Esporte,classificacao
+2026,f3,Santa Catarina,SC,wiki:Santa Catarina Clube,classificacao
+2026,f2,Santa Cruz,PE,wiki:Santa Cruz Futebol Clube,classificacao
+2026,quartas,Santos,SP,wiki:Santos Futebol Clube,classificacao
+2026,f1,Serra Branca,PB,wiki:Serra Branca Esporte Clube,classificacao
+2026,f3,Sousa,PB,wiki:Sousa Esporte Clube,classificacao
+2026,f4,Sport,PE,wiki:Sport Club do Recife,classificacao
+2026,f4,São Bernardo,SP,wiki:São Bernardo Futebol Clube,classificacao
+2026,f2,São Luiz,RS,wiki:Esporte Clube São Luiz,classificacao
+2026,f5,São Paulo,SP,wiki:São Paulo Futebol Clube,classificacao
+2026,f2,Tirol,CE,wiki:Centro de Formação de Atletas do Tirol,classificacao
+2026,f2,Tocantinópolis,TO,wiki:Tocantinópolis Esporte Clube,classificacao
+2026,f3,Tombense,MG,wiki:Tombense Futebol Clube,classificacao
+2026,f2,Trem,AP,wiki:Trem Desportivo Clube,classificacao
+2026,f3,Tuna Luso,PA,wiki:Tuna Luso Brasileira,classificacao
+2026,f3,Uberlândia,MG,wiki:Uberlândia Esporte Clube,classificacao
+2026,semi,Vasco da Gama,RJ,wiki:Club de Regatas Vasco da Gama,classificacao
+2026,f1,Vasco-AC,AC,wiki:Associação Desportiva Vasco da Gama,classificacao
+2026,f2,Velo Clube,SP,wiki:Associação Esportiva Velo Clube Rioclarense,classificacao
+2026,f4,Vila Nova,GO,wiki:Vila Nova Futebol Clube,classificacao
+2026,quartas,Vitória,BA,wiki:Esporte Clube Vitória,classificacao
+2026,f4,Volta Redonda,RJ,wiki:Volta Redonda Futebol Clube,classificacao
+2026,f3,Ypiranga de Erechim,RS,wiki:Ypiranga Futebol Clube (Erechim),classificacao
+2026,f4,Águia de Marabá,PA,wiki:Águia de Marabá Futebol Clube,classificacao
