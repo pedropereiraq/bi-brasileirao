@@ -24,6 +24,24 @@ precisa estar ligada além da de quem apertou.
 | Depósito do JSON bruto | Cloudflare KV, namespace `DEPOSITO` | guarda o bruto antes de normalizar |
 | Login | Cloudflare Access, team `spring-snow-35cf` | só os e-mails cadastrados entram |
 | Recálculo | GitHub Actions, `recalculo.yml` | motor Python, em runner comum |
+| Planilha histórica | Google Drive, `Podcast45\Novo BI Brasileirão` | Série C e Série D; editada à mão pelo Pedro |
+
+### Quando a planilha histórica muda
+
+A planilha `Campeonato Brasileiro - Histórico.xlsx` é a fonte das Séries C e D
+e mora no Drive — o runner da nuvem não a alcança. Depois de mexer nela, rodar
+na máquina do Pedro:
+
+```
+python ferramentas/historico/extrair_planilha.py
+python -m bi construir
+```
+
+O primeiro comando lê a aba `Encerrados` e grava `fontes/jogos_c_d.csv` e
+`fontes/clubes_novos.csv`, que são o que o banco lê. Ele confere antes de
+gravar, e não grava nada se algum clube em campo estiver fora do cadastro. O
+segundo reconstrói o banco. **A planilha nunca é escrita por fora do Excel** —
+ver `docs/decisoes.md`.
 
 ### Segredos, e de que lado ficam
 
@@ -163,6 +181,13 @@ repositório. Regravar as duas com o mesmo valor.
 
 **O site saiu do ar.** A coleta continua possível da máquina do projeto, que tem
 IP residencial: `python -m bi atualizar`.
+
+**A suíte local mexeu no gabarito.** `pytest testes/` regrava
+`site/testes/gabarito.json` a partir do que a máquina tem, e na entressafra a
+edição em curso simplesmente não está lá — o arquivo volta sem a A2026. Não é
+falha de teste: é o gabarito perdendo uma edição. Conferir com
+`git diff --stat site/testes/gabarito.json` depois de rodar a suíte e desfazer
+com `git checkout -- site/testes/gabarito.json`.
 
 **Medir o que ainda responde**, de onde quer que seja:
 `python -m ferramentas.diagnostico_fontes`

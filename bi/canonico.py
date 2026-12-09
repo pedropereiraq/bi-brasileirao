@@ -91,8 +91,12 @@ def aplicar_tapetao(jogos: pd.DataFrame, tapetao: pd.DataFrame) -> pd.DataFrame:
 
 
 def montar_jogos() -> pd.DataFrame:
-    """Excel + coleta corrente, com a coleta prevalecendo sobre o ano repetido."""
-    do_excel = historico.ler_jogos()
+    """Excel + planilha + coleta corrente; a coleta vence o ano repetido."""
+    # O Excel tem as Séries A e B desde 1937; o extrato da planilha histórica
+    # tem a Série C desde 1981 e a Série D desde 2009. As duas fontes não se
+    # cruzam: cada uma cobre séries que a outra não tem.
+    do_excel = pd.concat([historico.ler_jogos(), historico.ler_jogos_c_d()],
+                         ignore_index=True)
     da_api = ler_corrente()
 
     if not da_api.empty:
